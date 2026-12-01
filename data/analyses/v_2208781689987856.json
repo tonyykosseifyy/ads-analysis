@@ -1,0 +1,262 @@
+{
+ "media_key": "v_2208781689987856",
+ "analyzed_at": "2026-12-01T21:37:21+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "6dd94183ced3a0892398ed709710744d1a7a046bf40a64221f4d5a821132649b",
+ "source": {
+  "kind": "video",
+  "id": "2208781689987856",
+  "video_id": "2208781689987856",
+  "length_s": 28.566,
+  "permalink": "/reel/2208781689987856/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 28.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator with textured hair demonstrates the WavyTalk Steamline Pro, transforming her hair silky straight in one pass with steam hydration.",
+  "full_description": "A woman demonstrates the WavyTalk Steamline Pro steam straightening brush on textured, kinky-blown-out hair. She shows the tool to the camera, sections her hair, and performs smooth single passes from the scalp down, showing immediate transformation into silky, shiny straight hair. An English voiceover explains how steam minimizes frizz, locks in moisture, and straightens hair in 20 minutes across 4 heat settings, concluding with a showcase of the glossy final result.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 5.1,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "The WavyTalk Steamline Pro leaves my hair unbelievably soft, smooth and silky in just one pass.",
+    "text_english": "The WavyTalk Steamline Pro leaves my hair unbelievably soft, smooth and silky in just one pass."
+   },
+   {
+    "start_s": 5.1,
+    "end_s": 7.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "20 minutes and my hair was straight.",
+    "text_english": "20 minutes and my hair was straight."
+   },
+   {
+    "start_s": 7.0,
+    "end_s": 10.8,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "The steam reduces frizz, adds shine, and keeps my fine hair hydrated.",
+    "text_english": "The steam reduces frizz, adds shine, and keeps my fine hair hydrated."
+   },
+   {
+    "start_s": 10.8,
+    "end_s": 14.1,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "It's so much faster and does a better job of getting straight to the scalp.",
+    "text_english": "It's so much faster and does a better job of getting straight to the scalp."
+   },
+   {
+    "start_s": 14.1,
+    "end_s": 17.8,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "There are four heat settings ranging from 320 to 410 degrees.",
+    "text_english": "There are four heat settings ranging from 320 to 410 degrees."
+   },
+   {
+    "start_s": 17.8,
+    "end_s": 23.9,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "I love how incorporate steam so that it locks the moisture into my hair, leaving it looking shiny and hydrated every time.",
+    "text_english": "I love how it incorporates steam so that it locks the moisture into my hair, leaving it looking shiny and hydrated every time."
+   },
+   {
+    "start_s": 23.9,
+    "end_s": 27.8,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Definitely recommend this to anyone who struggles with frizzy hair.",
+    "text_english": "Definitely recommend this to anyone who struggles with frizzy hair."
+   }
+  ],
+  "transcript_full_original": "The WavyTalk Steamline Pro leaves my hair unbelievably soft, smooth and silky in just one pass. 20 minutes and my hair was straight. The steam reduces frizz, adds shine, and keeps my fine hair hydrated. It's so much faster and does a better job of getting straight to the scalp. There are four heat settings ranging from 320 to 410 degrees. I love how incorporate steam so that it locks the moisture into my hair, leaving it looking shiny and hydrated every time. Definitely recommend this to anyone who struggles with frizzy hair.",
+  "transcript_full_english": "The WavyTalk Steamline Pro leaves my hair unbelievably soft, smooth and silky in just one pass. 20 minutes and my hair was straight. The steam reduces frizz, adds shine, and keeps my fine hair hydrated. It's so much faster and does a better job of getting straight to the scalp. There are four heat settings ranging from 320 to 410 degrees. I love how it incorporates steam so that it locks the moisture into my hair, leaving it looking shiny and hydrated every time. Definitely recommend this to anyone who struggles with frizzy hair.",
+  "word_count": 86,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.7,
+    "text": "Wavytalk Steam Straightener",
+    "role": "brand"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 27.8,
+    "text": "the Wavy Talk Steamline Pro leaves my hair unbelievably soft smooth and silky in just one pass 20 minutes and my hair was straight the steam reduces frizz add shine and keeps my fine hair hydrated it's so much faster and does a better job of getting straight to the scalp there are four heat settings ranging from 320 to 410 degrees I love how incorporate steam so that it locks the moisture into my hair leaving it looking shiny and hydrated every time definitely recommend this to anyone who struggles with frizzy hair",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.9,
+    "shot_type": "medium closeup",
+    "visual": "Creator holding the periwinkle WavyTalk Steamline Pro tool facing camera while showing her blown-out textured hair.",
+    "action": "Creator gestures with her hand through her textured hair while presenting the brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.9,
+    "end_s": 6.6,
+    "shot_type": "close-up",
+    "visual": "Side profile of creator gliding the steam straightener through a parted section of hair from root to tip.",
+    "action": "She brushes the device slowly through the section, turning it instantly pin-straight and glossy.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 10.7,
+    "shot_type": "close-up",
+    "visual": "Creator brushing through another section of hair with the steam comb.",
+    "action": "She glides the tool down the strand while holding the tip taut.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.7,
+    "end_s": 15.3,
+    "shot_type": "close-up",
+    "visual": "Tool positioned close to the roots on a new parted top section.",
+    "action": "She passes the steam brush slowly down from roots to ends.",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.3,
+    "end_s": 17.8,
+    "shot_type": "medium closeup",
+    "visual": "Creator brushing another section around the crown.",
+    "action": "She runs the steam brush through the parted section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.8,
+    "end_s": 23.4,
+    "shot_type": "medium closeup",
+    "visual": "Creator straightening a front section of hair, showing glossy straight strands fall over her face and shoulders.",
+    "action": "She completes the front pass and runs her fingers through the sleek strands.",
+    "product_visible": true
+   },
+   {
+    "start_s": 23.4,
+    "end_s": 28.5,
+    "shot_type": "medium closeup",
+    "visual": "Creator showing the contrast with untouched textured hair on one side, then the fully straightened silky result.",
+    "action": "She flips and shakes her glossy straight hair, smiling into the camera.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding the light purple WavyTalk steam straightener up to the camera while touching her full textured hair.",
+   "visual_0_3s": "Creator shows the tool and immediately cuts to gliding it through her textured hair in a single pass.",
+   "spoken_0_3s": "The WavyTalk Steamline Pro leaves my hair unbelievably soft,",
+   "text_0_3s": "Wavytalk Steam Straightener",
+   "hook_type": "bold_claim",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "Rapid transition from coarse textured hair directly into a smooth, single-pass steam straightening demonstration."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Tool introduction and instant transformation claim in one pass",
+    "Speed benefit (20 minutes total)",
+    "Steam technology explanation (reduces frizz, hydrates, adds shine)",
+    "Technical details (roots access, 4 heat settings 320-410F)",
+    "Final transformation reveal and strong recommendation"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "saves_time",
+    "salon_result_at_home",
+    "less_heat_damage"
+   ],
+   "key_claims": [
+    "Leaves hair soft, smooth, and silky in just one pass",
+    "Straightens entire hair in 20 minutes",
+    "Steam locks in moisture and reduces frizz",
+    "Gets right to the scalp faster than traditional irons",
+    "Four heat settings from 320 to 410 degrees Fahrenheit"
+   ],
+   "pain_points": [
+    "Frizzy, dry textured hair during heat styling",
+    "Slow, tedious straightening routines",
+    "Difficulty getting close to the roots/scalp safely"
+   ],
+   "objections_handled": [
+    "Heat damage/dryness handled by steam moisture infusion",
+    "Effectiveness on coarse/textured hair proven in a single pass"
+   ],
+   "social_proof": [
+    "Personal creator testimonial and visible side-by-side hair texture difference"
+   ],
+   "comparison_to": "Traditional flat irons (referenced implicitly by speed, root access, and steam hydration)"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Steamline Pro"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 1.9,
+   "final_result_shown_s": 23.4,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "Definitely recommend this to anyone who struggles with frizzy hair.",
+   "cta_on_screen": "",
+   "cta_at_s": 23.9
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20s",
+   "hair_before": "Dark, blown-out textured/coily hair with crimped volume",
+   "hair_after": "Silky, shiny, pin-straight dark hair",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "calm, authentic, informative"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Soft, low-key ambient background beat underneath the voiceover",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 4.07,
+   "pacing": "medium",
+   "effects": [
+    "Text pop-in animation",
+    "Dynamic highlighted subtitles"
+   ],
+   "ending": "Creator smiling and admiring her sleek, silky straightened hair facing the camera."
+  },
+  "notes": "Direct-response UGC video showcasing the WavyTalk Steamline Pro / Steambrush Pro. Clean demo tailored for textured/frizzy hair demographics."
+ }
+}

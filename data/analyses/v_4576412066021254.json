@@ -1,0 +1,199 @@
+{
+ "media_key": "v_4576412066021254",
+ "analyzed_at": "2026-12-01T21:37:13+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "714e07008de1e970963600c493ba9520f977ecc315a1bfdf2c600a94263e95e2",
+ "source": {
+  "kind": "video",
+  "id": "4576412066021254",
+  "video_id": "4576412066021254",
+  "length_s": 49.366,
+  "permalink": "/reel/4576412066021254/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 48.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates transforming her frizzy curly hair into a bouncy salon blowout at home using the Wavytalk Blowout Boost thermal round brush.",
+  "full_description": "The video starts with a result-first hook showing a young woman flaunting a voluminous, bouncy blowout. An on-screen hook caption reads 'POV: You just mastered the art of the perfect at home blowout.' It quickly cuts back to show her natural frizzy, curly hair texture being brushed out before styling. She showcases the Wavytalk Blowout Boost thermal round brush, demonstrating section by section how she glides it through her hair and wraps the ends for curl and volume. Midway through, she does a half-and-half comparison showing one smooth, styled side versus the natural frizzy side. She finishes styling the remaining sections and top bangs, ending with a radiant reveal of the full salon-quality blowout. There is no spoken dialogue; an upbeat Arabic pop song plays throughout.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "none",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 48.5,
+    "text": "POV: You just mastered the art of the perfect at home blowout.",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.5,
+    "shot_type": "medium shot",
+    "visual": "Creator facing camera showing finished voluminous blowout curls while posing and running hand through her hair.",
+    "action": "Creator poses, touches hair, and smiles at camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 7.3,
+    "shot_type": "medium shot",
+    "visual": "Creator brushing out her natural long, frizzy, curly hair.",
+    "action": "Creator brushes her natural curly hair with a paddle brush.",
+    "product_visible": false
+   },
+   {
+    "start_s": 7.3,
+    "end_s": 8.7,
+    "shot_type": "close-up",
+    "visual": "Close-up of the Wavytalk Blowout Boost thermal brush handle showing digital LED display and barrel.",
+    "action": "Creator holds up and turns on the thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.7,
+    "end_s": 21.4,
+    "shot_type": "medium shot",
+    "visual": "Creator styling a lower section of hair from root to tip using the thermal brush.",
+    "action": "Creator slowly brushes and rolls the thermal brush through a parted strand of hair, rotating it at the end to create a curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.4,
+    "end_s": 26.5,
+    "shot_type": "medium shot",
+    "visual": "Side-by-side half-finished look: one side styled sleek and curled, the other side natural curly/frizzy.",
+    "action": "Creator points to the smooth side and rolls the ends around the brush again to demonstrate.",
+    "product_visible": true
+   },
+   {
+    "start_s": 26.5,
+    "end_s": 34.6,
+    "shot_type": "medium shot",
+    "visual": "Creator sectioning the other half and styling the side and upper strands.",
+    "action": "Creator brushes and curls the remaining frizzy side.",
+    "product_visible": true
+   },
+   {
+    "start_s": 34.6,
+    "end_s": 42.1,
+    "shot_type": "medium shot",
+    "visual": "Creator styling the front fringe and crown section forward and rolling it back.",
+    "action": "Creator rolls the top front section away from the face to create curtain bangs volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.1,
+    "end_s": 48.5,
+    "shot_type": "medium close-up",
+    "visual": "Final look with hair shaken out, voluminous, shiny, and fully styled.",
+    "action": "Creator fluffs hair with hands, checks both sides, and poses happily for the camera.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator smiling in a brown sweatshirt with gorgeous, thick blowout curls and on-screen text.",
+   "visual_0_3s": "Creator running fingers through bouncy blowout curls and smiling.",
+   "spoken_0_3s": "",
+   "text_0_3s": "POV: You just mastered the art of the perfect at home blowout.",
+   "hook_type": "result_first",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Starts directly with a glamorous finished result before cutting to coarse, frizzy natural hair."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Result hook showing perfect blowout",
+    "Before condition showing curly, unstyled frizzy hair",
+    "Product showcase and power-on",
+    "Step-by-step styling technique and glide demo",
+    "Half-head split comparison (smooth vs frizzy)",
+    "Crown and bang styling for lift",
+    "Final result showcase and confidence pose"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "frizz_or_curly_solution",
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Achieve a perfect blowout at home",
+    "Smooths coarse curly hair into sleek waves"
+   ],
+   "pain_points": [
+    "Frizzy, unruly curly hair",
+    "Expensive or difficult salon blowouts"
+   ],
+   "objections_handled": [
+    "Works effectively even on very frizzy, curly hair textures"
+   ],
+   "social_proof": [],
+   "comparison_to": "Natural frizzy curly hair side-by-side comparison"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Blowout Boost"
+   ],
+   "first_seen_s": 7.3,
+   "first_used_on_hair_s": 8.7,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Thick, long, dark brunette curly and frizzy hair",
+   "hair_after": "Smooth, voluminous, glossy blowout with flipped curled ends",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Confident, satisfied, aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Arabic pop song ('Ma Tegy Hena' by Nancy Ajram) playing in the background throughout.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 5.4,
+   "pacing": "medium",
+   "effects": [
+    "Text overlay banner across entire video"
+   ],
+   "ending": "Creator turning to the side to inspect her glossy curls and smiling."
+  },
+  "notes": "Silent tutorial UGC relying solely on visual transformation and popular Arabic trending music. Highly effective contrast between the creator's curly before-state and the smooth thermal brush blowout."
+ }
+}

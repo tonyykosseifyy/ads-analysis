@@ -1,0 +1,193 @@
+{
+ "media_key": "v_1640982637808800",
+ "analyzed_at": "2026-12-01T21:37:24+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d85bf8222899f6056715434f71e7dde7f26130f359e08c734074309ef25e811f",
+ "source": {
+  "kind": "video",
+  "id": "1640982637808800",
+  "video_id": "1640982637808800",
+  "length_s": 46.301,
+  "permalink": "/reel/1640982637808800/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 45.4,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator transforms her thick curly hair into a bouncy salon blowout in 20 minutes using the WavyTalk Blowout Boost thermal round brush.",
+  "full_description": "A young creator in a brown sweatshirt demonstrates a quick blowout routine using the WavyTalk Blowout Boost thermal round brush. The video is set to an upbeat Arabic pop song with an on-screen Arabizi text hook about needing to get ready in 20 minutes with shapeless hair. She shows the tool heating up, demonstrates rolling and smoothing hair sections one by one, highlights a half-and-half comparison between styled and curly hair, shapes her front bangs, and ends with a reveal of bouncy, glossy curls.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 0.0,
+    "en": 0.0,
+    "fr": 0.0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "arabizi",
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 45.4,
+    "text": "POV: 3endik plan ba3d 20 minutes, w sha3rik ba3do flat w bala shape.",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.8,
+    "shot_type": "medium shot",
+    "visual": "Creator sitting in front of camera with natural curly hair, gesturing with fingers and brushing through one side with a pink paddle brush",
+    "action": "Counts down on fingers and detangles hair section",
+    "product_visible": false
+   },
+   {
+    "start_s": 4.8,
+    "end_s": 6.0,
+    "shot_type": "close-up",
+    "visual": "Pink WavyTalk Blowout Boost thermal brush held in hand, showing digital temperature screen activating",
+    "action": "Creator holds and turns on the thermal brush",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 18.5,
+    "shot_type": "medium shot",
+    "visual": "Creator working on bottom right hair section using the thermal round brush, slowly pulling through and rotating",
+    "action": "Styles bottom section into a smooth curl",
+    "product_visible": true
+   },
+   {
+    "start_s": 18.5,
+    "end_s": 23.5,
+    "shot_type": "medium shot",
+    "visual": "Side-by-side view showing styled smooth section on her right and natural curls on her left",
+    "action": "Creator smiles and displays the smoothed section to the camera",
+    "product_visible": true
+   },
+   {
+    "start_s": 23.5,
+    "end_s": 31.5,
+    "shot_type": "medium shot",
+    "visual": "Hair pinned on top with sectioning clips, creator running thermal brush through another section",
+    "action": "Brushes and rolls another section outward",
+    "product_visible": true
+   },
+   {
+    "start_s": 31.5,
+    "end_s": 39.5,
+    "shot_type": "medium shot",
+    "visual": "Creator styling the front bang / crown section by lifting up and rolling backward",
+    "action": "Adds volume to top bang section",
+    "product_visible": true
+   },
+   {
+    "start_s": 39.5,
+    "end_s": 45.4,
+    "shot_type": "medium close-up",
+    "visual": "Finished blowout result; creator runs fingers through voluminous, glossy curls and turns head side to side",
+    "action": "Tosses hair and shows off completed hairstyle",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator in a brown oversized sweatshirt looking at camera with natural dark curly hair, index fingers pointing down.",
+   "visual_0_3s": "Creator rhythmically gestures and points downward while looking into lens.",
+   "spoken_0_3s": "",
+   "text_0_3s": "POV: 3endik plan ba3d 20 minutes, w sha3rik ba3do flat w bala shape.",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "problem_callout",
+   "pattern_interrupt": "Direct eye contact and rhythmic hand gesture with a relatable time-crunch scenario overlay."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Relatable time crunch hook: plan in 20 minutes with unstyled hair",
+    "Tool showcase and turn on",
+    "Demonstration of curling and smoothing first section",
+    "Half-and-half contrast showing smooth hair vs curly hair",
+    "Styling front bangs for root lift and shape",
+    "Final result showcase with hair toss"
+   ],
+   "main_angle": "saves_time",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "salon_result_at_home",
+    "frizz_or_curly_solution"
+   ],
+   "key_claims": [
+    "Styles hair in 20 minutes before going out",
+    "Provides smooth shape and volume to flat, shapeless hair"
+   ],
+   "pain_points": [
+    "Running late for plans",
+    "Flat and shapeless hair",
+    "Frizz and lack of curl definition"
+   ],
+   "objections_handled": [
+    "Takes too long to do a full blowout at home"
+   ],
+   "social_proof": [],
+   "comparison_to": "Natural unstyled curly hair"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 4.8,
+   "first_used_on_hair_s": 6.0,
+   "final_result_shown_s": 39.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "20 minutes before a plan",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Brunette, medium-to-long, naturally curly, voluminous with slight frizz",
+   "hair_after": "Smooth, glossy blowout with soft bouncy curled ends and lifted roots",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Casual, relatable, confident"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Trending Arabic pop song with female vocals and percussive rhythm",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 5.6,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "on-screen text overlay"
+   ],
+   "ending": "Creator turns head to display back layers of bouncy blowout and smiles"
+  },
+  "notes": "Video relies on Arabizi text: 'POV: 3endik plan ba3d 20 minutes, w sha3rik ba3do flat w bala shape' translates to 'POV: You have a plan in 20 minutes, and your hair is still flat and shapeless.' No spoken words; audio is purely background music."
+ }
+}

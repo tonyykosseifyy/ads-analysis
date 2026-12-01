@@ -1,0 +1,211 @@
+{
+ "media_key": "v_1831564244630189",
+ "analyzed_at": "2026-12-01T21:37:22+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "7713ccf994c2eb7d24b65191d2b0c8607484102815d741a4949585eb04c174d4",
+ "source": {
+  "kind": "video",
+  "id": "1831564244630189",
+  "video_id": "1831564244630189",
+  "length_s": 29.633,
+  "permalink": "/reel/1831564244630189/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 30.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates two different blowout styles on her blonde hair using the pink Wavytalk thermal brush.",
+  "full_description": "A silent demo video set to background music where a blonde woman showcases the versatility of the pink Wavytalk thermal blowout brush. She starts by presenting a split before-and-after look of her unstyled frizzy hair versus a styled bouncy blowout. She then shows a close-up of the tool, turns on the ionic function, and demonstrates two techniques: wrapping sections outward for defined bouncy blowout curls, and rolling inward/under for a smooth, classic round-brush salon blowout. She shakes out her hair to show the bouncy volume and blows a kiss to the camera at the end.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "One tool",
+    "role": "hook"
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 3.7,
+    "text": "One tool\n2 different blowouts",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.3,
+    "shot_type": "medium selfie shot",
+    "visual": "A blonde creator faces the camera showing frizzy, straight unstyled hair, with the tip of the pink thermal brush visible at the top edge.",
+    "action": "Smiles slightly at the camera before the cut.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.3,
+    "end_s": 3.8,
+    "shot_type": "medium selfie shot",
+    "visual": "Instant jump cut showing her hair completely transformed into big, bouncy, styled salon blowout curls.",
+    "action": "Touches her curls and poses proudly, presenting the result.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 4.8,
+    "shot_type": "close-up",
+    "visual": "Close-up of the pink thermal blowout brush held vertically in front of her face.",
+    "action": "Presses the power/ION button on the brush handle to show the blue indicator light.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.8,
+    "end_s": 8.5,
+    "shot_type": "medium shot",
+    "visual": "Creator styling the bottom section of her pinned-up hair.",
+    "action": "Wraps a strand around the thermal barrel and slides down to create an outward spiral curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.5,
+    "end_s": 13.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator working on an upper hair section secured with a pink claw clip.",
+    "action": "Rolls the hair onto the brush barrel from roots to ends, holds, and twists out a smooth defined wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.5,
+    "end_s": 15.6,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator showing the top roots and crown volume of the first blowout style.",
+    "action": "Lifts and parts the top strands to demonstrate the root lift and curl shape.",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 23.3,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator demonstrating the second styling method (inward blowout) on the other side.",
+    "action": "Rolls the brush inward under the hair strands, gliding down to produce an inward-turned classic curve.",
+    "product_visible": true
+   },
+   {
+    "start_s": 23.3,
+    "end_s": 27.5,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator with full head finished showing two distinct blowout textures.",
+    "action": "Shakes out her hair and fluffs the voluminous layers towards the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 30.0,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator admiring her hair and engaging the audience.",
+    "action": "Blows a two-handed kiss directly into the camera and waves with both hands.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Blonde woman with puffy unstyled natural hair facing camera with 'One tool' text overlay.",
+   "visual_0_3s": "Fast jump cut from frizzy before hair to glossy salon blowout curls with on-screen text 'One tool 2 different blowouts'.",
+   "spoken_0_3s": "",
+   "text_0_3s": "One tool\n2 different blowouts",
+   "hook_type": "before_after",
+   "hook_type_secondary": "result_first",
+   "pattern_interrupt": "Rapid jump-cut transformation at 1.3 seconds snapping from frizzy bedhead hair directly to a voluminous glamorous blowout."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Quick before-and-after transformation hook promising 2 styles with 1 tool",
+    "Close-up showcase of the thermal brush and ionic power feature",
+    "Demo style 1: Outward spiral wrap technique for bouncy curls",
+    "Demo style 2: Inward roll technique for sleek turned-under blowout layers",
+    "Final hair reveal, bounce test, and friendly sign-off"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "replaces_multiple_tools",
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Achieves two different professional blowout styles with a single styling tool"
+   ],
+   "pain_points": [
+    "Frizzy, dull, unstyled hair",
+    "Need for multiple styling tools to achieve different blowout looks"
+   ],
+   "objections_handled": [
+    "Demonstrates that the brush does not tangle in the hair and smoothly glides through long strands"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 4.8,
+   "final_result_shown_s": 1.3,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long, frizzy, dull straight blonde hair with slight texture and no volume",
+   "hair_after": "Shiny, smooth, highly voluminous blowout with curls on one side and curved layers on the other",
+   "setting": "Modern home apartment kitchen/living space with bright natural lighting",
+   "faces_camera": true,
+   "energy_tone": "Upbeat, confident, glamorous, and playful"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Female pop vocal track with rhythmic beats ('Every single morning... Pretty girl in control...')",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 3.75,
+   "pacing": "fast",
+   "effects": [
+    "Jump cut transformation",
+    "Text overlay with italic serif font"
+   ],
+   "ending": "Creator blows a double-handed kiss and waves both hands across the lens."
+  },
+  "notes": "Ad uses a silent aesthetic demo style designed to capture attention via visual transformation and rhythmic beat drops without verbal speech."
+ }
+}
