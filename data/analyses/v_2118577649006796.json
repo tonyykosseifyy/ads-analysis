@@ -1,0 +1,452 @@
+{
+ "media_key": "v_2118577649006796",
+ "analyzed_at": "2026-12-05T12:19:04+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "ae2ba154b04c5077faaebbb1af6edc9f5115b64c0dd8f539b8da6daf324afe59",
+ "source": {
+  "kind": "video",
+  "id": "2118577649006796",
+  "video_id": "2118577649006796",
+  "length_s": 88.721,
+  "permalink": "/reel/2118577649006796/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 88.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator times herself styling her flat hair into a bouncy salon blowout at home in under 10 minutes using the WavyTalk Blowout Boost.",
+  "full_description": "A young woman shows a tablet timer set at 00:00:00 and explains the frustration of spending ages styling hair only for it to fall flat. She introduces the WavyTalk Blowout Boost thermal round brush, demonstrating how she curls and glides each section of hair, highlighting the front fringe/bangs technique for maximum lift. She reveals her voluminous, bouncy blowout result, showcases the 20% discount offer and 30-day return policy, and finishes by displaying the timer stopped at 9 minutes and 43 seconds.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "mixed",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 70,
+    "en": 30,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "From flat hair to a bouncy blowout.",
+    "text_english": "From flat hair to a bouncy blowout."
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 7.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "إذا كل مرة بتتعبوا ع الـ styling وبتعيدوا نفس الخصلة أكتر من مرة",
+    "text_english": "If every time you get tired while styling and redo the same strand more than once"
+   },
+   {
+    "start_s": 7.5,
+    "end_s": 10.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بس بالآخر شعرك بضل flat وبلا shape",
+    "text_english": "but in the end your hair stays flat with no shape,"
+   },
+   {
+    "start_s": 10.5,
+    "end_s": 12.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بتعرفي أكيد قدي بيقهر.",
+    "text_english": "you definitely know how frustrating that is."
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 16.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كل هالوقت قدام المراية وبعدك مش satisfied بالـ results.",
+    "text_english": "All this time in front of the mirror and you're still not satisfied with the results."
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 18.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "أنا بدي bouncy blowout",
+    "text_english": "I want a bouncy blowout,"
+   },
+   {
+    "start_s": 18.3,
+    "end_s": 20.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بس كنت أتعذب لأوصل للـ volume اللي بدياه",
+    "text_english": "but I used to struggle to get the volume I wanted,"
+   },
+   {
+    "start_s": 20.9,
+    "end_s": 22.1,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بس لقيت طريقة أهين.",
+    "text_english": "until I found an easier way."
+   },
+   {
+    "start_s": 22.2,
+    "end_s": 24.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys شوفوا هالخصلة كيف أخدت shape.",
+    "text_english": "Guys, look at how this strand took shape."
+   },
+   {
+    "start_s": 24.7,
+    "end_s": 28.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيدا الـ tool اللي صرت عم بستعمله آخر فترة لأعمل my blowouts",
+    "text_english": "This is the tool I've been using recently to do my blowouts,"
+   },
+   {
+    "start_s": 28.2,
+    "end_s": 30.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "اسمه Blowout Boost من WavyTalk.",
+    "text_english": "it's called Blowout Boost from WavyTalk."
+   },
+   {
+    "start_s": 30.8,
+    "end_s": 32.7,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بكمل section by section.",
+    "text_english": "I continue section by section."
+   },
+   {
+    "start_s": 32.8,
+    "end_s": 35.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "سو باخد هالخصلة، بحط الـ brush",
+    "text_english": "So I take this strand, put the brush,"
+   },
+   {
+    "start_s": 35.4,
+    "end_s": 38.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بنزّلها عالآخر وبرجع I twist it.",
+    "text_english": "slide it down to the bottom and then I twist it."
+   },
+   {
+    "start_s": 38.1,
+    "end_s": 41.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هنا بلشت to glide it all the way down",
+    "text_english": "Here I started to glide it all the way down"
+   },
+   {
+    "start_s": 41.3,
+    "end_s": 44.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ليطلعلي بالآخر الـ shape يلي بدياه.",
+    "text_english": "so that in the end I get the shape that I want."
+   },
+   {
+    "start_s": 44.1,
+    "end_s": 48.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كل خصلة بتخلص عم يبين الـ blowout بعد أحلى.",
+    "text_english": "With each finished strand, the blowout looks even nicer."
+   },
+   {
+    "start_s": 48.1,
+    "end_s": 51.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وخصوصي لما نوصل على الـ front section، هيدا أكتر شي بيفرق.",
+    "text_english": "Especially when we get to the front section, that makes the biggest difference."
+   },
+   {
+    "start_s": 52.0,
+    "end_s": 55.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فبعلّيها لفوق بمرّق الـ brush تحتها",
+    "text_english": "So I lift it up, pass the brush underneath it,"
+   },
+   {
+    "start_s": 55.5,
+    "end_s": 58.7,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وبعدينا بخليها تنزل لحالها أنا و I'm twisting",
+    "text_english": "and then I let it fall down on its own while I'm twisting"
+   },
+   {
+    "start_s": 58.8,
+    "end_s": 63.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كرمال تنزل وتعطيني volume حلو وبيلبق على وجهي.",
+    "text_english": "so it comes down and gives me nice volume that flatters my face."
+   },
+   {
+    "start_s": 67.2,
+    "end_s": 70.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا هالـ results، bouncy مع volume.",
+    "text_english": "Look at these results, bouncy with volume."
+   },
+   {
+    "start_s": 70.5,
+    "end_s": 74.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كرمال هيك إذا بتحبي تعملي blowouts، honestly you need this tool.",
+    "text_english": "That's why if you like doing blowouts, honestly you need this tool."
+   },
+   {
+    "start_s": 74.1,
+    "end_s": 79.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "خصوصي إنه it's on sale، عاملين عليها 20% off and 30 days return.",
+    "text_english": "Especially that it's on sale, they're offering 20% off and 30 days return."
+   },
+   {
+    "start_s": 79.2,
+    "end_s": 83.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys شوفوا هالـ blowout، volume بيعقد وكله من البيت",
+    "text_english": "Guys, look at this blowout, gorgeous volume and all from home"
+   },
+   {
+    "start_s": 83.6,
+    "end_s": 88.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بس بـ 10 minutes، actually 9:43.",
+    "text_english": "in just 10 minutes, actually 9:43."
+   }
+  ],
+  "transcript_full_original": "From flat hair to a bouncy blowout. إذا كل مرة بتتعبوا ع الـ styling وبتعيدوا نفس الخصلة أكتر من مرة بس بالآخر شعرك بضل flat وبلا shape بتعرفي أكيد قدي بيقهر. كل هالوقت قدام المراية وبعدك مش satisfied بالـ results. أنا بدي bouncy blowout بس كنت أتعذب لأوصل للـ volume اللي بدياه بس لقيت طريقة أهين. Guys شوفوا هالخصلة كيف أخدت shape. هيدا الـ tool اللي صرت عم بستعمله آخر فترة لأعمل my blowouts اسمه Blowout Boost من WavyTalk. بكمل section by section. سو باخد هالخصلة، بحط الـ brush بنزّلها عالآخر وبرجع I twist it. هنا بلشت to glide it all the way down ليطلعلي بالآخر الـ shape يلي بدياه. كل خصلة بتخلص عم يبين الـ blowout بعد أحلى. وخصوصي لما نوصل على الـ front section، هيدا أكتر شي بيفرق. فبعلّيها لفوق بمرّق الـ brush تحتها وبعدينا بخليها تنزل لحالها أنا و I'm twisting كرمال تنزل وتعطيني volume حلو وبيلبق على وجهي. شوفوا هالـ results، bouncy مع volume. كرمال هيك إذا بتحبي تعملي blowouts، honestly you need this tool. خصوصي إنه it's on sale، عاملين عليها 20% off and 30 days return. Guys شوفوا هالـ blowout، volume بيعقد وكله من البيت بس بـ 10 minutes، actually 9:43.",
+  "transcript_full_english": "From flat hair to a bouncy blowout. If every time you get tired while styling and redo the same strand more than once but in the end your hair stays flat with no shape, you definitely know how frustrating that is. All this time in front of the mirror and you're still not satisfied with the results. I want a bouncy blowout, but I used to struggle to get the volume I wanted, until I found an easier way. Guys, look at how this strand took shape. This is the tool I've been using recently to do my blowouts, it's called Blowout Boost from WavyTalk. I continue section by section. So I take this strand, put the brush, slide it down to the bottom and then I twist it. Here I started to glide it all the way down so that in the end I get the shape that I want. With each finished strand, the blowout looks even nicer. Especially when we get to the front section, that makes the biggest difference. So I lift it up, pass the brush underneath it, and then I let it fall down on its own while I'm twisting so it comes down and gives me nice volume that flatters my face. Look at these results, bouncy with volume. That's why if you like doing blowouts, honestly you need this tool. Especially that it's on sale, they're offering 20% off and 30 days return. Guys, look at this blowout, gorgeous volume and all from home in just 10 minutes, actually 9:43.",
+  "word_count": 185,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.9,
+    "text": "FROM FLAT HAIR TO A BOUNCY BLOWOUT",
+    "role": "hook"
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 63.8,
+    "text": "بتتعبوا ع الـ styling / بس بالآخر شعرك بضل flat وبلا shape / قدام المراية مش satisfied بالـ results / Blowout Boost من WavyTalk",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 74.1,
+    "end_s": 79.1,
+    "text": "عليها 20% OFF AND 30 DAYS RETURN",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 83.6,
+    "end_s": 88.5,
+    "text": "البيت بس بـ 10 MINUTES",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds a tablet showing a stopwatch timer at 00:00:00 while talking to the camera.",
+    "action": "Creator starts the challenge from flat hair to bouncy blowout.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 22.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling her hair with the pink thermal brush while discussing styling struggles.",
+    "action": "She brushes and curls a strand, expressing relatable frustration about flat hair.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.0,
+    "end_s": 24.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator points to a styled curly strand of hair.",
+    "action": "Creator shows off the curl and bounce.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.6,
+    "end_s": 30.7,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds up the pink WavyTalk Blowout Boost brush facing camera.",
+    "action": "Creator presents the tool and states its name.",
+    "product_visible": true
+   },
+   {
+    "start_s": 30.7,
+    "end_s": 47.9,
+    "shot_type": "medium close-up",
+    "visual": "Tutorial demo showing how to curl sections of hair with the thermal brush.",
+    "action": "Creator places the brush, twists hair around the barrel, and glides it down.",
+    "product_visible": true
+   },
+   {
+    "start_s": 47.9,
+    "end_s": 63.8,
+    "shot_type": "close-up",
+    "visual": "Creator demonstrates styling the front fringe section upwards and rolling down.",
+    "action": "She pulls the front section up, wraps the brush underneath, and twists it to create face-framing volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 63.8,
+    "end_s": 73.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator fluffs her styled hair with both hands and smiles showing the final blowout.",
+    "action": "She reveals the complete bouncy blowout result and holds the tool.",
+    "product_visible": true
+   },
+   {
+    "start_s": 73.9,
+    "end_s": 79.1,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the brush and gesturing with her finger regarding the sale offer.",
+    "action": "She announces the 20% discount and 30-day return policy.",
+    "product_visible": true
+   },
+   {
+    "start_s": 79.1,
+    "end_s": 83.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator showing the full volume and body of her hair.",
+    "action": "She shakes her bouncy hair admiring the volume.",
+    "product_visible": false
+   },
+   {
+    "start_s": 83.5,
+    "end_s": 88.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the tablet up to the camera showing the stopwatch stopped at 09:43.",
+    "action": "She proves she completed the full blowout in under 10 minutes.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera holding a tablet stopwatch displaying 00:00:00 with text 'FROM FLAT'.",
+   "visual_0_3s": "Creator talking to camera holding a tablet stopwatch ready to time her blowout session.",
+   "spoken_0_3s": "From flat hair to a bouncy blowout.",
+   "text_0_3s": "FROM FLAT HAIR TO A BOUNCY BLOWOUT",
+   "hook_type": "tutorial_promise",
+   "hook_type_secondary": "problem_callout",
+   "pattern_interrupt": "Using an iPad stopwatch to time the entire hair routine creates immediate curiosity and proof."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Timed challenge hook setting the timer at 00:00",
+    "Relatable problem callout of endless styling that still falls flat",
+    "Introduction of WavyTalk Blowout Boost tool",
+    "Step-by-step tutorial on side sections",
+    "Front section technique breakdown for maximum face-framing volume",
+    "Final result showcase with bouncy volume",
+    "Urgency and discount offer (20% off, 30 days return)",
+    "Timer reveal proof showing the whole blowout took only 9:43"
+   ],
+   "main_angle": "saves_time",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Transforms flat hair into a bouncy blowout in under 10 minutes (9:43)",
+    "Gives salon-like volume at home easily",
+    "Works section by section with simple glide-and-twist motion"
+   ],
+   "pain_points": [
+    "Spending too much time in front of the mirror",
+    "Restyling the same section repeatedly",
+    "Hair remaining flat and shapeless despite styling effort"
+   ],
+   "objections_handled": [
+    "Takes too long to do hair at home (proven with timer under 10 mins)",
+    "Too complicated to get salon volume (broken down into easy steps)",
+    "Risk of buying hair tools online (addressed via 30 days return and 20% discount)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional round brush and hairdryer blowout methods"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 3.5,
+   "first_used_on_hair_s": 3.8,
+   "final_result_shown_s": 64.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "20% off and 30 days return",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "It's on sale",
+   "cta_spoken": "Honestly you need this tool",
+   "cta_on_screen": "",
+   "cta_at_s": 72.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long, flat, dark brown/black straight hair",
+   "hair_after": "Voluminous, bouncy blowout with curled ends and lifted roots",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, energetic, articulate and convincing"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Upbeat, light modern pop/electronic background track underneath voice",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 11,
+   "avg_shot_length_s": 8.0,
+   "pacing": "medium",
+   "effects": [
+    "burned-in karaoke captions",
+    "speed cut transitions between hair sections"
+   ],
+   "ending": "Creator holds up the tablet showing the timer clocked at 09:43 with a satisfied smile."
+  },
+  "notes": "Clear performance UGC format utilizing a live stopwatch to deliver on a 'saves time' and 'effortless salon blowout' value proposition for the Lebanese market."
+ }
+}

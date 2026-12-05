@@ -1,0 +1,821 @@
+{
+ "media_key": "v_2389341251903056",
+ "analyzed_at": "2026-12-05T12:19:05+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "f0646d782737b0c596d045e336325bd903b81b8868e11ea3fd33fba2d0909ddb",
+ "source": {
+  "kind": "video",
+  "id": "2389341251903056",
+  "video_id": "2389341251903056",
+  "length_s": 89.496,
+  "permalink": "/reel/2389341251903056/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 89.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator demos the Wavytalk thermal brush, explaining how she achieves a fast bouncy blowout at home in under ten minutes.",
+  "full_description": "A young Lebanese woman demonstrates styling her hair using the pink Wavytalk thermal blowout brush. She opens by calling out the frustration of spending time in front of the mirror only to end up with flat hair. She demonstrates sectioning and twisting her hair through the heated round brush, specifically detailing how to style the front bangs section for volume. She shows the final bouncy blowout results, highlights an ongoing 20% off sale with a 30-day return policy, and proves it took under 10 minutes by displaying a tablet timer showing 9:43.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "mixed",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 75,
+    "en": 25,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "نفس الـ hairstyle كل يوم؟ أكيد لا.",
+    "text_english": "Same hairstyle every day? Definitely not."
+   },
+   {
+    "start_s": 2.1,
+    "end_s": 4.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "اليوم حنغيّرها على a bouncy blowout.",
+    "text_english": "Today we're changing it to a bouncy blowout."
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 8.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "إذا كل مرة بتتعبوا عالـ styling وبتعيدوا نفس الخصلة أكتر من مرة،",
+    "text_english": "If every time you struggle with styling and repeat the same strand more than once,"
+   },
+   {
+    "start_s": 8.1,
+    "end_s": 11.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بس بالآخر شعرك بضل flat وبلا shape،",
+    "text_english": "and in the end your hair stays flat and shapeless,"
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 13.4,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بتعرفي أكيد قديش بيقهر.",
+    "text_english": "you definitely know how frustrating it is."
+   },
+   {
+    "start_s": 13.4,
+    "end_s": 17.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كل هالوقت قدام المراية وبعدك مش satisfied بالـ results؟",
+    "text_english": "All this time in front of the mirror and you're still not satisfied with the results?"
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 22.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "أنا بدّي bouncy blowout بس كنت اتعذب لأوصل للـ volume اللي بدّي ياه، كان بدّي طريقة أهين.",
+    "text_english": "I want a bouncy blowout but I used to struggle to get the volume I wanted, I wanted an easier way."
+   },
+   {
+    "start_s": 22.2,
+    "end_s": 25.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys شوفوا هالخصلة كيف أخدت shape.",
+    "text_english": "Guys look at this strand how it took shape."
+   },
+   {
+    "start_s": 25.5,
+    "end_s": 31.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيدا الـ tool اللي صرلي عم بستعمله آخر فترة لأعمل my blowouts، اسمه Thermal Brush من Wavytalk.",
+    "text_english": "This is the tool I've been using recently to do my blowouts, it's called Thermal Brush from Wavytalk."
+   },
+   {
+    "start_s": 31.2,
+    "end_s": 44.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بكمّل section by section. فـ باخد هالخصلة، بحط الـ brush، بنزلها عالآخر، برجع I twist، وهون بلّشت to glide it all the way down ليطلعلي بالآخر الـ shape اللي بدي ياه.",
+    "text_english": "I continue section by section. So I take this strand, place the brush, glide it all the way down, then I twist, and here I start to glide it all the way down so in the end I get the shape that I want."
+   },
+   {
+    "start_s": 44.5,
+    "end_s": 48.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كل خصلة بتخلص، عم ببيّن الـ blowout بعد أحلى.",
+    "text_english": "With every strand finished, the blowout looks even prettier."
+   },
+   {
+    "start_s": 48.9,
+    "end_s": 52.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وخصوصي لما نوصل على الـ front section، هيدا أكتر شي بفرق.",
+    "text_english": "And especially when we get to the front section, this makes the biggest difference."
+   },
+   {
+    "start_s": 52.6,
+    "end_s": 56.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فـ بعليها لفوق، بمرق الـ brush تحتها،",
+    "text_english": "So I lift it up, pass the brush underneath it,"
+   },
+   {
+    "start_s": 56.1,
+    "end_s": 104.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وبعدين بخليها تنزل لحالها أنا و I'm twisting كرمال تنزل وتعطيني volume حلو وبيلبق على وجهي.",
+    "text_english": "and then I let it fall naturally while I'm twisting so it falls and gives me nice volume that flatters my face."
+   },
+   {
+    "start_s": 104.5,
+    "end_s": 111.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا هالـ results! Bouncy مع volume!",
+    "text_english": "Look at these results! Bouncy with volume!"
+   },
+   {
+    "start_s": 111.0,
+    "end_s": 115.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كرمال هيك، إذا بتحبي تعملي blowouts، honestly you need this tool.",
+    "text_english": "That's why, if you love doing blowouts, honestly you need this tool."
+   },
+   {
+    "start_s": 115.2,
+    "end_s": 120.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "خصوصي إنه it's on sale وعاملين عليها 20% off and 30 days return.",
+    "text_english": "Especially that it's on sale and they have 20% off and 30 days return."
+   },
+   {
+    "start_s": 120.2,
+    "end_s": 124.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "و guys شوفوا هالـ blowout! Volume بيعقد!",
+    "text_english": "And guys look at this blowout! Stunning volume!"
+   },
+   {
+    "start_s": 124.0,
+    "end_s": 129.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وكله من البيت بس بـ 10 minutes. Actually 9:43!",
+    "text_english": "And all from home in just 10 minutes. Actually 9:43!"
+   }
+  ],
+  "transcript_full_original": "نفس الـ hairstyle كل يوم؟ أكيد لا. اليوم حنغيّرها على a bouncy blowout. إذا كل مرة بتتعبوا عالـ styling وبتعيدوا نفس الخصلة أكتر من مرة، بس بالآخر شعرك بضل flat وبلا shape، بتعرفي أكيد قديش بيقهر. كل هالوقت قدام المراية وبعدك مش satisfied بالـ results؟ أنا بدّي bouncy blowout بس كنت اتعذب لأوصل للـ volume اللي بدّي ياه، كان بدّي طريقة أهين. Guys شوفوا هالخصلة كيف أخدت shape. هيدا الـ tool اللي صرلي عم بستعمله آخر فترة لأعمل my blowouts، اسمه Thermal Brush من Wavytalk. بكمّل section by section. فـ باخد هالخصلة، بحط الـ brush، بنزلها عالآخر، برجع I twist، وهون بلّشت to glide it all the way down ليطلعلي بالآخر الـ shape اللي بدي ياه. كل خصلة بتخلص، عم ببيّن الـ blowout بعد أحلى. وخصوصي لما نوصل على الـ front section، هيدا أكتر شي بفرق. فـ بعليها لفوق، بمرق الـ brush تحتها، وبعدين بخليها تنزل لحالها أنا و I'm twisting كرمال تنزل وتعطيني volume حلو وبيلبق على وجهي. شوفوا هالـ results! Bouncy مع volume! كرمال هيك، إذا بتحبي تعملي blowouts، honestly you need this tool. خصوصي إنه it's on sale وعاملين عليها 20% off and 30 days return. و guys شوفوا هالـ blowout! Volume بيعقد! وكله من البيت بس بـ 10 minutes. Actually 9:43!",
+  "transcript_full_english": "Same hairstyle every day? Definitely not. Today we're changing it to a bouncy blowout. If every time you struggle with styling and repeat the same strand more than once, and in the end your hair stays flat and shapeless, you definitely know how frustrating it is. All this time in front of the mirror and you're still not satisfied with the results? I want a bouncy blowout but I used to struggle to get the volume I wanted, I wanted an easier way. Guys look at this strand how it took shape. This is the tool I've been using recently to do my blowouts, it's called Thermal Brush from Wavytalk. I continue section by section. So I take this strand, place the brush, glide it all the way down, then I twist, and here I start to glide it all the way down so in the end I get the shape that I want. With every strand finished, the blowout looks even prettier. And especially when we get to the front section, this makes the biggest difference. So I lift it up, pass the brush underneath it, and then I let it fall naturally while I'm twisting so it falls and gives me nice volume that flatters my face. Look at these results! Bouncy with volume! That's why, if you love doing blowouts, honestly you need this tool. Especially that it's on sale and they have 20% off and 30 days return. And guys look at this blowout! Stunning volume! And all from home in just 10 minutes. Actually 9:43!",
+  "word_count": 218,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "اليوم",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 3.8,
+    "text": "حنغيرها على",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 5.0,
+    "text": "إذا كل مرة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 5.0,
+    "end_s": 6.1,
+    "text": "بتتعبوا عالـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 6.1,
+    "end_s": 7.1,
+    "text": "وبتعيدوا نفس",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.1,
+    "end_s": 8.0,
+    "text": "الخصلة أكتر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 8.0,
+    "end_s": 8.8,
+    "text": "من مرة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 8.8,
+    "end_s": 9.9,
+    "text": "شعرك بضل",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 11.2,
+    "text": "وبلا FLAT",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 12.4,
+    "text": "بتعرفي أكيد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 13.7,
+    "text": "قديه بيقهر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.7,
+    "end_s": 14.9,
+    "text": "قدام المراية",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.9,
+    "end_s": 15.6,
+    "text": "وبعدك مش",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 16.5,
+    "text": "SATISFIED",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 17.5,
+    "text": "RESULTS",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 18.8,
+    "text": "BOUNCY",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.8,
+    "end_s": 20.0,
+    "text": "بس كنت اتعذب",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 20.0,
+    "end_s": 21.3,
+    "text": "لأوصل للـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.3,
+    "end_s": 22.4,
+    "text": "أهين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 23.3,
+    "text": "شوفوا",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 23.3,
+    "end_s": 24.3,
+    "text": "هالخصلة كيف",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 25.5,
+    "text": "أخدت SHAPE",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 25.5,
+    "end_s": 26.6,
+    "text": "هيدا الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 26.6,
+    "end_s": 28.0,
+    "text": "بستعمله آخر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 29.5,
+    "text": "BLOWOUTS",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 29.5,
+    "end_s": 30.5,
+    "text": "اسمه",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 31.8,
+    "text": "WAVY TALK",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 31.8,
+    "end_s": 33.1,
+    "text": "بكمل SECTION",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 33.1,
+    "end_s": 34.0,
+    "text": "BY SECTION",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 34.0,
+    "end_s": 35.1,
+    "text": "هالخصلة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 35.1,
+    "end_s": 36.2,
+    "text": "BRUSH",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 36.2,
+    "end_s": 37.6,
+    "text": "عالأخر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 37.6,
+    "end_s": 39.0,
+    "text": "برجع I TWIST",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 39.0,
+    "end_s": 40.2,
+    "text": "هنا بلشت",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 40.2,
+    "end_s": 41.5,
+    "text": "GLIDE IT ALL",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 42.6,
+    "text": "THE WAY DOWN",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 42.6,
+    "end_s": 43.6,
+    "text": "ليطلع لي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 43.6,
+    "end_s": 44.5,
+    "text": "بالاخر الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 44.5,
+    "end_s": 45.4,
+    "text": "بدي يا",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 45.4,
+    "end_s": 46.4,
+    "text": "كل خصلة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 46.4,
+    "end_s": 47.4,
+    "text": "عم ببين الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 47.4,
+    "end_s": 48.3,
+    "text": "بعد BLOWOUT",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 48.3,
+    "end_s": 49.3,
+    "text": "أحلى",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 49.3,
+    "end_s": 50.4,
+    "text": "وخصوصي لما",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 50.4,
+    "end_s": 51.5,
+    "text": "نوصل على الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 51.5,
+    "end_s": 52.4,
+    "text": "SECTION",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 52.4,
+    "end_s": 53.6,
+    "text": "هيدا أكثر شي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 53.6,
+    "end_s": 54.8,
+    "text": "فبعليها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 54.8,
+    "end_s": 55.8,
+    "text": "بمرق الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 55.8,
+    "end_s": 56.7,
+    "text": "تحتها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 56.7,
+    "end_s": 57.5,
+    "text": "وبعدين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 57.5,
+    "end_s": 58.7,
+    "text": "بخيلها تنزل",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 58.7,
+    "end_s": 59.8,
+    "text": "لحالها انا",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 59.8,
+    "end_s": 61.1,
+    "text": "TWISTING",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 61.1,
+    "end_s": 62.1,
+    "text": "كرمال تنزل",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 62.1,
+    "end_s": 63.2,
+    "text": "وتعطيني",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 63.2,
+    "end_s": 64.2,
+    "text": "وبيلبق على",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 64.2,
+    "end_s": 65.0,
+    "text": "وجهي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 68.5,
+    "end_s": 69.8,
+    "text": "RESULTS",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 69.8,
+    "end_s": 71.0,
+    "text": "مع BOUNCY",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 71.0,
+    "end_s": 72.3,
+    "text": "كرمال هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 72.3,
+    "end_s": 73.5,
+    "text": "إذا بتحبي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 73.5,
+    "end_s": 74.8,
+    "text": "HONESTLY YOU",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 74.8,
+    "end_s": 76.1,
+    "text": "خصوصي إنه",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 76.1,
+    "end_s": 77.2,
+    "text": "IT'S ON SALE",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 77.2,
+    "end_s": 78.4,
+    "text": "%وعاملين عليها 20",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 78.4,
+    "end_s": 79.5,
+    "text": "OFF AND 30",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 79.5,
+    "end_s": 80.5,
+    "text": "DAYS",
+    "role": "benefit"
+   },
+   {
+    "start_s": 80.5,
+    "end_s": 81.6,
+    "text": "شوفوا GUYS و",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 81.6,
+    "end_s": 82.7,
+    "text": "BLOWOUT",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 82.7,
+    "end_s": 83.8,
+    "text": "بيعقد VOLUME",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 83.8,
+    "end_s": 84.8,
+    "text": "وكله من",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 84.8,
+    "end_s": 86.2,
+    "text": "البيت بس بـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 86.2,
+    "end_s": 89.0,
+    "text": "9:43",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "shot_type": "medium selfie",
+    "visual": "Young woman holding the pink Wavytalk thermal brush in front of camera, talking directly to viewer with half-pinned hair.",
+    "action": "She introduces the video talking about hairstyles and shows the thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 22.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator begins demonstrating the thermal brush on a lower hair strand while talking about the pain points of flat hair.",
+    "action": "She rolls and pulls the heated round brush through a hair section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.2,
+    "end_s": 25.5,
+    "shot_type": "medium selfie",
+    "visual": "Creator pointing to the styled strand that has acquired a soft, defined curl.",
+    "action": "She points to the curled hair strand and smiles.",
+    "product_visible": true
+   },
+   {
+    "start_s": 25.5,
+    "end_s": 31.2,
+    "shot_type": "close-up",
+    "visual": "Creator holds the pink Wavytalk thermal brush upright in front of her chest facing the camera.",
+    "action": "She presents the brush and names the product brand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 31.2,
+    "end_s": 44.5,
+    "shot_type": "medium shot",
+    "visual": "Step-by-step styling of another side section of hair.",
+    "action": "She wraps hair around the barrel, twists it, and glides it down to create curl and volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 44.5,
+    "end_s": 48.9,
+    "shot_type": "medium selfie",
+    "visual": "Creator talking to camera holding the brush horizontally, admiring the curled strand.",
+    "action": "She speaks about how each strand improves the look.",
+    "product_visible": true
+   },
+   {
+    "start_s": 48.9,
+    "end_s": 104.5,
+    "shot_type": "medium shot",
+    "visual": "Styling the front curtain bangs section upwards and rolling backwards.",
+    "action": "She brushes the front hair upwards, twists the brush through her bangs, and lets it fall into soft face-framing layers.",
+    "product_visible": true
+   },
+   {
+    "start_s": 104.5,
+    "end_s": 111.0,
+    "shot_type": "medium selfie",
+    "visual": "Creator running her fingers through her finished, voluminous, bouncy hair.",
+    "action": "She fluffs and shakes her hair, showing off the bounce and volume.",
+    "product_visible": false
+   },
+   {
+    "start_s": 111.0,
+    "end_s": 120.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the thermal brush again while delivering the offer details.",
+    "action": "She gestures with her fingers while explaining the 20% discount and 30-day return.",
+    "product_visible": true
+   },
+   {
+    "start_s": 120.2,
+    "end_s": 124.0,
+    "shot_type": "medium selfie",
+    "visual": "Creator turns her head slightly showing off the full side and back volume.",
+    "action": "She runs her hand under her hair to showcase bounce.",
+    "product_visible": false
+   },
+   {
+    "start_s": 124.0,
+    "end_s": 89.0,
+    "shot_type": "medium shot",
+    "visual": "Creator holds up a tablet stopwatch showing the elapsed time: 09:43.",
+    "action": "She holds the tablet towards the camera proving the styling took 9 minutes and 43 seconds.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holds up the pink thermal brush and directly asks viewer about having the same hairstyle every day.",
+   "visual_0_3s": "Creator looks straight into the lens holding the thermal brush and smiling.",
+   "spoken_0_3s": "نفس الـ hairstyle كل يوم؟ أكيد لا. اليوم حنغيّرها على a bouncy blowout.",
+   "text_0_3s": "اليوم / حنغيرها على",
+   "hook_type": "question",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "Direct question challenging everyday hair routine followed immediately by promising a bouncy blowout transformation."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Relatable hook questioning boring everyday hair",
+    "Pain points: flat hair, wasting time in front of mirror without satisfaction",
+    "Product reveal and name callout (Wavytalk Thermal Brush)",
+    "Step-by-step tutorial including regular sectioning and front bang styling for volume",
+    "Result reveal displaying bouncy curls and voluminous hair",
+    "Special offer and guarantee: 20% off and 30-day return",
+    "Proof of time efficiency showing stopwatch on tablet (under 10 mins)"
+   ],
+   "main_angle": "volume_and_bounce",
+   "secondary_angles": [
+    "saves_time",
+    "salon_result_at_home",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Gives salon-worthy bouncy blowout with volume at home",
+    "Takes under 10 minutes (timed at 9 minutes 43 seconds)",
+    "Eliminates flat and shapeless hair results"
+   ],
+   "pain_points": [
+    "Repeating the same strand multiple times without good results",
+    "Hair remaining flat and shapeless despite styling effort",
+    "Spending too much time in front of the mirror unsatisfied"
+   ],
+   "objections_handled": [
+    "Takes too long to do a proper blowout at home (proven with stopwatch under 10 minutes)",
+    "Risk of buying an ineffective tool (handled by 30-day money-back guarantee)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional round brush and hair dryer styling method"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Brush (Blowout Boost)"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 4.1,
+   "final_result_shown_s": 65.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "20% off and 30 days return",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "it's on sale",
+   "cta_spoken": "Honestly you need this tool",
+   "cta_on_screen": "",
+   "cta_at_s": 71.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Long, dark brown, straight/flat with top section pinned back",
+   "hair_after": "Voluminous, styled bouncy blowout with soft wave curls at ends",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Warm, authentic, upbeat, informative"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Subtle upbeat instrumental pop background track under direct creator speech.",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 11,
+   "avg_shot_length_s": 8.1,
+   "pacing": "medium",
+   "effects": [
+    "Animated word-by-word synced subtitles"
+   ],
+   "ending": "Creator holds an iPad displaying stopwatch timer at 9:43 showing proof of fast styling."
+  },
+  "notes": "Ad is tailored to Lebanese consumers, utilizing Lebanese Arabic mixed with common English beauty and hair styling terminology."
+ }
+}

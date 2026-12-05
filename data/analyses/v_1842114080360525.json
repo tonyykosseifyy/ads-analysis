@@ -1,0 +1,319 @@
+{
+ "media_key": "v_1842114080360525",
+ "analyzed_at": "2026-12-05T12:18:36+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "65f6f5142104778a6c5d2bebffe9abd17737017d1aba8ec8af22573bcd07cdd7",
+ "source": {
+  "kind": "video",
+  "id": "1842114080360525",
+  "video_id": "1842114080360525",
+  "length_s": 32.766,
+  "permalink": "/reel/1842114080360525/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 32.96,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A female creator demonstrates how to achieve an effortless 'lazy girl blowout' in under 10 minutes using the Wavytalk Blowout Boost thermal brush.",
+  "full_description": "A beauty creator presents a quick hair styling routine titled 'Lazy Girl Blowout - 10 minute routine'. She showcases a quick before-and-after preview of her hair, introduces the Wavytalk Blowout Boost Thermal Brush, demonstrates curling sections of her hair from root to ends, explains key features such as five heat settings and negative ion frizz control, styles her bangs, and shows the bouncy, voluminous salon-quality final look.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Lazy girl blowout in just 10 minutes, say less.",
+    "text_english": "Lazy girl blowout in just 10 minutes, say less."
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 8.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "If you love that fresh salon blowout look but you cannot be bothered to be spending ages doing your hair, then you need to try this tool.",
+    "text_english": "If you love that fresh salon blowout look but you cannot be bothered to be spending ages doing your hair, then you need to try this tool."
+   },
+   {
+    "start_s": 8.0,
+    "end_s": 12.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is the Wavytalk Blowout Boost thermal brush and it's honestly so easy to use.",
+    "text_english": "This is the Wavytalk Blowout Boost thermal brush and it's honestly so easy to use."
+   },
+   {
+    "start_s": 12.9,
+    "end_s": 20.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm using it on freshly washed, dry hair, just working through each section with slight tension and moving up the barrel to create that smooth, bouncy finish.",
+    "text_english": "I'm using it on freshly washed, dry hair, just working through each section with slight tension and moving up the barrel to create that smooth, bouncy finish."
+   },
+   {
+    "start_s": 20.0,
+    "end_s": 26.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It has five temperature settings so you can choose what works best for your hair type, as well as negative ion technology to help reduce frizz.",
+    "text_english": "It has five temperature settings so you can choose what works best for your hair type, as well as negative ion technology to help reduce frizz."
+   },
+   {
+    "start_s": 26.3,
+    "end_s": 32.96,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And I'm left with smooth, shiny, voluminous hair. No complicated styling routine, just one tool for the effortless salon style blowout.",
+    "text_english": "And I'm left with smooth, shiny, voluminous hair. No complicated styling routine, just one tool for the effortless salon style blowout."
+   }
+  ],
+  "transcript_full_original": "Lazy girl blowout in just 10 minutes, say less. If you love that fresh salon blowout look but you cannot be bothered to be spending ages doing your hair, then you need to try this tool. This is the Wavytalk Blowout Boost thermal brush and it's honestly so easy to use. I'm using it on freshly washed, dry hair, just working through each section with slight tension and moving up the barrel to create that smooth, bouncy finish. It has five temperature settings so you can choose what works best for your hair type, as well as negative ion technology to help reduce frizz. And I'm left with smooth, shiny, voluminous hair. No complicated styling routine, just one tool for the effortless salon style blowout.",
+  "transcript_full_english": "Lazy girl blowout in just 10 minutes, say less. If you love that fresh salon blowout look but you cannot be bothered to be spending ages doing your hair, then you need to try this tool. This is the Wavytalk Blowout Boost thermal brush and it's honestly so easy to use. I'm using it on freshly washed, dry hair, just working through each section with slight tension and moving up the barrel to create that smooth, bouncy finish. It has five temperature settings so you can choose what works best for your hair type, as well as negative ion technology to help reduce frizz. And I'm left with smooth, shiny, voluminous hair. No complicated styling routine, just one tool for the effortless salon style blowout.",
+  "word_count": 110,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.8,
+    "text": "Lazy girl blowout\n10 minute routine",
+    "role": "hook"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 32.96,
+    "text": "Dynamic burned-in word captions following speech",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 0.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator demonstrating curling a front section of hair with the pink Wavytalk brush.",
+    "action": "Twisting the brush into hair briefly as a teaser.",
+    "product_visible": true
+   },
+   {
+    "start_s": 0.8,
+    "end_s": 1.7,
+    "shot_type": "medium shot",
+    "visual": "Creator facing camera showing unstyled, straight/slightly messy hair.",
+    "action": "Showing the 'before' hair state looking straight into camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 1.7,
+    "end_s": 2.8,
+    "shot_type": "medium shot",
+    "visual": "Creator smiling with full blowout waves.",
+    "action": "Showing the final result bouncy blowout smile as instant payoff.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.8,
+    "end_s": 3.8,
+    "shot_type": "close-up",
+    "visual": "Close-up of the Wavytalk brush handle and digital temperature display.",
+    "action": "Creator turning on the device and adjusting temperature settings.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 7.4,
+    "shot_type": "medium close-up",
+    "visual": "Creator wrapping hair section around the thermal brush barrel.",
+    "action": "Rolling hair through the brush and unwinding to demonstrate curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 10.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling the lower section of hair on camera.",
+    "action": "Gliding the thermal brush down and wrapping ends smoothly.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.9,
+    "end_s": 12.0,
+    "shot_type": "medium shot",
+    "visual": "Creator showing half-done hair with clip on top.",
+    "action": "Looking into camera showing symmetric styled lower layers.",
+    "product_visible": false
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 14.0,
+    "shot_type": "close-up",
+    "visual": "Creator styling side layer near ear, releasing soft wave.",
+    "action": "Twisting brush out to reveal a smooth curled strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 17.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding upper section clip and brushing mid-lengths.",
+    "action": "Demonstrating tension and barrel roll.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 20.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator wrapping crown section around the barrel with both hands.",
+    "action": "Rolling hair upwards towards roots, smiling at camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.0,
+    "end_s": 22.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator gently releasing curl from brush.",
+    "action": "Unwinding a defined voluminous bouncy curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.8,
+    "end_s": 24.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling front curtain bangs upwards and backwards.",
+    "action": "Rolling front fringe back with the thermal brush for lift.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 26.2,
+    "shot_type": "close-up",
+    "visual": "Creator showing shiny strand up close and running hand through it.",
+    "action": "Displaying frizz-free texture and shine under indoor lighting.",
+    "product_visible": false
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 30.5,
+    "shot_type": "medium shot",
+    "visual": "Creator admiring and shaking out her full voluminous hair with both hands.",
+    "action": "Fluffing her styled hair, smiling and posing from side to side.",
+    "product_visible": false
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 32.96,
+    "shot_type": "medium shot",
+    "visual": "Creator holding the Wavytalk Blowout Boost brush next to her face and smiling.",
+    "action": "Holding up product beside her finished blowout hairstyle.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator rolling hair around the pink thermal brush with overlay text 'Lazy girl blowout'.",
+   "visual_0_3s": "Fast cuts showing brush in action, before look (straight/limp hair), and fully styled voluminous blowout.",
+   "spoken_0_3s": "Lazy girl blowout in just 10 minutes, say less.",
+   "text_0_3s": "Lazy girl blowout 10 minute routine",
+   "hook_type": "before_after",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Rapid 1-second cuts between demo snippet, flat 'before' look, and glamorous 'after' smile."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Relatable hook targeting busy/lazy routine",
+    "Quick before-and-after proof",
+    "Product introduction and ease of use claim",
+    "Step-by-step technique breakdown (tension and barrel movement)",
+    "Technical specs highlight (5 heat settings, negative ions)",
+    "Final look celebration and product showcase"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "easy_for_beginners",
+    "volume_and_bounce",
+    "frizz_or_curly_solution"
+   ],
+   "key_claims": [
+    "Achieves blowout in 10 minutes or less",
+    "Salon blowout look at home",
+    "5 temperature settings for every hair type",
+    "Negative ion technology helps reduce frizz",
+    "Only one tool needed without complicated routines"
+   ],
+   "pain_points": [
+    "Spending ages doing hair",
+    "Complicated styling routines with multiple tools",
+    "Frizzy or flat hair"
+   ],
+   "objections_handled": [
+    "Takes too much time (reframed as a 10-minute 'lazy girl' routine)",
+    "Hard to master (uses simple brush motion with light tension)",
+    "Causes frizz or heat damage (negative ion technology and adjustable heat)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional salon blowouts / multi-step styling routines"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 1.7,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Medium-to-long straight/wavy caramel blonde hair, freshly washed and blow-dried without shape",
+   "hair_after": "Voluminous, shiny, bouncy salon blowout with curled ends and curtain bang sweep",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Warm, confident, upbeat and conversational"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Subtle upbeat lo-fi pop background music beneath creator's voice",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 13,
+   "avg_shot_length_s": 2.5,
+   "pacing": "fast",
+   "effects": [
+    "Quick cuts between styling stages",
+    "Dynamic auto-generated word-by-word subtitles"
+   ],
+   "ending": "Creator holds the pink thermal brush next to her face, smiling proudly at the finished blowout."
+  },
+  "notes": "Original English UGC repurposed by WavyTalk Lebanon ad account targeting Lebanese consumers interested in salon blowout dupes."
+ }
+}

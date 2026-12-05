@@ -1,0 +1,428 @@
+{
+ "media_key": "v_5142536845973735",
+ "analyzed_at": "2026-12-05T12:18:55+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "39a714f7cf22289ba56ff844b167d63bcd8cf7622c44e612e5914e69060226f3",
+ "source": {
+  "kind": "video",
+  "id": "5142536845973735",
+  "video_id": "5142536845973735",
+  "length_s": 78.7,
+  "permalink": "/reel/5142536845973735/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 78.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator explains how switching to the WavyTalk Turblow Pro hair dryer with diffuser stopped her curly hair from frizzing and cuts drying time safely.",
+  "full_description": "A young woman stands in her bathroom in a white bathrobe, showing her wet, frizzy curls and explaining the mistake she used to make: blasting her hair on maximum heat to dry it faster, which only ruined her curls and caused extreme frizz in humidity. She introduces the pink WavyTalk Turblow Pro hair dryer equipped with a bowl diffuser, demonstrates diffusing her long wavy/curly hair, shows the temperature controls and airflow, and details key features including high-speed airflow, cold and warm alternating cycle, and ionic technology. She reveals her bouncy, defined, frizz-free curls and concludes by pitching the November discount (up to 33% off) and 30-day return policy.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "mixed",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 75,
+    "en": 25,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en",
+    "arabizi"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ما كنت عارفة إنه طريقة تنشيف شعري هي اللي عم تخليه ينفش.",
+    "text_english": "I didn't know that the way I dry my hair was what was making it poof up."
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 8.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ع طول كنت مفكرة إنه إذا بدّي شعري ينشف أسرع، لازم علّي الـ heat.",
+    "text_english": "I always thought that if I wanted my hair to dry faster, I had to turn up the heat."
+   },
+   {
+    "start_s": 8.2,
+    "end_s": 13.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فبعد كل shower، كنت اختار أعلى temperature وقول: يلا، هيك بيخلص أسرع.",
+    "text_english": "So after every shower, I used to pick the highest temperature and say: come on, this way it finishes faster."
+   },
+   {
+    "start_s": 13.0,
+    "end_s": 19.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بس النتيجة كانت العكس: الـ bathroom يصير سخن، الـ ends ينشفوا قبل الـ roots، ويضل في sections بعدها مش ناشفة.",
+    "text_english": "But the result was the opposite: the bathroom gets hot, the ends dry before the roots, and sections still stay damp."
+   },
+   {
+    "start_s": 19.4,
+    "end_s": 22.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "وبس اضهر من البيت عالرطوبة، شعري يرجع ينفش.",
+    "text_english": "And as soon as I leave the house into the humidity, my hair puffs right back up."
+   },
+   {
+    "start_s": 22.8,
+    "end_s": 26.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ما كنت عارفة إنه المشكلة مش بشعري، كانت بطريقة الـ drying.",
+    "text_english": "I didn't know that the problem wasn't my hair, it was my drying method."
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 32.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كرمال هيك جرّبت WavyTalk Turblow Pro. الـ high speed airflow بيمرّق الهواء قوي وسريع بين الخصل لينشفوا بسرعة،",
+    "text_english": "That's why I tried the WavyTalk Turblow Pro. The high speed airflow pushes air strongly and quickly between strands to dry fast,"
+   },
+   {
+    "start_s": 32.5,
+    "end_s": 39.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بلا ما يضل الـ heat قوي على نفس الـ section لوقت طويل. هيك بينشف up to 5x faster من الـ dryer العادي.",
+    "text_english": "without intense heat staying on the same section for too long. That way it dries up to 5x faster than a regular dryer."
+   },
+   {
+    "start_s": 39.4,
+    "end_s": 44.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "في كمان cold and warm cycle، الـ dryer بيغيّر لحاله بين هواء دافي وبارد.",
+    "text_english": "It also has a cold and warm cycle; the dryer alternates on its own between warm and cool air."
+   },
+   {
+    "start_s": 44.0,
+    "end_s": 48.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيك شعرك ما بيضل تحت الـ heat continuously، فالـ heat damage بيخف.",
+    "text_english": "This way your hair doesn't stay continuously under heat, so heat damage is reduced."
+   },
+   {
+    "start_s": 48.4,
+    "end_s": 54.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "It uses a new and advanced ionic technology بتساعد تخفف الـ frizz، والـ results بيطلعوا smoother وshinier.",
+    "text_english": "It uses a new and advanced ionic technology that helps reduce frizz, and the results turn out smoother and shinier."
+   },
+   {
+    "start_s": 54.8,
+    "end_s": 59.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "يعني حتى لو طلعتِ بالرطوبة كل النهار، شعرك ما راح ينفش ولا شوي.",
+    "text_english": "Meaning even if you go out in humidity all day, your hair won't poof up at all."
+   },
+   {
+    "start_s": 59.8,
+    "end_s": 64.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفي الـ result: الـ roots نشفوا، الـ frizz خفّ، والـ curls ضلّوا مرتبين وdefined.",
+    "text_english": "Look at the result: the roots are dry, frizz is gone, and curls stay neat and defined."
+   },
+   {
+    "start_s": 64.6,
+    "end_s": 68.7,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Turns out شعري ما كان بدو heat أكتر، كان بدو طريقة drying أذكى.",
+    "text_english": "Turns out my hair didn't need more heat, it needed a smarter drying method."
+   },
+   {
+    "start_s": 68.7,
+    "end_s": 78.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيدا أحلى وقت لحتى تجرّبي الـ WavyTalk Turblow Pro، plus عندك الـ November discount up to 33% off مع 30 نهار to return.",
+    "text_english": "This is the best time to try the WavyTalk Turblow Pro, plus you have the November discount up to 33% off with 30 days to return."
+   }
+  ],
+  "transcript_full_original": "ما كنت عارفة إنه طريقة تنشيف شعري هي اللي عم تخليه ينفش. ع طول كنت مفكرة إنه إذا بدّي شعري ينشف أسرع، لازم علّي الـ heat. فبعد كل shower، كنت اختار أعلى temperature وقول: يلا، هيك بيخلص أسرع. بس النتيجة كانت العكس: الـ bathroom يصير سخن، الـ ends ينشفوا قبل الـ roots، ويضل في sections بعدها مش ناشفة. وبس اضهر من البيت عالرطوبة، شعري يرجع ينفش. ما كنت عارفة إنه المشكلة مش بشعري، كانت بطريقة الـ drying. كرمال هيك جرّبت WavyTalk Turblow Pro. الـ high speed airflow بيمرّق الهواء قوي وسريع بين الخصل لينشفوا بسرعة، بلا ما يضل الـ heat قوي على نفس الـ section لوقت طويل. هيك بينشف up to 5x faster من الـ dryer العادي. في كمان cold and warm cycle، الـ dryer بيغيّر لحاله بين هواء دافي وبارد. هيك شعرك ما بيضل تحت الـ heat continuously، فالـ heat damage بيخف. It uses a new and advanced ionic technology بتساعد تخفف الـ frizz، والـ results بيطلعوا smoother وshinier. يعني حتى لو طلعتِ بالرطوبة كل النهار، شعرك ما راح ينفش ولا شوي. شوفي الـ result: الـ roots نشفوا، الـ frizz خفّ، والـ curls ضلّوا مرتبين وdefined. Turns out شعري ما كان بدو heat أكتر، كان بدو طريقة drying أذكى. هيدا أحلى وقت لحتى تجرّبي الـ WavyTalk Turblow Pro، plus عندك الـ November discount up to 33% off مع 30 نهار to return.",
+  "transcript_full_english": "I didn't know that the way I dry my hair was what was making it poof up. I always thought that if I wanted my hair to dry faster, I had to turn up the heat. So after every shower, I used to pick the highest temperature and say: come on, this way it finishes faster. But the result was the opposite: the bathroom gets hot, the ends dry before the roots, and sections still stay damp. And as soon as I leave the house into the humidity, my hair puffs right back up. I didn't know that the problem wasn't my hair, it was my drying method. That's why I tried the WavyTalk Turblow Pro. The high speed airflow pushes air strongly and quickly between strands to dry fast, without intense heat staying on the same section for too long. That way it dries up to 5x faster than a regular dryer. It also has a cold and warm cycle; the dryer alternates on its own between warm and cool air. This way your hair doesn't stay continuously under heat, so heat damage is reduced. It uses a new and advanced ionic technology that helps reduce frizz, and the results turn out smoother and shinier. Meaning even if you go out in humidity all day, your hair won't poof up at all. Look at the result: the roots are dry, frizz is gone, and curls stay neat and defined. Turns out my hair didn't need more heat, it needed a smarter drying method. This is the best time to try the WavyTalk Turblow Pro, plus you have the November discount up to 33% off with 30 days to return.",
+  "word_count": 215,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 26.3,
+    "end_s": 28.5,
+    "text": "WavyTalk Turblow Pro",
+    "role": "brand"
+   },
+   {
+    "start_s": 28.5,
+    "end_s": 32.0,
+    "text": "high speed airflow",
+    "role": "benefit"
+   },
+   {
+    "start_s": 36.4,
+    "end_s": 38.8,
+    "text": "up to 5x faster",
+    "role": "benefit"
+   },
+   {
+    "start_s": 40.2,
+    "end_s": 43.6,
+    "text": "cold and warm cycle 🔄",
+    "role": "benefit"
+   },
+   {
+    "start_s": 55.8,
+    "end_s": 58.7,
+    "text": "smoother w shinier ✨",
+    "role": "benefit"
+   },
+   {
+    "start_s": 59.9,
+    "end_s": 63.8,
+    "text": "Look at the result 👀",
+    "role": "hook"
+   },
+   {
+    "start_s": 73.2,
+    "end_s": 76.5,
+    "text": "November discount up to 33% OFF !!!",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 76.5,
+    "end_s": 78.8,
+    "text": "30 day returns",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.8,
+    "shot_type": "medium close-up",
+    "visual": "Young woman in white robe in bathroom holding up wet clumpy strands of dark wavy hair with a frustrated expression",
+    "action": "Creator inspects her wet curls and speaks to camera about her drying mistakes",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 8.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds up the pink WavyTalk Turblow Pro with diffuser attachment facing camera",
+    "action": "She presents the dryer smiling and begins describing high heat misconceptions",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.0,
+    "end_s": 12.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator cups curls into the diffuser bowl and lifts it toward her scalp",
+    "action": "Demonstrating how she used to dry hair on high heat",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 15.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator pulls a face showing frustration while holding wet ends",
+    "action": "She explains how bathroom got hot and hair ends dried before roots",
+    "product_visible": false
+   },
+   {
+    "start_s": 15.5,
+    "end_s": 21.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator continues cup-diffusing different sections of wet hair",
+    "action": "Diffusing side and crown sections while voiceover explains uneven drying",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 25.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator tosses her frizzy hair and smiles to camera",
+    "action": "Reflecting that the problem was the drying technique",
+    "product_visible": false
+   },
+   {
+    "start_s": 25.8,
+    "end_s": 31.8,
+    "shot_type": "close-up",
+    "visual": "Close-up on pink WavyTalk Turblow Pro handle showing illuminated LED ring changing colors with button presses",
+    "action": "Creator cycles through heat/speed settings showing the colored LED indicator rings",
+    "product_visible": true
+   },
+   {
+    "start_s": 31.8,
+    "end_s": 36.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator smiling while diffusing lower lengths with the Turblow Pro",
+    "action": "Diffusing hair gently with high airflow",
+    "product_visible": true
+   },
+   {
+    "start_s": 36.5,
+    "end_s": 40.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator diffuses side section then checks hair with hands",
+    "action": "Demonstrating fast drying without extreme heat",
+    "product_visible": true
+   },
+   {
+    "start_s": 40.0,
+    "end_s": 42.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator presses temperature cycling button on dryer handle to show cold and warm cycle",
+    "action": "Highlighting the auto temperature cycle feature",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.5,
+    "end_s": 48.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator shows semi-dry, frizz-free defined waves and diffuses back roots",
+    "action": "Checking texture softness and pointing diffuser toward roots",
+    "product_visible": true
+   },
+   {
+    "start_s": 48.0,
+    "end_s": 55.0,
+    "shot_type": "medium close-up",
+    "visual": "Diffusing front and side curls while smiling happily at the transformation",
+    "action": "Explaining the ionic technology reducing frizz and boosting shine",
+    "product_visible": true
+   },
+   {
+    "start_s": 55.0,
+    "end_s": 59.0,
+    "shot_type": "close-up",
+    "visual": "Close-up of hair strands looking shiny, healthy and defined",
+    "action": "Creator plays with shiny curls to showcase lack of frizz",
+    "product_visible": true
+   },
+   {
+    "start_s": 59.0,
+    "end_s": 68.5,
+    "shot_type": "medium shot",
+    "visual": "Full reveal of dry, voluminous, perfectly defined curls, shaking hair and turning to show back and sides",
+    "action": "Creator fluffs hair at roots, turns around to show 360-degree finished results",
+    "product_visible": false
+   },
+   {
+    "start_s": 68.5,
+    "end_s": 78.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds pink Turblow Pro with diffuser in hand, gesturing excitedly toward the camera",
+    "action": "Creator delivers final CTA and announces November discount offer and return policy",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator in bathrobe holding up wet hair strands with a confused and concerned expression",
+   "visual_0_3s": "Creator examining wet hair strands closely, expressing realization",
+   "spoken_0_3s": "ما كنت عارفة إنه طريقة تنشيف شعري هي اللي عم تخليه ينفش.",
+   "text_0_3s": "",
+   "hook_type": "problem_callout",
+   "hook_type_secondary": "curiosity_gap",
+   "pattern_interrupt": "Starts with creator looking stressed about her wet hair, calling out a common styling mistake that causes frizz."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Problem callout: hair always poofs/frizzes because of wrong drying method",
+    "Common mistake debunked: cranking heat to maximum causes damage, hot room, dry ends, and damp roots",
+    "Solution introduced: WavyTalk Turblow Pro with high-speed airflow",
+    "Feature breakdown: 5x faster drying, alternating hot/cold cycle, ionic anti-frizz tech",
+    "Final transformation reveal: perfectly defined, shiny, humidity-resistant curls",
+    "Offer & Call to Action: November sale up to 33% off with 30-day returns"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "less_heat_damage",
+    "saves_time",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Dries hair up to 5x faster than a regular blow dryer",
+    "High speed airflow dries hair quickly without excessive prolonged heat",
+    "Cold and warm cycle prevents continuous heat exposure and heat damage",
+    "Advanced ionic technology reduces frizz and leaves curls smoother and shinier",
+    "Maintains defined curls even in high humidity"
+   ],
+   "pain_points": [
+    "Frizzy and puffy curly hair",
+    "High heat burning the hair and making bathroom unbearable",
+    "Ends drying out and burning while roots stay wet",
+    "Hair puffing up immediately upon stepping outside into humidity"
+   ],
+   "objections_handled": [
+    "Won't high heat damage curly hair?: It relies on high airflow rather than extreme heat, plus has an automatic hot/cold alternating cycle",
+    "Will curls hold up in humidity?: Ionic technology seals the cuticle so curls resist humidity all day"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional hair dryer that relies on excessive high heat"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Turblow Pro (Pink) with Diffuser"
+   ],
+   "first_seen_s": 3.8,
+   "first_used_on_hair_s": 8.0,
+   "final_result_shown_s": 59.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "November discount up to 33% off with 30-day returns",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "November discount promotion",
+   "cta_spoken": "هيدا أحلى وقت لحتى تجرّبي الـ WavyTalk Turblow Pro",
+   "cta_on_screen": "November discount up to 33% OFF !!!",
+   "cta_at_s": 68.7
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Long, wet, clumpy dark brunette wavy/curly hair",
+   "hair_after": "Long, voluminous, shiny, well-defined frizz-free dark brunette curls",
+   "setting": "bathroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, educational, energetic, persuasive"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Light, uplifting upbeat acoustic/pop background track at low volume underneath creator's voice",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 16,
+   "avg_shot_length_s": 4.9,
+   "pacing": "medium",
+   "effects": [
+    "On-screen graphic text callouts with emoji",
+    "Jump cuts between stages of hair drying and final reveal"
+   ],
+   "ending": "Creator smiling, holding the diffuser dryer facing camera while explaining the November promo and 30-day returns policy"
+  },
+  "notes": "Targeted at Lebanese curly/wavy-haired women struggling with frizz and humidity. High visual proof with a full 360-degree hair reveal."
+ }
+}
