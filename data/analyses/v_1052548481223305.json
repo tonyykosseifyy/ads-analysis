@@ -1,0 +1,390 @@
+{
+ "media_key": "v_1052548481223305",
+ "analyzed_at": "2026-12-07T13:54:06+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "50625a15167a288a1c8f9c0e3cdef85a1da7d48cc23953ab876fdc4fd49ea13b",
+ "source": {
+  "kind": "video",
+  "id": "1052548481223305",
+  "video_id": "1052548481223305",
+  "length_s": 63.6,
+  "permalink": "/reel/1052548481223305/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 63.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A woman showcases how the WavyTalk Turblow Pro with diffuser dries and defines her curly hair without heat damage or fatigue.",
+  "full_description": "The creator starts with a split-screen before and after comparison of her hair. She discusses previous issues with frizz and excessive heat from regular hair dryers. She introduces the pink WavyTalk Turblow Pro with attachments, detailing its lightweight build, high-velocity airflow, and ionic frizz control while demonstrating it on her curly hair. She concludes by mentioning warranty and return policy before giving a final CTA.",
+  "language": {
+   "spoken_languages": [
+    "en",
+    "ar"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 20,
+    "en": 80,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's actually insane more women don't know about this.",
+    "text_english": "It's actually insane more women don't know about this."
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 8.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "My old hair dryer left my hair super frizzy, damaged, and so hot that I would break a sweat every time.",
+    "text_english": "My old hair dryer left my hair super frizzy, damaged, and so hot that I would break a sweat every time."
+   },
+   {
+    "start_s": 8.8,
+    "end_s": 15.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Then my friend told me this tool. It's the new hair dryer she saw on her feed and now we're all obsessed.",
+    "text_english": "Then my friend told me this tool. It's the new hair dryer she saw on her feed and now we're all obsessed."
+   },
+   {
+    "start_s": 15.0,
+    "end_s": 17.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is the Wavytalk Turblow Pro.",
+    "text_english": "This is the Wavytalk Turblow Pro."
+   },
+   {
+    "start_s": 17.8,
+    "end_s": 22.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys, it's super powerful, yet تقله أقل من 1 to 0.5 kg.",
+    "text_english": "Guys, it's super powerful, yet its weight is less than 1 to 0.5 kg."
+   },
+   {
+    "start_s": 22.3,
+    "end_s": 26.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Not only has it cut down my drying time, guys it's so easy on my wrists.",
+    "text_english": "Not only has it cut down my drying time, guys it's so easy on my wrists."
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 29.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Like في ينشف شعري with just one hand.",
+    "text_english": "Like I can dry my hair with just one hand."
+   },
+   {
+    "start_s": 29.2,
+    "end_s": 34.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "The Turblow Pro uses powerful high-speed airflow instead of relying on extreme heat.",
+    "text_english": "The Turblow Pro uses powerful high-speed airflow instead of relying on extreme heat."
+   },
+   {
+    "start_s": 34.0,
+    "end_s": 37.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "سو بينشف شعري كتير بسرعة بلا ما يعمل الهوا كتير سخن.",
+    "text_english": "So it dries my hair very fast without making the air too hot."
+   },
+   {
+    "start_s": 37.3,
+    "end_s": 40.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Now I can dry my hair without breaking a sweat.",
+    "text_english": "Now I can dry my hair without breaking a sweat."
+   },
+   {
+    "start_s": 40.5,
+    "end_s": 47.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Its ionic technology releases millions of negative ions to fight frizz and leaving my hair looking smoother and shinier.",
+    "text_english": "Its ionic technology releases millions of negative ions to fight frizz and leaving my hair looking smoother and shinier."
+   },
+   {
+    "start_s": 47.0,
+    "end_s": 50.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Plus the cool shot helps set my style so it actually lasts.",
+    "text_english": "Plus the cool shot helps set my style so it actually lasts."
+   },
+   {
+    "start_s": 50.4,
+    "end_s": 53.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Like look at the way my hair looked before using this tool.",
+    "text_english": "Like look at the way my hair looked before using this tool."
+   },
+   {
+    "start_s": 53.4,
+    "end_s": 56.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "The best part, it comes with a 2-year warranty.",
+    "text_english": "The best part, it comes with a 2-year warranty."
+   },
+   {
+    "start_s": 56.4,
+    "end_s": 60.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Plus في عندكن 4 weeks to return it if you do not love it.",
+    "text_english": "Plus you have 4 weeks to return it if you do not love it."
+   },
+   {
+    "start_s": 60.1,
+    "end_s": 63.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So girls, run to Wavytalk and get yours before it sells out.",
+    "text_english": "So girls, run to Wavytalk and get yours before it sells out."
+   }
+  ],
+  "transcript_full_original": "It's actually insane more women don't know about this. My old hair dryer left my hair super frizzy, damaged, and so hot that I would break a sweat every time. Then my friend told me this tool. It's the new hair dryer she saw on her feed and now we're all obsessed. This is the Wavytalk Turblow Pro. Guys, it's super powerful, yet تقله أقل من 1 to 0.5 kg. Not only has it cut down my drying time, guys it's so easy on my wrists. Like في ينشف شعري with just one hand. The Turblow Pro uses powerful high-speed airflow instead of relying on extreme heat. سو بينشف شعري كتير بسرعة بلا ما يعمل الهوا كتير سخن. Now I can dry my hair without breaking a sweat. Its ionic technology releases millions of negative ions to fight frizz and leaving my hair looking smoother and shinier. Plus the cool shot helps set my style so it actually lasts. Like look at the way my hair looked before using this tool. The best part, it comes with a 2-year warranty. Plus في عندكن 4 weeks to return it if you do not love it. So girls, run to Wavytalk and get yours before it sells out.",
+  "transcript_full_english": "It's actually insane more women don't know about this. My old hair dryer left my hair super frizzy, damaged, and so hot that I would break a sweat every time. Then my friend told me this tool. It's the new hair dryer she saw on her feed and now we're all obsessed. This is the Wavytalk Turblow Pro. Guys, it's super powerful, yet its weight is less than 1 to 0.5 kg. Not only has it cut down my drying time, guys it's so easy on my wrists. Like I can dry my hair with just one hand. The Turblow Pro uses powerful high-speed airflow instead of relying on extreme heat. So it dries my hair very fast without making the air too hot. Now I can dry my hair without breaking a sweat. Its ionic technology releases millions of negative ions to fight frizz and leaving my hair looking smoother and shinier. Plus the cool shot helps set my style so it actually lasts. Like look at the way my hair looked before using this tool. The best part, it comes with a 2-year warranty. Plus you have 4 weeks to return it if you do not love it. So girls, run to Wavytalk and get yours before it sells out.",
+  "word_count": 222,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "text": "it's insane more women don't know about this",
+    "role": "hook"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "text": "Before",
+    "role": "other"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "text": "After",
+    "role": "other"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 6.8,
+    "text": "❌ FRIZZY",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "shot_type": "split-screen",
+    "visual": "Split screen comparing dry frizzy straight hair on the left with defined curls on the right.",
+    "action": "Creator poses and plays with curls on the right side.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 8.8,
+    "shot_type": "medium close-up",
+    "visual": "Back of creator's head showing dull frizzy hair with a red cross icon.",
+    "action": "Creator runs fingers through frizzy strands.",
+    "product_visible": false
+   },
+   {
+    "start_s": 8.8,
+    "end_s": 14.8,
+    "shot_type": "overhead product shot",
+    "visual": "Pink WavyTalk Turblow Pro on a white table with diffuser and concentrator nozzle.",
+    "action": "Hands turn on device showing LED ring illuminate.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.8,
+    "end_s": 22.3,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator in room holding the pink hair dryer.",
+    "action": "Attaches magnetic styling nozzle and diffuser attachment to dryer.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.3,
+    "end_s": 26.2,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator holding dryer with diffuser next to her damp wavy curls.",
+    "action": "Talks to camera smiling and touches hair.",
+    "product_visible": true
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 31.5,
+    "shot_type": "close-up",
+    "visual": "Close-up of hair dryer handle and diffuser head.",
+    "action": "Toggling power and airflow heat switches on handle.",
+    "product_visible": true
+   },
+   {
+    "start_s": 31.5,
+    "end_s": 40.5,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator drying curls with diffuser attachment.",
+    "action": "Cups wet hair sections upward towards scalp with diffuser.",
+    "product_visible": true
+   },
+   {
+    "start_s": 40.5,
+    "end_s": 47.0,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator showing fully dried, defined, bouncy brunette curls.",
+    "action": "Presents styled hair and smiles confidently.",
+    "product_visible": false
+   },
+   {
+    "start_s": 47.0,
+    "end_s": 50.4,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator holding the dryer with diffuser close to her face.",
+    "action": "Pouts playfully while showing styled curls and product.",
+    "product_visible": true
+   },
+   {
+    "start_s": 50.4,
+    "end_s": 53.4,
+    "shot_type": "medium close-up",
+    "visual": "Black and white archive clip of dull, unstyled hair.",
+    "action": "Creator runs fingers through unstyled strands.",
+    "product_visible": false
+   },
+   {
+    "start_s": 53.4,
+    "end_s": 56.4,
+    "shot_type": "overhead product shot",
+    "visual": "Pink Turblow Pro laid out with attachments on table.",
+    "action": "Hand lifts dryer showing glowing circular intake ring.",
+    "product_visible": true
+   },
+   {
+    "start_s": 56.4,
+    "end_s": 63.5,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator posing with finished hair and holding dryer.",
+    "action": "Creator delivers warranty info, return policy, and final call to action.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Split screen showing 'Before' straight frizzy hair and 'After' curly bouncy hair with text overlay.",
+   "visual_0_3s": "Side-by-side comparison of frizzy before hair and shiny curly after hair.",
+   "spoken_0_3s": "It's actually insane more women don't know about this.",
+   "text_0_3s": "it's insane more women don't know about this",
+   "hook_type": "before_after",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Instant high-contrast split screen showing drastic transformation."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Hook with visual split-screen transformation",
+    "Pain point of traditional hot, frizzy, heavy hair dryers",
+    "Introduction of WavyTalk Turblow Pro",
+    "Product features: lightweight, strong airflow, ionic frizz control",
+    "Demonstration of curly hair diffusing",
+    "Risk reversal with warranty and return policy",
+    "Call to action to purchase before sold out"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "saves_time",
+    "less_heat_damage"
+   ],
+   "key_claims": [
+    "Weighs around 0.5 kg",
+    "High-speed airflow instead of extreme heat",
+    "Cuts drying time without sweating",
+    "Millions of negative ions fight frizz"
+   ],
+   "pain_points": [
+    "Hair left frizzy and damaged by traditional dryers",
+    "Excessive heat causing sweating during drying",
+    "Heavy dryers causing wrist strain"
+   ],
+   "objections_handled": [
+    "Risk of heat damage eliminated via controlled high airflow",
+    "Wrist fatigue solved by lightweight body under 0.5kg",
+    "Buyer hesitation removed by 2-year warranty and 4-week return window"
+   ],
+   "social_proof": [
+    "Friend recommended it after seeing it on her feed",
+    "Now we're all obsessed"
+   ],
+   "comparison_to": "Old traditional hot and heavy hair dryers"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Turblow Pro"
+   ],
+   "first_seen_s": 8.8,
+   "first_used_on_hair_s": 31.5,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "2-year warranty and 4-week return policy",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "before it sells out",
+   "cta_spoken": "Run to Wavytalk and get yours before it sells out.",
+   "cta_on_screen": "",
+   "cta_at_s": 60.1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Dark brown/black long frizzy and dry textured hair",
+   "hair_after": "Defined, glossy, volumized long brunette curls",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic and relatable"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Subtle upbeat instrumental background pop beat",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 11,
+   "avg_shot_length_s": 5.7,
+   "pacing": "medium",
+   "effects": [
+    "split-screen",
+    "text overlay",
+    "black and white filter"
+   ],
+   "ending": "Creator playfully covers eye with diffuser while smiling into camera."
+  },
+  "notes": "Ad targets Lebanese curly-haired audience highlighting lightweight design and curl definition with no heat sweat."
+ }
+}

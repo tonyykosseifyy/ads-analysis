@@ -1,0 +1,356 @@
+{
+ "media_key": "v_29704643222505792",
+ "analyzed_at": "2026-12-07T13:53:55+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "aa7dbdc4ad996c7d7a9ff9015d848dadfb0daa153009718d6c87337f5bfe51c5",
+ "source": {
+  "kind": "video",
+  "id": "29704643222505792",
+  "video_id": "29704643222505792",
+  "length_s": 50.133,
+  "permalink": "/reel/29704643222505792/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 50.15,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "Creator demos the WavyTalk Turblow Pro diffuser on wet curly hair, highlighting high-speed airflow over damaging heat.",
+  "full_description": "A creator starts by showing defined curly hair before cutting to her wet post-shower hair. She introduces the WavyTalk Turblow Pro with diffuser attachment, explaining it dries via rapid airflow rather than burning heat. A fast-forward demo with a loading bar shows her diffusing her curls. She showcases voluminous final curls in 10 minutes and concludes with a 25% discount offer and a 30-day money-back guarantee.",
+  "language": {
+   "spoken_languages": [
+    "en",
+    "ar"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 20,
+    "en": 80,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 3.6,
+    "end_s": 7.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is my hair right after my shower, no shape no nothing.",
+    "text_english": "This is my hair right after my shower, no shape no nothing."
+   },
+   {
+    "start_s": 7.5,
+    "end_s": 11.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "WavyTalk made me realize that the problem was NEVER my hair, it was my old dryer.",
+    "text_english": "WavyTalk made me realize that the problem was NEVER my hair, it was my old dryer."
+   },
+   {
+    "start_s": 11.6,
+    "end_s": 13.9,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "عم يحرقلي شعري كل مرة أكتر من التانية",
+    "text_english": "It was burning my hair each time more than the other."
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 19.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is high-speed air, NOT heat, so it basically dries my hair with airflow instead of frying it like a normal diffuser.",
+    "text_english": "This is high-speed air, NOT heat, so it basically dries my hair with airflow instead of frying it like a normal diffuser."
+   },
+   {
+    "start_s": 33.7,
+    "end_s": 36.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And this is basically 5x faster than my old dryer.",
+    "text_english": "And this is basically 5x faster than my old dryer."
+   },
+   {
+    "start_s": 37.3,
+    "end_s": 40.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is how my hair is looking after only 10 minutes.",
+    "text_english": "This is how my hair is looking after only 10 minutes."
+   },
+   {
+    "start_s": 40.8,
+    "end_s": 43.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "A moment of silence for the volume & the curls.",
+    "text_english": "A moment of silence for the volume & the curls."
+   },
+   {
+    "start_s": 43.6,
+    "end_s": 45.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is 25% off RIGHT NOW.",
+    "text_english": "This is 25% off RIGHT NOW."
+   },
+   {
+    "start_s": 45.5,
+    "end_s": 49.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "so you have 30 days to send it back إذا ما حبيتوه، فما عندكن شي تخسروه.",
+    "text_english": "so you have 30 days to send it back if you didn't like it, so you have nothing to lose."
+   },
+   {
+    "start_s": 49.1,
+    "end_s": 50.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Bye guys!",
+    "text_english": "Bye guys!"
+   }
+  ],
+  "transcript_full_original": "This is my hair right after my shower, no shape no nothing. WavyTalk made me realize that the problem was NEVER my hair, it was my old dryer. عم يحرقلي شعري كل مرة أكتر من التانية. This is high-speed air, NOT heat, so it basically dries my hair with airflow instead of frying it like a normal diffuser. And this is basically 5x faster than my old dryer. This is how my hair is looking after only 10 minutes. A moment of silence for the volume & the curls. This is 25% off RIGHT NOW, so you have 30 days to send it back إذا ما حبيتوه، فما عندكن شي تخسروه. Bye guys!",
+  "transcript_full_english": "This is my hair right after my shower, no shape no nothing. WavyTalk made me realize that the problem was NEVER my hair, it was my old dryer. It was burning my hair each time more than the other. This is high-speed air, NOT heat, so it basically dries my hair with airflow instead of frying it like a normal diffuser. And this is basically 5x faster than my old dryer. This is how my hair is looking after only 10 minutes. A moment of silence for the volume & the curls. This is 25% off RIGHT NOW, so you have 30 days to send it back if you didn't like it, so you have nothing to lose. Bye guys!",
+  "word_count": 105,
+  "speech_starts_at_s": 3.6,
+  "on_screen_text": [
+   {
+    "start_s": 3.6,
+    "end_s": 7.3,
+    "text": "This is my hair right after my shower, no shape no nothing",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.5,
+    "end_s": 11.5,
+    "text": "WavyTalk made me realize the problem was NEVER my hair,",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 10.5,
+    "end_s": 11.5,
+    "text": "it was my old dryer",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.6,
+    "end_s": 13.9,
+    "text": "Basically cooking my hair every time",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 15.8,
+    "text": "This is high-speed air NOT heat",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 15.9,
+    "end_s": 17.5,
+    "text": "so it dries my hair with airflow",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.6,
+    "end_s": 19.8,
+    "text": "instead of frying it like a normal diffuser",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 33.7,
+    "end_s": 36.9,
+    "text": "It is 5x faster than my old dryer",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 37.3,
+    "end_s": 40.5,
+    "text": "This is how my hair is looking after only 10 minutes",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 40.8,
+    "end_s": 43.4,
+    "text": "a moment of silence for the volume & the curls",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 43.6,
+    "end_s": 45.4,
+    "text": "This is 25% off RIGHT NOW",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 45.5,
+    "end_s": 47.4,
+    "text": "so you have 30 days to send it back if you don't like it",
+    "role": "benefit"
+   },
+   {
+    "start_s": 47.5,
+    "end_s": 48.9,
+    "text": "so you have nothing to lose",
+    "role": "benefit"
+   },
+   {
+    "start_s": 49.0,
+    "end_s": 50.1,
+    "text": "BYE GUYS",
+    "role": "other"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.6,
+    "shot_type": "medium selfie shot",
+    "visual": "Creator posing and running hands through defined curly hair.",
+    "action": "Showing final styled curls as a result-first hook.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.6,
+    "end_s": 7.4,
+    "shot_type": "medium shot",
+    "visual": "Creator facing camera with shapeless, wet post-shower curls.",
+    "action": "Pointing to her wet hair and speaking.",
+    "product_visible": false
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 19.9,
+    "shot_type": "medium shot",
+    "visual": "Creator holds pink WavyTalk Turblow Pro with blue diffuser bowl attached.",
+    "action": "Explaining the airflow mechanism versus extreme heat frying.",
+    "product_visible": true
+   },
+   {
+    "start_s": 19.9,
+    "end_s": 33.6,
+    "shot_type": "medium demo shot",
+    "visual": "Diffuser drying process with on-screen percentage progress bar (7% to 98%).",
+    "action": "Diffusing roots and curl ends around her head.",
+    "product_visible": true
+   },
+   {
+    "start_s": 33.6,
+    "end_s": 37.2,
+    "shot_type": "medium shot",
+    "visual": "Creator holding the dryer, partially dried curls visible.",
+    "action": "Stating speed claim (5x faster).",
+    "product_visible": true
+   },
+   {
+    "start_s": 37.2,
+    "end_s": 43.5,
+    "shot_type": "medium selfie shot",
+    "visual": "Fully dried, defined, voluminous curls.",
+    "action": "Smiling, shaking hands, fluffing hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 43.5,
+    "end_s": 50.15,
+    "shot_type": "medium shot",
+    "visual": "Creator holding WavyTalk dryer while pitching offer and return policy.",
+    "action": "Talking to camera and waving goodbye.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator smiling and fluffing voluminous, defined dark curls in front of camera.",
+   "visual_0_3s": "Result-first presentation of defined curls followed by immediate transition to wet hair.",
+   "spoken_0_3s": "",
+   "text_0_3s": "",
+   "hook_type": "result_first",
+   "hook_type_secondary": "before_after",
+   "pattern_interrupt": "Sharp cut from stunning voluminous curls to flat, wet shower hair."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Result preview hook",
+    "Problem presentation (wet, shapeless hair / heat damage)",
+    "Solution introduction (airflow over heat)",
+    "Step-by-step timelapse demonstration",
+    "Final results reveal (speed + volume)",
+    "Offer & risk-reversal guarantee"
+   ],
+   "main_angle": "less_heat_damage",
+   "secondary_angles": [
+    "frizz_or_curly_solution",
+    "saves_time",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "High-speed air, not extreme heat",
+    "Dries with airflow instead of frying",
+    "5x faster drying than traditional dryers",
+    "Full routine completed in 10 minutes"
+   ],
+   "pain_points": [
+    "Wet curls lacking definition",
+    "Diffusers frying and damaging hair with high heat",
+    "Lengthy drying times"
+   ],
+   "objections_handled": [
+    "Fear of heat damage on curly hair",
+    "Risk of buying an ineffective hair dryer (30-day money-back guarantee)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional high-heat hair dryers and conventional diffusers"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Turblow Pro with diffuser attachment"
+   ],
+   "first_seen_s": 7.4,
+   "first_used_on_hair_s": 19.9,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "25% off",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "RIGHT NOW",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": 43.6
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Wet, limp, shapeless dark curly hair",
+   "hair_after": "Voluminous, shiny, defined curly hair",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Upbeat, relatable, confident"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Soft rhythmic background instrumental track underneath speech.",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 7.1,
+   "pacing": "medium",
+   "effects": [
+    "Progress bar graphic overlay during demo (7% to 98%)"
+   ],
+   "ending": "Creator waves at the camera holding the hair tool and says 'Bye guys!'."
+  },
+  "notes": "Targeted at Lebanese curly-hair consumers; spoken predominantly in English with Lebanese Arabic code-switching."
+ }
+}

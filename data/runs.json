@@ -261,5 +261,24 @@
   "input_tokens_this_run": 7884,
   "output_tokens_this_run": 3552,
   "finished_at": "2026-12-06T12:20:49+00:00"
+ },
+ {
+  "started_at": "2026-12-07T13:51:43+00:00",
+  "mode": "run",
+  "models": "gemini-3.8-flash",
+  "ads": 795,
+  "assets": 711,
+  "queued": 6,
+  "analysed": 3,
+  "duplicates": 3,
+  "failed": 0,
+  "stopped_for_time": 0,
+  "stopped_for_budget": 0,
+  "gemini_usd_this_run": 0.077,
+  "gemini_usd_this_month": 0.764,
+  "monthly_cap_usd": 30.0,
+  "input_tokens_this_run": 28373,
+  "output_tokens_this_run": 14765,
+  "finished_at": "2026-12-07T13:59:45+00:00"
  }
 ]
