@@ -1,4 +1,9 @@
 {
+ "ig_17885735178630544": {
+  "attempts": 1,
+  "last_at": "2026-12-08T14:43:26+00:00",
+  "reason": "Instagram fallback 17885735178630544 failed (400 Unsupported get request. Object with ID '17885735178630544' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api); video errors: "
+ },
  "ig_17920017153222621": {
   "attempts": 6,
   "last_at": "2026-11-28T11:52:41+00:00",

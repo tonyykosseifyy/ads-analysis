@@ -1,0 +1,207 @@
+{
+ "media_key": "v_1814675699610239",
+ "analyzed_at": "2026-12-08T14:44:00+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "b0548eb0a61b3d7ed27d9e1a5895cc15effd8905cf4c3033701cc39655d98356",
+ "source": {
+  "kind": "video",
+  "id": "1814675699610239",
+  "video_id": "1814675699610239",
+  "length_s": 24.333,
+  "permalink": "/reel/1814675699610239/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 23.88,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator showcases 'the process vs the results' of styling a voluminous blowout using the Wavytalk thermal round brush.",
+  "full_description": "The video follows a popular social media 'process vs results' format set to a trending soundtrack. In the first part ('the process vs...'), the female creator shows clips of curling and brushing sections of her highlighted brown hair with the Wavytalk thermal round brush. At the beat drop ('the results'), she turns around to display a lush, bouncy blowout from behind, then faces forward, applies hair finishing oil, shows off the voluminous curls, and holds up the thermal brush to the camera before covering the lens with her hand.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 8.5,
+    "text": "the process vs...",
+    "role": "hook"
+   },
+   {
+    "start_s": 8.6,
+    "end_s": 23.88,
+    "text": "the results",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator in a bathroom curling a bottom strand of hair around the pink thermal round brush and sliding it out.",
+    "action": "Unwinding a section of hair from the styling brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 2.0,
+    "end_s": 4.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling another side strand upwards around the thermal brush barrel.",
+    "action": "Twisting and releasing hair to form a soft wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 6.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator taking down top sections and wrapping her front curtain bangs backwards around the brush.",
+    "action": "Styling front fringe sections backwards away from face.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 8.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator lifting top front section at the root with the thermal brush horizontally.",
+    "action": "Setting volume at the crown/fringe roots.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.5,
+    "end_s": 12.5,
+    "shot_type": "medium shot (rear view)",
+    "visual": "Creator facing away from camera, showing the back of her head with lush, cascading blowout waves under text 'the results'.",
+    "action": "Raking fingers through back of hair to fluff bouncy curls.",
+    "product_visible": false
+   },
+   {
+    "start_s": 12.5,
+    "end_s": 14.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator turns to face camera, adjusting her curtain bangs and bouncy voluminous hair.",
+    "action": "Fluffing and arranging hair framing her face.",
+    "product_visible": false
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 16.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding a golden pump hair oil bottle and spraying/applying it to hair lengths.",
+    "action": "Spritzing finishing product onto styled hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 20.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator shaking her bouncy hair and looking admiringly into the camera/mirror.",
+    "action": "Smiling and demonstrating the bounce and movement of the blowout.",
+    "product_visible": false
+   },
+   {
+    "start_s": 20.0,
+    "end_s": 23.88,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding up the Wavytalk thermal round brush to camera, pointing at the barrel, and waving hand into lens.",
+    "action": "Presenting the styling tool and covering camera lens to close video.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding a pink thermal round brush to pinned hair with 'the process vs...' headline on screen.",
+   "visual_0_3s": "Creator unwinding curled locks from the heated styling brush.",
+   "spoken_0_3s": "",
+   "text_0_3s": "the process vs...",
+   "hook_type": "before_after",
+   "hook_type_secondary": "trend_or_sound",
+   "pattern_interrupt": "Fast-paced trendy 'process vs results' premise promising a dramatic hairstyle transformation."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Process montage: styling hair sections with thermal round brush",
+    "Reveal transition: full bouncy blowout shown from back view",
+    "Front styling and hair oil finishing touch",
+    "Product showcase and sign-off"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Creates smooth, bouncy salon-quality blowout curls easily at home"
+   ],
+   "pain_points": [
+    "Flat hair lacking volume and shape",
+    "Difficulty recreating round-brush blowouts without multiple tools"
+   ],
+   "objections_handled": [],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Blowout Boost / Thermal Round Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 8.6,
+   "demo_clarity": "partial",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-29",
+   "hair_before": "Long brunette hair with caramel highlights pinned up in sections ready for styling",
+   "hair_after": "Voluminous, shiny, layered blowout with soft bouncy waves",
+   "setting": "bathroom",
+   "faces_camera": true,
+   "energy_tone": "confident, stylish, aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Trending upbeat pop/R&B music track with vocal melody",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 2.65,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts timed to music",
+    "text overlay reveal transition"
+   ],
+   "ending": "Creator presents the thermal brush, smiles, and covers the camera lens with her hand."
+  },
+  "notes": "Classic UGC TikTok/Reels trend format ('the process vs... the results') using popular audio without voiceover. Focus is visual proof of blowout volume and curl quality."
+ }
+}

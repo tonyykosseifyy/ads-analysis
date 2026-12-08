@@ -1,0 +1,170 @@
+{
+ "media_key": "v_2074445413259506",
+ "analyzed_at": "2026-12-08T14:43:47+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "2fa5345b397ef20744d189149dfb98e040255139e475e41456a286d20ed5618a",
+ "source": {
+  "kind": "video",
+  "id": "2074445413259506",
+  "video_id": "2074445413259506",
+  "length_s": 24.591,
+  "permalink": "/reel/2074445413259506/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 25.29,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates refreshing layered hair using dry shampoo and the WavyTalk thermal round brush.",
+  "full_description": "A creator shows a quick routine to refresh hair layers. She begins by styling the crown with a pink thermal round brush, sprays dry shampoo at the roots, then curls and smooths her curtain bangs and face-framing layers. The video concludes with her shaking out bouncy, voluminous hair while posing with the styling tool.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 25.29,
+    "text": "the easiest way to refresh your layers",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 5.8,
+    "shot_type": "medium shot",
+    "visual": "Creator facing camera in bedroom holding pink thermal round brush at crown.",
+    "action": "Wraps top layer of hair around the heated brush and releases it.",
+    "product_visible": true
+   },
+   {
+    "start_s": 5.8,
+    "end_s": 9.5,
+    "shot_type": "medium shot",
+    "visual": "Creator lifting roots of hair.",
+    "action": "Sprays dry shampoo into the roots.",
+    "product_visible": false
+   },
+   {
+    "start_s": 9.5,
+    "end_s": 17.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling front bangs with thermal brush.",
+    "action": "Styles curtain bangs upwards and backwards, letting hair fall with bounce.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 20.8,
+    "shot_type": "medium shot",
+    "visual": "Creator curling side layers.",
+    "action": "Twirls the brush through side section of hair to curl ends outward.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 25.29,
+    "shot_type": "medium shot",
+    "visual": "Creator showing voluminous finished hair while holding product.",
+    "action": "Fluffs hair with fingers, checks result, and holds thermal brush next to face.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator rolling pink thermal brush through hair with text overlay on screen.",
+   "visual_0_3s": "Demonstrating crown lift using the pink heated round brush.",
+   "spoken_0_3s": "",
+   "text_0_3s": "the easiest way to refresh your layers",
+   "hook_type": "tutorial_promise",
+   "hook_type_secondary": "result_first",
+   "pattern_interrupt": "Immediate action showing hair tool rolling through thick, long hair."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Hook promising an easy way to refresh layers",
+    "Demonstrating root and crown styling",
+    "Applying dry shampoo for texture",
+    "Curling bangs and side sections with tool",
+    "Final bouncy blowout showcase"
+   ],
+   "main_angle": "volume_and_bounce",
+   "secondary_angles": [
+    "saves_time",
+    "salon_result_at_home",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Easiest way to refresh layered haircut"
+   ],
+   "pain_points": [
+    "Flat, lifeless second-day layers",
+    "Complicated blowout routines"
+   ],
+   "objections_handled": [
+    "Refreshing hair takes too much effort or washing"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Blowout Boost"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": 0,
+   "final_result_shown_s": 21,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long, thick dark brown hair with layers",
+   "hair_after": "Voluminous, bouncy blowout with curled curtain layers",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "calm, stylish, aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Indie pop background beat with rhythmic guitar and percussion.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 4,
+   "avg_shot_length_s": 5.06,
+   "pacing": "medium",
+   "effects": [],
+   "ending": "Creator smiling at camera while posing with refreshed hair and holding tool."
+  },
+  "notes": "Silent tutorial UGC format relying entirely on visual steps and upbeat background music."
+ }
+}
