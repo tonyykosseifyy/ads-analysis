@@ -1,0 +1,413 @@
+{
+ "media_key": "v_1510080764306122",
+ "analyzed_at": "2026-12-09T17:03:13+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "a47993c9cb6e61014d5667e5995d409c048cb949e62748f4054be6bfb2d25704",
+ "source": {
+  "kind": "video",
+  "id": "1510080764306122",
+  "video_id": "1510080764306122",
+  "length_s": 109.712,
+  "permalink": "/reel/1510080764306122/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 109.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "Blonde creator demonstrates how she curls and blowouts her long hair in under 24 minutes using the Wavytalk thermal blowout brush.",
+  "full_description": "A blonde UGC creator presents a holiday hair wishlist recommendation featuring the pink Wavytalk thermal brush. She demonstrates curling a section of hair in seconds, explains the technique of turning the brush upside down and twisting down, shows her halfway progress timed at 10 minutes on her laptop, styles the other side, highlights negative ion technology and heat settings, shares a 30% discount code, and displays the final voluminous blowout completed in under 24 minutes.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 1.0,
+    "end_s": 4.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Nothing can curl your hair that good within four seconds.",
+    "text_english": "Nothing can curl your hair that good within four seconds."
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 10.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is my favorite hair tool. I use this every time I give myself a blowout. It is the fastest, best tool for a blowout.",
+    "text_english": "This is my favorite hair tool. I use this every time I give myself a blowout. It is the fastest, best tool for a blowout."
+   },
+   {
+    "start_s": 10.1,
+    "end_s": 16.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "First, make sure that your hair is completely brushed out because you don't want your hair getting stuck in there when you're curling your hair.",
+    "text_english": "First, make sure that your hair is completely brushed out because you don't want your hair getting stuck in there when you're curling your hair."
+   },
+   {
+    "start_s": 16.1,
+    "end_s": 27.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "You just have to turn your thermal brush upside down, just trust me, and then go to the tip, wrap it around, and then slowly drag it down while also twisting the brush like this.",
+    "text_english": "You just have to turn your thermal brush upside down, just trust me, and then go to the tip, wrap it around, and then slowly drag it down while also twisting the brush like this."
+   },
+   {
+    "start_s": 27.1,
+    "end_s": 32.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I swear you just have to trust the process.",
+    "text_english": "I swear you just have to trust the process."
+   },
+   {
+    "start_s": 33.0,
+    "end_s": 38.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "That's crazy. That literally was like five seconds.",
+    "text_english": "That's crazy. That literally was like five seconds."
+   },
+   {
+    "start_s": 38.6,
+    "end_s": 44.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Magic. Like this tool is so ingenious, I don't know how they came up with it, but I am eternally grateful.",
+    "text_english": "Magic. Like this tool is so ingenious, I don't know how they came up with it, but I am eternally grateful."
+   },
+   {
+    "start_s": 44.6,
+    "end_s": 48.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Like look at those curls. I don't think I've ever had a better blowout, truly.",
+    "text_english": "Like look at those curls. I don't think I've ever had a better blowout, truly."
+   },
+   {
+    "start_s": 48.1,
+    "end_s": 53.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's just so easy and fast to use. This is the only hair tool that I bring when I'm traveling.",
+    "text_english": "It's just so easy and fast to use. This is the only hair tool that I bring when I'm traveling."
+   },
+   {
+    "start_s": 53.5,
+    "end_s": 59.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And it works on every hair type: curly hair, straight hair, wavy hair. And half my hair is done. Craziest blowout ever.",
+    "text_english": "And it works on every hair type: curly hair, straight hair, wavy hair. And half my hair is done. Craziest blowout ever."
+   },
+   {
+    "start_s": 59.6,
+    "end_s": 61.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's only been ten minutes.",
+    "text_english": "It's only been ten minutes."
+   },
+   {
+    "start_s": 61.1,
+    "end_s": 68.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Same thing with this side: brush it out, point your brush down, wrap it around, and then just start twisting and dragging down.",
+    "text_english": "Same thing with this side: brush it out, point your brush down, wrap it around, and then just start twisting and dragging down."
+   },
+   {
+    "start_s": 68.6,
+    "end_s": 71.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And then you have a gorgeous, gorgeous curl.",
+    "text_english": "And then you have a gorgeous, gorgeous curl."
+   },
+   {
+    "start_s": 71.1,
+    "end_s": 76.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm not kidding when I say I'm getting everyone I know this brush. It's so affordable.",
+    "text_english": "I'm not kidding when I say I'm getting everyone I know this brush. It's so affordable."
+   },
+   {
+    "start_s": 76.6,
+    "end_s": 79.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And you know that your girls will use it all the time.",
+    "text_english": "And you know that your girls will use it all the time."
+   },
+   {
+    "start_s": 79.6,
+    "end_s": 85.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It has a bunch of different temperatures that you can set it at depending on what your hair type is. I set mine at 390.",
+    "text_english": "It has a bunch of different temperatures that you can set it at depending on what your hair type is. I set mine at 390."
+   },
+   {
+    "start_s": 85.6,
+    "end_s": 94.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And for my girlies with frizzy hair, I feel you. My hair gets super frizzy, especially in the winter. And the Wavytalk thermal brush, it uses negative ion technology to help reduce our winter frizz.",
+    "text_english": "And for my girlies with frizzy hair, I feel you. My hair gets super frizzy, especially in the winter. And the Wavytalk thermal brush, it uses negative ion technology to help reduce our winter frizz."
+   },
+   {
+    "start_s": 94.1,
+    "end_s": 99.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I just love that you don't have to spend $300 to $700 on a curling tool that doesn't even hold the curls.",
+    "text_english": "I just love that you don't have to spend $300 to $700 on a curling tool that doesn't even hold the curls."
+   },
+   {
+    "start_s": 99.6,
+    "end_s": 103.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And to top it off, you guys can use my code \"JAY30\" to get an extra 30% off.",
+    "text_english": "And to top it off, you guys can use my code \"JAY30\" to get an extra 30% off."
+   },
+   {
+    "start_s": 103.6,
+    "end_s": 108.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Just look at that: healthy, shiny, bouncy, voluminous, salon-style hair. And this will last me days.",
+    "text_english": "Just look at that: healthy, shiny, bouncy, voluminous, salon-style hair. And this will last me days."
+   },
+   {
+    "start_s": 108.1,
+    "end_s": 109.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And it took me less than 24 minutes.",
+    "text_english": "And it took me less than 24 minutes."
+   }
+  ],
+  "transcript_full_original": "Nothing can curl your hair that good within four seconds. This is my favorite hair tool. I use this every time I give myself a blowout. It is the fastest, best tool for a blowout. First, make sure that your hair is completely brushed out because you don't want your hair getting stuck in there when you're curling your hair. You just have to turn your thermal brush upside down, just trust me, and then go to the tip, wrap it around, and then slowly drag it down while also twisting the brush like this. I swear you just have to trust the process. That's crazy. That literally was like five seconds. Magic. Like this tool is so ingenious, I don't know how they came up with it, but I am eternally grateful. Like look at those curls. I don't think I've ever had a better blowout, truly. It's just so easy and fast to use. This is the only hair tool that I bring when I'm traveling. And it works on every hair type: curly hair, straight hair, wavy hair. And half my hair is done. Craziest blowout ever. It's only been ten minutes. Same thing with this side: brush it out, point your brush down, wrap it around, and then just start twisting and dragging down. And then you have a gorgeous, gorgeous curl. I'm not kidding when I say I'm getting everyone I know this brush. It's so affordable. And you know that your girls will use it all the time. It has a bunch of different temperatures that you can set it at depending on what your hair type is. I set mine at 390. And for my girlies with frizzy hair, I feel you. My hair gets super frizzy, especially in the winter. And the Wavytalk thermal brush, it uses negative ion technology to help reduce our winter frizz. I just love that you don't have to spend $300 to $700 on a curling tool that doesn't even hold the curls. And to top it off, you guys can use my code \"JAY30\" to get an extra 30% off. Just look at that: healthy, shiny, bouncy, voluminous, salon-style hair. And this will last me days. And it took me less than 24 minutes.",
+  "transcript_full_english": "Nothing can curl your hair that good within four seconds. This is my favorite hair tool. I use this every time I give myself a blowout. It is the fastest, best tool for a blowout. First, make sure that your hair is completely brushed out because you don't want your hair getting stuck in there when you're curling your hair. You just have to turn your thermal brush upside down, just trust me, and then go to the tip, wrap it around, and then slowly drag it down while also twisting the brush like this. I swear you just have to trust the process. That's crazy. That literally was like five seconds. Magic. Like this tool is so ingenious, I don't know how they came up with it, but I am eternally grateful. Like look at those curls. I don't think I've ever had a better blowout, truly. It's just so easy and fast to use. This is the only hair tool that I bring when I'm traveling. And it works on every hair type: curly hair, straight hair, wavy hair. And half my hair is done. Craziest blowout ever. It's only been ten minutes. Same thing with this side: brush it out, point your brush down, wrap it around, and then just start twisting and dragging down. And then you have a gorgeous, gorgeous curl. I'm not kidding when I say I'm getting everyone I know this brush. It's so affordable. And you know that your girls will use it all the time. It has a bunch of different temperatures that you can set it at depending on what your hair type is. I set mine at 390. And for my girlies with frizzy hair, I feel you. My hair gets super frizzy, especially in the winter. And the Wavytalk thermal brush, it uses negative ion technology to help reduce our winter frizz. I just love that you don't have to spend $300 to $700 on a curling tool that doesn't even hold the curls. And to top it off, you guys can use my code \"JAY30\" to get an extra 30% off. Just look at that: healthy, shiny, bouncy, voluminous, salon-style hair. And this will last me days. And it took me less than 24 minutes.",
+  "word_count": 361,
+  "speech_starts_at_s": 1.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 10.0,
+    "text": "christmas wishlist:\nhair edition",
+    "role": "hook"
+   },
+   {
+    "start_s": 96.0,
+    "end_s": 101.0,
+    "text": "use my code \"JAY30\"\nfor 30% off",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.0,
+    "shot_type": "medium close-up",
+    "visual": "Blonde creator releases a freshly curled strand from the brush and holds it up to inspect.",
+    "action": "Unwinds a curl, shows the bouncy spiral to the camera while talking.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 10.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the pink Wavytalk thermal brush facing the camera.",
+    "action": "Displays the brush and gestures with her hands as she explains why it's her favorite tool.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.0,
+    "end_s": 16.0,
+    "shot_type": "medium shot",
+    "visual": "Creator brushes through her long hair with a regular brush.",
+    "action": "Demonstrates detangling hair thoroughly before applying heat.",
+    "product_visible": false
+   },
+   {
+    "start_s": 16.0,
+    "end_s": 32.5,
+    "shot_type": "medium shot",
+    "visual": "Step-by-step styling of the right hair section.",
+    "action": "Positions the brush upside down near the root, winds hair around barrel, and glides it down while rotating.",
+    "product_visible": true
+   },
+   {
+    "start_s": 32.5,
+    "end_s": 38.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator unwinds the curl and reacts with amazement.",
+    "action": "Releases the curl, holds the defined bouncy coil, and smiles in disbelief.",
+    "product_visible": true
+   },
+   {
+    "start_s": 38.0,
+    "end_s": 56.5,
+    "shot_type": "medium shot",
+    "visual": "Continuing to style various sections of the first side.",
+    "action": "Wraps and pulls through successive strands, praising the tool's ease and results.",
+    "product_visible": true
+   },
+   {
+    "start_s": 56.5,
+    "end_s": 61.0,
+    "shot_type": "medium close-up",
+    "visual": "Half of her hair fully styled; creator lifts her laptop displaying a stopwatch timer at 10:27.63.",
+    "action": "Shows laptop timer verifying that one half took only 10 minutes.",
+    "product_visible": false
+   },
+   {
+    "start_s": 61.0,
+    "end_s": 79.0,
+    "shot_type": "medium shot",
+    "visual": "Styling the second side with the top section clipped up.",
+    "action": "Brushes, wraps, and twists the brush down on the left side, showing instant curl formation.",
+    "product_visible": true
+   },
+   {
+    "start_s": 79.0,
+    "end_s": 95.0,
+    "shot_type": "medium shot",
+    "visual": "Styling the crown and front sections.",
+    "action": "Curling top layers while detailing temperature controls and negative ion frizz control.",
+    "product_visible": true
+   },
+   {
+    "start_s": 95.0,
+    "end_s": 103.5,
+    "shot_type": "medium shot",
+    "visual": "Finishing curls with code overlay on screen.",
+    "action": "Styles the last strand while explaining cost comparison against expensive tools and sharing discount code.",
+    "product_visible": true
+   },
+   {
+    "start_s": 103.5,
+    "end_s": 109.5,
+    "shot_type": "medium shot",
+    "visual": "Final look reveal and laptop timer display.",
+    "action": "Rakes fingers through full head of voluminous, shiny blowout curls, then holds up laptop showing final stopwatch time of 23:05.93.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Blonde creator pulling a thermal brush out of a curled strand with on-screen text 'christmas wishlist: hair edition'.",
+   "visual_0_3s": "Creator inspects the fresh curl that she just released from the thermal brush.",
+   "spoken_0_3s": "Nothing can curl your hair that good within four seconds.",
+   "text_0_3s": "christmas wishlist: hair edition",
+   "hook_type": "result_first",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Immediate result showcase: drops a freshly curled section and makes a high-stakes claim about 4-second styling."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Instant curl result hook and bold speed claim",
+    "Product presentation and Christmas wishlist recommendation",
+    "Step-by-step application technique (brushing, upside down angle, slow glide-twist)",
+    "Reaction to curl quality in 5 seconds",
+    "Half-head proof with laptop timer at 10 minutes",
+    "Styling second side with benefit explanations (heat settings, anti-frizz ions)",
+    "Comparison to $300-$700 luxury stylers and 30% discount offer",
+    "Final gorgeous blowout reveal and total time proof under 24 minutes"
+   ],
+   "main_angle": "saves_time",
+   "secondary_angles": [
+    "price_value_vs_dyson",
+    "salon_result_at_home",
+    "frizz_or_curly_solution",
+    "gift_or_occasion"
+   ],
+   "key_claims": [
+    "Curls hair in 4 to 5 seconds",
+    "Full blowout in under 24 minutes (half head in 10 minutes)",
+    "Works on all hair types (curly, straight, wavy)",
+    "Negative ion technology fights winter frizz",
+    "Costs a fraction of $300-$700 luxury tools"
+   ],
+   "pain_points": [
+    "Spending 300 to 700 dollars on tools that don't hold curls",
+    "Winter frizz and static",
+    "Hair getting tangled or stuck in round brushes",
+    "Blowouts taking too long"
+   ],
+   "objections_handled": [
+    "Hair getting stuck: creator emphasizes brushing hair thoroughly first and trusting the glide technique",
+    "Does it work on my hair type: creator notes adjustable temperatures (set at 390°F) for all textures",
+    "Too complicated: creator breaks down the exact 3-step motion clearly"
+   ],
+   "social_proof": [
+    "Says she is gifting one to everyone she knows"
+   ],
+   "comparison_to": "Expensive $300 to $700 curling tools (e.g. Dyson Airwrap style tools)"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk thermal brush / Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 103.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "30% off with promo code",
+   "price_mentioned": "Saves hundreds compared to $300-$700 tools",
+   "discount_code": "JAY30",
+   "urgency": "Christmas wishlist framing",
+   "cta_spoken": "You guys can use my code JAY30 to get an extra 30% off",
+   "cta_on_screen": "use my code \"JAY30\" for 30% off",
+   "cta_at_s": 99.6
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "Jay",
+   "age_range": "20-25",
+   "hair_before": "Very long, straight blonde hair with slight texture",
+   "hair_after": "Voluminous, shiny, bouncy salon-style blowout curls",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, relatable, friendly, genuine"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "None, clear direct creator speech audio",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 18,
+   "avg_shot_length_s": 6.1,
+   "pacing": "fast",
+   "effects": [
+    "laptop timer cutaways",
+    "text overlays",
+    "seamless jump cuts between hair sections"
+   ],
+   "ending": "Creator presents stopwatch showing 23:05.93 on her laptop with styled blowout hair."
+  },
+  "notes": "Highly effective authentic UGC tutorial using timer evidence (MacBook stopwatch) to objectively prove the time-saving claim. Strong value proposition positioning against luxury alternatives."
+ }
+}

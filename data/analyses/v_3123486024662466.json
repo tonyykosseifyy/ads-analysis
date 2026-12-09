@@ -1,0 +1,178 @@
+{
+ "media_key": "v_3123486024662466",
+ "analyzed_at": "2026-12-09T17:03:00+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "8a2eca86cc83d3cbde8debbf961c0b7336c773f6534fa9ecee8883bf944b5aa6",
+ "source": {
+  "kind": "video",
+  "id": "3123486024662466",
+  "video_id": "3123486024662466",
+  "length_s": 31.266,
+  "permalink": "/reel/3123486024662466/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 31.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates curling her short brown hair using the pink Wavytalk styler.",
+  "full_description": "A creator shows her wavy hairstyle before presenting the pink Wavytalk curling tool and powering it on. She demonstrates section by section how to clamp, twist, and glide the tool through her hair to form curls. She styles the side and front pieces, then shows the finished bouncy curls from the side and front while smiling.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.8,
+    "text": "style my short hair with me",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds up the pink Wavytalk styler and powers it on, showing the digital temperature display.",
+    "action": "Smiles, presents the product, and adjusts the settings.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.9,
+    "end_s": 10.9,
+    "shot_type": "close-up",
+    "visual": "Creator sections a strand of hair and wraps it around the tool.",
+    "action": "Glides the tool downwards and releases a defined spiral curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.9,
+    "end_s": 18.5,
+    "shot_type": "close-up",
+    "visual": "Creator styles another side layer of hair with the styler.",
+    "action": "Clamps hair, twists the wand, and glides it down slowly.",
+    "product_visible": true
+   },
+   {
+    "start_s": 18.5,
+    "end_s": 23.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator inspects the curled strand with her hand.",
+    "action": "Tosses and inspects curl definition.",
+    "product_visible": false
+   },
+   {
+    "start_s": 23.6,
+    "end_s": 28.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator styles the front face-framing layer.",
+    "action": "Twists the styler back away from her face to create a soft wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 28.5,
+    "end_s": 31.0,
+    "shot_type": "close-up to medium close-up",
+    "visual": "Showcase of the completed hairstyle from profile and front.",
+    "action": "Turns head to show texture and volume, then smiles at camera.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator smiling with styled wavy hair and text overlay reading 'style my short hair'.",
+   "visual_0_3s": "Creator presents the pink Wavytalk tool to the camera and powers it on.",
+   "spoken_0_3s": "",
+   "text_0_3s": "style my short hair with me",
+   "hook_type": "tutorial_promise",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Prompt display of tool powering on with digital screen readout."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "GRWM hook introducing hair routine",
+    "Product presentation and power-on",
+    "Step-by-step curling demonstration on multiple sections",
+    "Final hairstyle reveal"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "easy_for_beginners",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Easy styling for short to medium length hair"
+   ],
+   "pain_points": [
+    "Difficulty curling shorter hair lengths neatly"
+   ],
+   "objections_handled": [
+    "Tool versatility on short hair"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Whirlwind Curl"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 4.0,
+   "final_result_shown_s": 28.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-30",
+   "hair_before": "Shoulder-length brunette with blonde highlights, partially wavy",
+   "hair_after": "Voluminous, defined curls and waves",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "friendly"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Upbeat background audio track",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 5,
+   "avg_shot_length_s": 5.2,
+   "pacing": "medium",
+   "effects": [
+    "text overlay",
+    "jump cuts"
+   ],
+   "ending": "Smiles at camera showcasing final styled look."
+  },
+  "notes": "Non-verbal GRWM tutorial format focusing on technique and product application."
+ }
+}

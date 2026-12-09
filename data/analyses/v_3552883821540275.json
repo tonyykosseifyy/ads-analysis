@@ -1,0 +1,244 @@
+{
+ "media_key": "v_3552883821540275",
+ "analyzed_at": "2026-12-09T17:02:57+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "56eac9090a0970a837b3fb4bb74a41fd30a3eefd061ca06040b1ccb00740d645",
+ "source": {
+  "kind": "video",
+  "id": "3552883821540275",
+  "video_id": "3552883821540275",
+  "length_s": 52.7,
+  "permalink": "/reel/3552883821540275/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 53.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "Creator demonstrates the WavyTalk heated straightening brush, showing one-pass straightening and smooth, shiny results with an AI voiceover.",
+  "full_description": "A UGC-style demonstration ad showing a young female creator using a pink WavyTalk thermal straightening brush. She begins by demonstrating a slow single pass through a section of wavy, textured brunette hair, showing how it instantly straightens and shines. She holds up the straightened section next to her natural wavy hair to showcase the direct before-and-after contrast. After doing another pass, she shows the fully finished, sleek, and voluminous straight blowout, running her fingers through her hair while holding the tool, accompanied by an enthusiastic female voiceover recommending it for curly and frizzy hair and calling out a current sale.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": []
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "With just one pass,",
+    "text_english": "With just one pass,"
+   },
+   {
+    "start_s": 17.0,
+    "end_s": 21.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Look how shiny it left my hair, and this is the before,",
+    "text_english": "Look how shiny it left my hair, and this is the before,"
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 25.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "and this is the after. It is just way too good.",
+    "text_english": "and this is the after. It is just way too good."
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 34.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Amazing. And this is the finished look. I am obsessed guys.",
+    "text_english": "Amazing. And this is the finished look. I am obsessed guys."
+   },
+   {
+    "start_s": 34.5,
+    "end_s": 41.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "It just leaves your hair looking and feeling so crazy smooth, super duper soft, it gets rid of all of the frizz.",
+    "text_english": "It just leaves your hair looking and feeling so crazy smooth, super duper soft, it gets rid of all of the frizz."
+   },
+   {
+    "start_s": 41.0,
+    "end_s": 45.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Look at how smooth my hair is, and it's so shiny. I love it.",
+    "text_english": "Look at how smooth my hair is, and it's so shiny. I love it."
+   },
+   {
+    "start_s": 45.0,
+    "end_s": 48.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Especially if you have curly hair you're gonna absolutely love this.",
+    "text_english": "Especially if you have curly hair you're gonna absolutely love this."
+   },
+   {
+    "start_s": 48.0,
+    "end_s": 51.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "It's on sale right now so make sure you guys are grabbing it up. I'm gonna link it down below.",
+    "text_english": "It's on sale right now so make sure you guys are grabbing it up. I'm gonna link it down below."
+   },
+   {
+    "start_s": 51.5,
+    "end_s": 53.0,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Bye!",
+    "text_english": "Bye!"
+   }
+  ],
+  "transcript_full_original": "With just one pass, Look how shiny it left my hair, and this is the before, and this is the after. It is just way too good. Amazing. And this is the finished look. I am obsessed guys. It just leaves your hair looking and feeling so crazy smooth, super duper soft, it gets rid of all of the frizz. Look at how smooth my hair is, and it's so shiny. I love it. Especially if you have curly hair you're gonna absolutely love this. It's on sale right now so make sure you guys are grabbing it up. I'm gonna link it down below. Bye!",
+  "transcript_full_english": "With just one pass, Look how shiny it left my hair, and this is the before, and this is the after. It is just way too good. Amazing. And this is the finished look. I am obsessed guys. It just leaves your hair looking and feeling so crazy smooth, super duper soft, it gets rid of all of the frizz. Look at how smooth my hair is, and it's so shiny. I love it. Especially if you have curly hair you're gonna absolutely love this. It's on sale right now so make sure you guys are grabbing it up. I'm gonna link it down below. Bye!",
+  "word_count": 99,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 7.0,
+    "shot_type": "medium close-up selfie",
+    "visual": "Young creator with top hair pinned up, holding a pink WavyTalk thermal straightening brush at the roots of a wavy strand.",
+    "action": "Creator glides the heated brush slowly down a wavy section of hair in a single smooth pass, straightening it instantly.",
+    "product_visible": true
+   },
+   {
+    "start_s": 7.0,
+    "end_s": 16.5,
+    "shot_type": "medium close-up selfie",
+    "visual": "Creator continues running the pink straightening comb through the section.",
+    "action": "She glides the brush through the section again, creating a sleek, glossy straight finish with highlights popping.",
+    "product_visible": true
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 22.5,
+    "shot_type": "medium selfie",
+    "visual": "Creator holding the straightened strand on one side and the natural wavy strand on the other side.",
+    "action": "She gestures between the wavy hair ('before') and the straight glossy strand ('after') smiling at the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 22.5,
+    "end_s": 31.0,
+    "shot_type": "medium close-up selfie",
+    "visual": "Creator working on another section of hair with the pink brush.",
+    "action": "She brushes through another section slowly from root to tip, demonstrating effortless straightening.",
+    "product_visible": true
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 53.0,
+    "shot_type": "medium selfie",
+    "visual": "Creator showing off her complete straightened hair look while holding the pink WavyTalk brush.",
+    "action": "She smiles, runs her hands through both sides of her hair, turns her head to show the shine and lack of frizz, gestures to the tool, and waves goodbye.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator looks into camera while positioning the pink WavyTalk straightening brush at the root of a wavy hair section.",
+   "visual_0_3s": "Creator clamps the brush onto hair and glides it down slowly in one pass, instantly smoothing the strand.",
+   "spoken_0_3s": "With just one pass,",
+   "text_0_3s": "",
+   "hook_type": "result_first",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "Immediate visual transformation of textured, frizzy hair into bone-straight, shiny strands in real time within the first second."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Immediate one-pass straightening demonstration",
+    "Side-by-side comparison of straightened strand versus natural frizzy texture",
+    "Additional pass demonstration showcasing gloss and heat efficiency",
+    "Final result showcase with hair touching and texture check",
+    "Benefit summary (smoothness, shine, frizz reduction, ideal for curly hair)",
+    "Urgency and CTA to buy on sale"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "saves_time",
+    "salon_result_at_home",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Straightens in just one pass",
+    "Leaves hair super shiny and soft",
+    "Eliminates all frizz",
+    "Works great on curly hair"
+   ],
+   "pain_points": [
+    "Frizzy hair",
+    "Difficulty straightening curly or wavy hair quickly",
+    "Dull or heat-damaged looking hair"
+   ],
+   "objections_handled": [
+    "Needs multiple passes to straighten (refuted by single-pass demo)",
+    "Leaves hair flat or dry (refuted by showing extreme shine and softness)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Natural untreated wavy hair section shown as before/after"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Straightening Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 31.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "On sale right now",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "On sale right now so make sure you guys are grabbing it up",
+   "cta_spoken": "Make sure you guys are grabbing it up. I'm gonna link it down below.",
+   "cta_on_screen": "",
+   "cta_at_s": 48.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Long brunette hair with subtle caramel highlights, naturally wavy and slightly frizzy",
+   "hair_after": "Ultra-sleek, glossy, smooth, straight blowout finish",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, cheerful, friendly"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Upbeat, rhythmic instrumental lo-fi / pop beat playing under the voiceover track",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 4,
+   "avg_shot_length_s": 10.6,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts"
+   ],
+   "ending": "Creator holding the tool next to her straightened hair, smiling and waving bye to the camera"
+  },
+  "notes": "TikTok / Reels UGC style video utilizing a standard English AI/TTS voiceover lip-synced by the creator. Brand name 'WAVYTALK' is visible mirrored on the brush handle."
+ }
+}

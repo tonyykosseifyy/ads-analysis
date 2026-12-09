@@ -1,0 +1,373 @@
+{
+ "media_key": "v_1812587203353848",
+ "analyzed_at": "2026-12-09T17:03:04+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "73ba03cc340b9e6243b1e53b5c35335de0cf16914115bd37b4070d9991923e69",
+ "source": {
+  "kind": "video",
+  "id": "1812587203353848",
+  "video_id": "1812587203353848",
+  "length_s": 63.948,
+  "permalink": "/reel/1812587203353848/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 63.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A female creator demonstrates the Wavytalk Power Wave hair crimper, explaining its safety vents, beep timer, and showing off shiny, voluminous mermaid waves.",
+  "full_description": "A creator sits in her bedroom styling her long dark hair with the light pink Wavytalk Power Wave waver/crimper. While crimping her hair section by section, she speaks directly to the camera explaining why it is her most complimented and fastest hairstyle. She highlights the automatic timer beep, anti-scorch/vent design, single-wave barrel that prevents repeated frying, and frizz-free shine technology. She finishes styling, shows the clips included with the tool, turns around to display the voluminous waves from the back, and repeats the hook statement as the video loops.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": []
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is my most complimented hairstyle,",
+    "text_english": "This is my most complimented hairstyle,"
+   },
+   {
+    "start_s": 2.8,
+    "end_s": 6.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and somehow it's also the easiest and the fastest hairstyle to do.",
+    "text_english": "and somehow it's also the easiest and the fastest hairstyle to do."
+   },
+   {
+    "start_s": 6.9,
+    "end_s": 11.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Plus this one has that timer that beeps and lets you know when your hair is ready,",
+    "text_english": "Plus this one has that timer that beeps and lets you know when your hair is ready,"
+   },
+   {
+    "start_s": 11.7,
+    "end_s": 14.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "so you could mentally check out while styling your hair.",
+    "text_english": "so you could mentally check out while styling your hair."
+   },
+   {
+    "start_s": 14.3,
+    "end_s": 15.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Literally so fast.",
+    "text_english": "Literally so fast."
+   },
+   {
+    "start_s": 15.7,
+    "end_s": 17.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is the Wavytalk Power Wave.",
+    "text_english": "This is the Wavytalk Power Wave."
+   },
+   {
+    "start_s": 17.7,
+    "end_s": 22.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It has a vent design to help reduce damage and it also helps with your hair not smelling bad",
+    "text_english": "It has a vent design to help reduce damage and it also helps with your hair not smelling bad"
+   },
+   {
+    "start_s": 22.1,
+    "end_s": 26.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "or smelling like burnt because I know some crimpers could do that.",
+    "text_english": "or smelling like burnt because I know some crimpers could do that."
+   },
+   {
+    "start_s": 27.8,
+    "end_s": 32.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It also has technology to leave your hair frizz-free and smooth, and look at this:",
+    "text_english": "It also has technology to leave your hair frizz-free and smooth, and look at this:"
+   },
+   {
+    "start_s": 32.2,
+    "end_s": 33.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "so shiny!",
+    "text_english": "so shiny!"
+   },
+   {
+    "start_s": 33.8,
+    "end_s": 38.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's a new design that does one wave at a time so you're not extra frying your hair.",
+    "text_english": "It's a new design that does one wave at a time so you're not extra frying your hair."
+   },
+   {
+    "start_s": 40.0,
+    "end_s": 44.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's honestly super fast to do and I could see why I get so many compliments",
+    "text_english": "It's honestly super fast to do and I could see why I get so many compliments"
+   },
+   {
+    "start_s": 44.3,
+    "end_s": 47.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "in person and online when I do this hair.",
+    "text_english": "in person and online when I do this hair."
+   },
+   {
+    "start_s": 47.1,
+    "end_s": 48.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's just so fun.",
+    "text_english": "It's just so fun."
+   },
+   {
+    "start_s": 48.8,
+    "end_s": 51.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So if you don't have a hair crimper yet, I'm going to have this one linked.",
+    "text_english": "So if you don't have a hair crimper yet, I'm going to have this one linked."
+   },
+   {
+    "start_s": 51.6,
+    "end_s": 55.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It also comes with the little hair clips that I was using to section my hair.",
+    "text_english": "It also comes with the little hair clips that I was using to section my hair."
+   },
+   {
+    "start_s": 55.1,
+    "end_s": 57.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "But this is what the hair looks like from the back.",
+    "text_english": "But this is what the hair looks like from the back."
+   },
+   {
+    "start_s": 57.6,
+    "end_s": 60.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So much volume, and I'm telling you, it leaves my hair looking so shiny!",
+    "text_english": "So much volume, and I'm telling you, it leaves my hair looking so shiny!"
+   },
+   {
+    "start_s": 60.6,
+    "end_s": 63.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is my most complimented hairstyle...",
+    "text_english": "This is my most complimented hairstyle..."
+   }
+  ],
+  "transcript_full_original": "This is my most complimented hairstyle, and somehow it's also the easiest and the fastest hairstyle to do. Plus this one has that timer that beeps and lets you know when your hair is ready, so you could mentally check out while styling your hair. Literally so fast. This is the Wavytalk Power Wave. It has a vent design to help reduce damage and it also helps with your hair not smelling bad or smelling like burnt because I know some crimpers could do that. It also has technology to leave your hair frizz-free and smooth, and look at this: so shiny! It's a new design that does one wave at a time so you're not extra frying your hair. It's honestly super fast to do and I could see why I get so many compliments in person and online when I do this hair. It's just so fun. So if you don't have a hair crimper yet, I'm going to have this one linked. It also comes with the little hair clips that I was using to section my hair. But this is what the hair looks like from the back. So much volume, and I'm telling you, it leaves my hair looking so shiny! This is my most complimented hairstyle...",
+  "transcript_full_english": "This is my most complimented hairstyle, and somehow it's also the easiest and the fastest hairstyle to do. Plus this one has that timer that beeps and lets you know when your hair is ready, so you could mentally check out while styling your hair. Literally so fast. This is the Wavytalk Power Wave. It has a vent design to help reduce damage and it also helps with your hair not smelling bad or smelling like burnt because I know some crimpers could do that. It also has technology to leave your hair frizz-free and smooth, and look at this: so shiny! It's a new design that does one wave at a time so you're not extra frying your hair. It's honestly super fast to do and I could see why I get so many compliments in person and online when I do this hair. It's just so fun. So if you don't have a hair crimper yet, I'm going to have this one linked. It also comes with the little hair clips that I was using to section my hair. But this is what the hair looks like from the back. So much volume, and I'm telling you, it leaves my hair looking so shiny! This is my most complimented hairstyle...",
+  "word_count": 223,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 13.9,
+    "shot_type": "medium shot",
+    "visual": "Young woman in a beige top sitting in front of a bed and ceiling fan, holding and clamping a pink waver tool down a section of hair.",
+    "action": "Creator crimps a strand of hair down to the ends while talking to the camera and gesturing.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.9,
+    "end_s": 15.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator shakes out her wavy hair to demonstrate the finish.",
+    "action": "Creator gestures with her hand to emphasize how fast the result was achieved.",
+    "product_visible": false
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 26.8,
+    "shot_type": "close-up",
+    "visual": "Creator points directly to the ventilation holes and body of the pink Wavytalk Power Wave tool while clamping hair.",
+    "action": "Creator indicates the vent design on the tool, then slides it down to the next wave section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 26.8,
+    "end_s": 33.6,
+    "shot_type": "medium shot",
+    "visual": "Creator holding the finished wavy side of her hair next to her face.",
+    "action": "Creator runs fingers along the glossy defined waves to show texture and shine.",
+    "product_visible": false
+   },
+   {
+    "start_s": 33.6,
+    "end_s": 39.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator crimping another strand on the other side of her head.",
+    "action": "Creator feeds hair into the single-barrel crimper while talking about heat damage prevention.",
+    "product_visible": true
+   },
+   {
+    "start_s": 39.5,
+    "end_s": 49.3,
+    "shot_type": "medium shot",
+    "visual": "Creator fully styled with all hair down in long, voluminous deep waves.",
+    "action": "Creator speaks happily, gesturing and touching her waves to display the final look.",
+    "product_visible": false
+   },
+   {
+    "start_s": 49.3,
+    "end_s": 51.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds up the pink Wavytalk Power Wave crimper toward the camera.",
+    "action": "Creator showcases the tool in her hand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 51.5,
+    "end_s": 54.8,
+    "shot_type": "close-up",
+    "visual": "Creator holds up the black alligator hair clips that came with the device.",
+    "action": "Creator shows the styling clips to the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 54.8,
+    "end_s": 60.5,
+    "shot_type": "medium shot",
+    "visual": "Creator turns her back to the camera to reveal the full back profile of her wavy hair.",
+    "action": "Creator gently fluffs her hair from behind and looks back over her shoulder with a smile.",
+    "product_visible": false
+   },
+   {
+    "start_s": 60.5,
+    "end_s": 63.8,
+    "shot_type": "medium shot",
+    "visual": "Creator faces forward again crimping a top strand of hair in a looping intro frame.",
+    "action": "Creator begins demonstrating the crimper again as the video seamlessly loops.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera smiling while clamping the pink Wavytalk Power Wave on a section of long dark hair.",
+   "visual_0_3s": "Creator looks into camera while actively clamping the tool down a hair strand, showing glossy deep waves already done on one side.",
+   "spoken_0_3s": "This is my most complimented hairstyle,",
+   "text_0_3s": "",
+   "hook_type": "social_proof",
+   "hook_type_secondary": "result_first",
+   "pattern_interrupt": "Immediate high-credibility verbal hook ('most complimented hairstyle') paired with an active in-motion wave demonstration."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Hook: most complimented, easiest, fastest hairstyle",
+    "Feature 1: timer beep eliminates guesswork",
+    "Product name & safety feature: Wavytalk Power Wave with vent design prevents burnt smell and damage",
+    "Feature 2: frizz-free and high-shine technology with single-wave design",
+    "Validation: why she gets compliments online and in person",
+    "CTA & Accessories: mentions link and shows included hair clips",
+    "360 reveal: back view showing incredible volume and shine",
+    "Seamless loop back to the hook"
+   ],
+   "main_angle": "easy_for_beginners",
+   "secondary_angles": [
+    "saves_time",
+    "less_heat_damage",
+    "social_proof_popularity",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Easiest and fastest hairstyle to do",
+    "Automatic beep timer signals when hair is done",
+    "Vent design prevents hair damage and burnt hair smell",
+    "Leaves hair frizz-free, smooth, and shiny",
+    "Single wave design prevents repeated frying"
+   ],
+   "pain_points": [
+    "Crimpers that burn hair and leave a burnt smell",
+    "Styling takes too long and requires intense focus",
+    "Excess heat frying and damaging hair",
+    "Frizzy, dull wave texture"
+   ],
+   "objections_handled": [
+    "Hard to know when to release the clamp (handled by timer beep)",
+    "Smells burnt / burns hair (handled by vent design and single wave barrel)",
+    "Causes frizz (handled by smoothing technology)"
+   ],
+   "social_proof": [
+    "Most complimented hairstyle both in person and online"
+   ],
+   "comparison_to": "Traditional hair crimpers that fry hair and leave a burnt smell"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Power Wave"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 39.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Comes with styling hair clips included",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "I'm going to have this one linked",
+   "cta_on_screen": "",
+   "cta_at_s": 50.5
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long, dark brown/black thick hair, partially straightened/clipped up",
+   "hair_after": "Voluminous, shiny, uniform deep mermaid waves",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Warm, relatable, confident, and conversational"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "None, crisp direct voice recording with natural tool sounds",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 7.9,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts between styling steps",
+    "looping structure"
+   ],
+   "ending": "Loop transition restarting the hook sentence while clamping a new strand"
+  },
+  "notes": "Native organic-style TikTok/Reels creator review re-purposed for paid advertising. Highlights specific functional advantages of the Power Wave (vent design and timer beep) over standard multi-barrel crimpers."
+ }
+}

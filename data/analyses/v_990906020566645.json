@@ -1,0 +1,381 @@
+{
+ "media_key": "v_990906020566645",
+ "analyzed_at": "2026-12-09T17:02:57+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "9e4972abc0cee6804abcffcf2e35a32cb806a0593c06c4f4f40d01084ba61177",
+ "source": {
+  "kind": "video",
+  "id": "990906020566645",
+  "video_id": "990906020566645",
+  "length_s": 60.733,
+  "permalink": "/reel/990906020566645/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 60.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "Lebanese creator demonstrates the WavyTalk Whirlwind Curler, showing how she easily curls and straightens her hair.",
+  "full_description": "A young woman tests and showcases the pink WavyTalk Whirlwind Curler. She transitions from straight hair to curled hair, explains the device's heating and cooling airflow features, demonstrates styling a section, combs through the curls, and promotes a November discount with a 30-day money-back guarantee.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "mixed",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 65,
+    "en": 35,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en",
+    "ar"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Let's do magic.",
+    "text_english": "Let's do magic."
+   },
+   {
+    "start_s": 3.7,
+    "end_s": 8.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "إذا حدا قبل كان بيقلي إنه أنا معقول أعمل هيك curls لحالي ما كنت بصدق",
+    "text_english": "If someone had told me before that I could do curls like this by myself, I wouldn't have believed it."
+   },
+   {
+    "start_s": 8.1,
+    "end_s": 10.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So watch this!",
+    "text_english": "So watch this!"
+   },
+   {
+    "start_s": 10.5,
+    "end_s": 13.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Using the Whirlwind curler من عند WavyTalk.",
+    "text_english": "Using the Whirlwind curler from WavyTalk."
+   },
+   {
+    "start_s": 13.9,
+    "end_s": 20.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "الحرارة اللي فيه بتساعد تعطي الـ curl شكل كتير حلو والهوا البارد بيساعد إنه يثبتها during styling. وأكيد فيكم تتحكموا بالحرارة.",
+    "text_english": "The heat in it helps give the curl a very pretty shape, and the cool air helps set it during styling. And of course, you can control the temperature."
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 24.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وهون عالقد رح تعرفوا إنه عندكم a two in one hair tool.",
+    "text_english": "And right here, you'll know that you have a 2-in-1 hair tool."
+   },
+   {
+    "start_s": 24.4,
+    "end_s": 27.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ما بفتكر في لزوم إحكي, you can already tell the difference.",
+    "text_english": "I don't think I need to speak, you can already tell the difference."
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 30.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وبيطلعلكن معه this very cute hair comb.",
+    "text_english": "And it comes with this very cute hair comb."
+   },
+   {
+    "start_s": 30.8,
+    "end_s": 38.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وحبيت فرجيكن the process كرمال عنجد تعرفوا قديه it's easy to use. يعني إذا أنا كنت قادرة أعمل my hair هيك، يعني إنتو أكيد بتقدروا.",
+    "text_english": "And I wanted to show you the process so you really know how easy it is to use. I mean, if I was able to do my hair like this, then you definitely can."
+   },
+   {
+    "start_s": 38.7,
+    "end_s": 42.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So now, we're gonna comb it.",
+    "text_english": "So now, we're gonna comb it."
+   },
+   {
+    "start_s": 42.1,
+    "end_s": 46.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And voila, I'm going out with the best, effortless hairstyle ever.",
+    "text_english": "And voila, I'm going out with the best, effortless hairstyle ever."
+   },
+   {
+    "start_s": 47.0,
+    "end_s": 50.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "يعني شو بدنا نقول؟ Thank you WavyTalk!",
+    "text_english": "I mean, what can we say? Thank you WavyTalk!"
+   },
+   {
+    "start_s": 50.2,
+    "end_s": 53.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is still my hair after a very long day.",
+    "text_english": "This is still my hair after a very long day."
+   },
+   {
+    "start_s": 53.1,
+    "end_s": 60.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وهلأ مع November discount up to 35% off and 30-day returns, ما بفتكر you have a reason not to try it.",
+    "text_english": "And now with the November discount up to 35% off and 30-day returns, I don't think you have a reason not to try it."
+   }
+  ],
+  "transcript_full_original": "Let's do magic. إذا حدا قبل كان بيقلي إنه أنا معقول أعمل هيك curls لحالي ما كنت بصدق. So watch this! Using the Whirlwind curler من عند WavyTalk. الحرارة اللي فيه بتساعد تعطي الـ curl شكل كتير حلو والهوا البارد بيساعد إنه يثبتها during styling. وأكيد فيكم تتحكموا بالحرارة. وهون عالقد رح تعرفوا إنه عندكم a two in one hair tool. ما بفتكر في لزوم إحكي, you can already tell the difference. وبيطلعلكن معه this very cute hair comb. وحبيت فرجيكن the process كرمال عنجد تعرفوا قديه it's easy to use. يعني إذا أنا كنت قادرة أعمل my hair هيك، يعني إنتو أكيد بتقدروا. So now, we're gonna comb it. And voila, I'm going out with the best, effortless hairstyle ever. يعني شو بدنا نقول؟ Thank you WavyTalk! This is still my hair after a very long day. وهلأ مع November discount up to 35% off and 30-day returns, ما بفتكر you have a reason not to try it.",
+  "transcript_full_english": "Let's do magic. If someone had told me before that I could do curls like this by myself, I wouldn't have believed it. So watch this! Using the Whirlwind curler from WavyTalk. The heat in it helps give the curl a very pretty shape, and the cool air helps set it during styling. And of course, you can control the temperature. And right here, you'll know that you have a 2-in-1 hair tool. I don't think I need to speak, you can already tell the difference. And it comes with this very cute hair comb. And I wanted to show you the process so you really know how easy it is to use. I mean, if I was able to do my hair like this, then you definitely can. So now, we're gonna comb it. And voila, I'm going out with the best, effortless hairstyle ever. I mean, what can we say? Thank you WavyTalk! This is still my hair after a very long day. And now with the November discount up to 35% off and 30-day returns, I don't think you have a reason not to try it.",
+  "word_count": 140,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "LET'S DO MAGIC",
+    "role": "hook"
+   },
+   {
+    "start_s": 11.5,
+    "end_s": 13.5,
+    "text": "Whirlwind curler\nWavyTalk",
+    "role": "brand"
+   },
+   {
+    "start_s": 54.8,
+    "end_s": 60.5,
+    "text": "Up to 35% off\nwavytalk-lb.com",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.5,
+    "shot_type": "medium shot",
+    "visual": "Creator standing with straight hair holding the styler, raises hand over camera lens.",
+    "action": "Creator sets up transition.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 3.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator reveals curled hair and smiles.",
+    "action": "Transition reveal of curled hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 10.4,
+    "shot_type": "medium shot",
+    "visual": "Creator talks to camera, sectioning her hair and holding up the pink styler.",
+    "action": "Explaining disbelief and holding tool.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.4,
+    "end_s": 13.8,
+    "shot_type": "close-up",
+    "visual": "Creator wraps hair strand around Whirlwind Curler barrel.",
+    "action": "Curling a hair strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.8,
+    "end_s": 16.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator displays the curled lock and gives an OK sign.",
+    "action": "Showing the curl result.",
+    "product_visible": false
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 20.8,
+    "shot_type": "close-up",
+    "visual": "Close-up of temperature dial and digital display on the handle.",
+    "action": "Rotating base to adjust heat settings.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 24.3,
+    "shot_type": "medium shot",
+    "visual": "Creator uses the tool as a straightener clamping down on hair.",
+    "action": "Straightening a strand to show 2-in-1 function.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 27.9,
+    "shot_type": "medium shot",
+    "visual": "Creator shows curled side versus straightened side.",
+    "action": "Side-by-side comparison.",
+    "product_visible": false
+   },
+   {
+    "start_s": 27.9,
+    "end_s": 31.0,
+    "shot_type": "medium shot",
+    "visual": "Creator holds up pink vented hair comb and combs hair.",
+    "action": "Displaying included accessory.",
+    "product_visible": false
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 38.6,
+    "shot_type": "medium shot",
+    "visual": "Curling routine montage from profile angle.",
+    "action": "Curling multiple hair strands.",
+    "product_visible": true
+   },
+   {
+    "start_s": 38.6,
+    "end_s": 42.0,
+    "shot_type": "medium shot",
+    "visual": "Creator brushes through the curls with the pink comb.",
+    "action": "Brushing out curls into waves.",
+    "product_visible": false
+   },
+   {
+    "start_s": 42.0,
+    "end_s": 50.1,
+    "shot_type": "medium shot",
+    "visual": "Creator poses with finished hairstyle and holds up the tool.",
+    "action": "Fluffing hair and holding curler next to face.",
+    "product_visible": true
+   },
+   {
+    "start_s": 50.1,
+    "end_s": 53.0,
+    "shot_type": "medium shot",
+    "visual": "Evening bedroom setting, showing hair still intact.",
+    "action": "Checking hair durability after a full day.",
+    "product_visible": false
+   },
+   {
+    "start_s": 53.0,
+    "end_s": 60.5,
+    "shot_type": "medium shot",
+    "visual": "Creator delivers final promo offer with discount banner graphic.",
+    "action": "Explaining November sale and 30-day return policy.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holds pink styler in black shirt, caption 'LET'S DO MAGIC'.",
+   "visual_0_3s": "Hand-to-lens transition flipping straight hair to styled curls.",
+   "spoken_0_3s": "Let's do magic.",
+   "text_0_3s": "LET'S DO MAGIC",
+   "hook_type": "result_first",
+   "hook_type_secondary": "trend_or_sound",
+   "pattern_interrupt": "Hand cover transition snapping straight hair into full curls."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Quick magic transition hook",
+    "Product reveal and airflow explanation",
+    "Demonstration of 2-in-1 curl and straighten capability",
+    "Montage of hair curling and brushing out",
+    "Long-lasting check-in after full day",
+    "Promotional discount offer CTA"
+   ],
+   "main_angle": "replaces_multiple_tools",
+   "secondary_angles": [
+    "easy_for_beginners",
+    "salon_result_at_home",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "2-in-1 curler and straightener",
+    "Airflow locks curls during styling",
+    "Curls stay intact after a long day",
+    "Easy for anyone to use at home"
+   ],
+   "pain_points": [
+    "Difficulty curling hair alone",
+    "Curls falling flat quickly"
+   ],
+   "objections_handled": [
+    "Too complicated for beginners (creator proves anyone can do it)",
+    "Risk of buying (30-day returns offered)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional single-use irons"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Whirlwind Curler",
+    "Pink hair comb"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 10.5,
+   "final_result_shown_s": 1.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Up to 35% off November discount + 30-day returns",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "November discount",
+   "cta_spoken": "ما بفتكر you have a reason not to try it",
+   "cta_on_screen": "wavytalk-lb.com",
+   "cta_at_s": 54.8
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Straight, dark brown, chest-length",
+   "hair_after": "Voluminous bouncy curls/waves",
+   "setting": "Bedroom",
+   "faces_camera": true,
+   "energy_tone": "Upbeat, friendly, persuasive"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Upbeat soft acoustic background pop melody",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 14,
+   "avg_shot_length_s": 4.3,
+   "pacing": "medium",
+   "effects": [
+    "Hand cover camera transition",
+    "Burned-in animated subtitles",
+    "Lower-third promo banner"
+   ],
+   "ending": "Direct to camera smile and final CTA"
+  },
+  "notes": "Ad specifically features the Whirlwind Curler air-styler tool for WavyTalk Lebanon."
+ }
+}
