@@ -1,0 +1,170 @@
+{
+ "media_key": "i_b3f9f5f13ce7113893fb4d2c551d7272",
+ "analyzed_at": "2026-12-11T19:55:11+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "c5c7737827028702fe12f2cad64ed0acc01da28f2b31df2d40e0f809a88ecf3f",
+ "source": {
+  "kind": "image",
+  "id": "b3f9f5f13ce7113893fb4d2c551d7272"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Holiday bundle promotion graphic featuring the WavyTalk Turblow Pro hair dryer and Whirlwind Curl styler for $149 with a free tote bag.",
+  "full_description": "Static promotional graphic set against an off-white background decorated with festive red ribbons and drawn pink gift box icons. On the left side, the light pink WavyTalk Turblow Pro high-speed hair dryer and Whirlwind Curl 2-in-1 styler are displayed upright. Centered text reads 'WAVYTALK', 'GOOD HAIR, UNWRAPPED', followed by a prominent '$149 FOR BOTH' and 'SAVE $80' in bold red font. Beneath the pricing, it specifies 'Turblow Pro + Whirlwind Curl + FREE TOTE BAG', with an image of the cream tote bag printed with pink lettering: 'TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK'.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "GOOD HAIR, UNWRAPPED",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$149 FOR BOTH",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "SAVE $80",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "Turblow Pro + Whirlwind Curl + FREE TOTE BAG",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "other"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "A studio graphic with a cream background, red decorative ribbons, floating outline gift box illustrations, showing the pink Turblow Pro dryer, pink Whirlwind Curl iron, and a canvas tote bag.",
+    "action": "Static image presenting a holiday bundle offer with discount details and product photos.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Static graphic with bold headline '$149 FOR BOTH SAVE $80' alongside the Turblow Pro dryer and Whirlwind Curl styler.",
+   "visual_0_3s": "Pink Turblow Pro blow dryer and Whirlwind Curl iron displayed next to bold discount text.",
+   "spoken_0_3s": "",
+   "text_0_3s": "GOOD HAIR, UNWRAPPED $149 FOR BOTH SAVE $80",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "High-contrast bold price '$149' and red 'SAVE $80' centered prominently next to sleek pastel pink styling tools."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Holiday gift theme presentation",
+    "Product showcase (Turblow Pro + Whirlwind Curl)",
+    "Bundle pricing and savings callout",
+    "Free gift with purchase announcement"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "replaces_multiple_tools"
+   ],
+   "key_claims": [
+    "Get both Turblow Pro and Whirlwind Curl for $149",
+    "Save $80 on the bundle",
+    "Includes a free WavyTalk tote bag"
+   ],
+   "pain_points": [
+    "Buying multiple high-end styling tools separately is expensive"
+   ],
+   "objections_handled": [
+    "High price barrier mitigated by an $80 discount and bundled value"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Turblow Pro",
+    "Whirlwind Curl",
+    "Free WavyTalk Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Bundle of Turblow Pro and Whirlwind Curl plus a free tote bag for $149 (save $80)",
+   "price_mentioned": "$149",
+   "discount_code": "",
+   "urgency": "Holiday gift theme ('GOOD HAIR, UNWRAPPED')",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "graphic layout",
+    "typography overlay",
+    "digital illustration elements"
+   ],
+   "ending": "Static image asset"
+  },
+  "notes": "Static image creative designed for feed/story placement highlighting a holiday bundle discount."
+ }
+}

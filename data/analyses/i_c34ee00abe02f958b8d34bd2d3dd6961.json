@@ -1,0 +1,159 @@
+{
+ "media_key": "i_c34ee00abe02f958b8d34bd2d3dd6961",
+ "analyzed_at": "2026-12-11T19:55:25+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "775bdc6d495381f64fc8e2dec725409f3ab9d5be1eebcd3094beb9af0a858db4",
+ "source": {
+  "kind": "image",
+  "id": "c34ee00abe02f958b8d34bd2d3dd6961"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Festive static ad announcing the Wavytalk 'Christmas Offer: Defined Volume' bundle with a thermal brush, flat iron, and free tote bag for $129.",
+  "full_description": "A pink holiday-themed promotional graphic for Wavytalk Lebanon. The top banner reads 'WAVYTALK | CHRISTMAS OFFER' followed by a bold black title 'DEFINED VOLUME' and '+ Free Tote Bag' next to a black badge reading 'LIMITED STOCK'. In a rounded white container, a pink Wavytalk thermal round brush and a pink flat iron styler stand side by side next to an ecru canvas tote bag printed with 'TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK'. A circular price badge in the top right highlights '$129' with '$198 VALUE' underneath. The background features a soft pink gradient adorned with faint holiday snowflake vectors.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK | CHRISTMAS OFFER",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "DEFINED VOLUME",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "+ Free Tote Bag",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "LIMITED STOCK",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$129 $198 VALUE",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product_showcase",
+    "visual": "A clean holiday graphic layout against a pink snowflake background showing two pink Wavytalk hair tools and a branded canvas tote bag on a white platform card, topped with bold text and a $129 price bubble.",
+    "action": "Static image product display.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Pink holiday graphic with bold text 'DEFINED VOLUME', $129 price badge, and product images.",
+   "visual_0_3s": "Pink holiday graphic with bold text 'DEFINED VOLUME', $129 price badge, and product images.",
+   "spoken_0_3s": "",
+   "text_0_3s": "WAVYTALK | CHRISTMAS OFFER DEFINED VOLUME + Free Tote Bag LIMITED STOCK $129 $198 VALUE",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "none",
+   "pattern_interrupt": "Prominent circular badge displaying a discounted price of $129 against an eye-catching pastel pink background."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Present Christmas bundle offer: Defined Volume styling tools plus free tote bag at $129 instead of $198 value with limited stock."
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "$129 price for a $198 total value bundle",
+    "Includes a free branded tote bag",
+    "Delivers defined hair volume"
+   ],
+   "pain_points": [],
+   "objections_handled": [],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Round Brush",
+    "Wavytalk Hair Straightener",
+    "Wavytalk Canvas Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Defined Volume Christmas bundle (Thermal round brush + Flat iron + Free tote bag) for $129 ($198 value)",
+   "price_mentioned": "$129 ($198 VALUE)",
+   "discount_code": "",
+   "urgency": "CHRISTMAS OFFER, LIMITED STOCK",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [],
+   "ending": "Static graphic"
+  },
+  "notes": "Static image promotional asset run for the holiday season by WavyTalk Lebanon."
+ }
+}

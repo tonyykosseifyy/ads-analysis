@@ -1,0 +1,163 @@
+{
+ "media_key": "i_d3a25c80870a30b130ff41688880b204",
+ "analyzed_at": "2026-12-11T19:55:13+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "b168e81555a9b820129924d1b2f4e0857aafe4d1eeddaf3e7c9f6567b61273c6",
+ "source": {
+  "kind": "image",
+  "id": "d3a25c80870a30b130ff41688880b204"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Holiday bundle promo graphic featuring the Steambrush Pro 2.0 and Blowout Boost for $138 with a free tote bag.",
+  "full_description": "A promotional holiday graphic against an off-white background decorated with swirling red gift ribbons and illustrated red gift boxes. The left side showcases the pink WavyTalk Steambrush Pro 2.0 and Blowout Boost thermal round brush. The right side features bold copy with the WavyTalk logo, 'GOOD HAIR, UNWRAPPED', '$138 FOR BOTH', 'SAVE $60', and bundle contents listing 'Steambrush Pro 2.0 + Blowout Boost + 🎁 FREE TOTE BAG' accompanied by a product photo of the canvas tote bag.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "GOOD HAIR, UNWRAPPED",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$138 FOR BOTH",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "SAVE $60",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "Steambrush Pro 2.0 + Blowout Boost + 🎁 FREE TOTE BAG",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "Holiday themed flat-lay digital graphic displaying the WavyTalk Steambrush Pro 2.0, Blowout Boost, and canvas tote bag alongside promotional pricing text and red ribbon accents.",
+    "action": "Static image display",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Holiday bundle deal headline 'GOOD HAIR, UNWRAPPED' with prominent '$138 FOR BOTH' pricing and two styling tools.",
+   "visual_0_3s": "Holiday bundle deal headline 'GOOD HAIR, UNWRAPPED' with prominent '$138 FOR BOTH' pricing and two styling tools.",
+   "spoken_0_3s": "",
+   "text_0_3s": "GOOD HAIR, UNWRAPPED $138 FOR BOTH SAVE $60",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "trend_or_sound",
+   "pattern_interrupt": "Bold high-contrast price callout '$138 FOR BOTH' and 'SAVE $60' with holiday gift accents."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Holiday bundle presentation",
+    "Price and savings callout",
+    "Free gift incentive display"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "replaces_multiple_tools"
+   ],
+   "key_claims": [
+    "Save $60 when purchasing both tools together",
+    "Includes a free branded tote bag"
+   ],
+   "pain_points": [
+    "High cost of purchasing individual professional styling tools"
+   ],
+   "objections_handled": [
+    "Value for money"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Steambrush Pro 2.0",
+    "Blowout Boost",
+    "WavyTalk Canvas Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Bundle of Steambrush Pro 2.0 + Blowout Boost for $138 (Save $60) plus Free Tote Bag",
+   "price_mentioned": "$138",
+   "discount_code": "",
+   "urgency": "Holiday seasonal promotion",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "medium",
+   "effects": [],
+   "ending": "Static graphic"
+  },
+  "notes": "Static ad creative designed for festive seasonal/holiday campaign targeting bundle conversions with a combined tool discount and gift-with-purchase hook."
+ }
+}

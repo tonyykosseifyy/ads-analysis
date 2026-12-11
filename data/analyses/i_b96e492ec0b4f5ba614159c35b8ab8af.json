@@ -1,0 +1,173 @@
+{
+ "media_key": "i_b96e492ec0b4f5ba614159c35b8ab8af",
+ "analyzed_at": "2026-12-11T19:55:07+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d5a5fcc6e0e0a5b4ce167a96dd27434afc2d89b944f27fd7be300595126e99f8",
+ "source": {
+  "kind": "image",
+  "id": "b96e492ec0b4f5ba614159c35b8ab8af"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Holiday promotional graphic offering 21% off the pink WavyTalk Turblow Pro Fast-Drying Hair Dryer.",
+  "full_description": "A static promotional banner featuring a festive gift-giving theme with red ribbons and floating line-art gift boxes. On the left side, a light pink WavyTalk Turblow Pro Fast-Drying Hair Dryer is displayed vertically. The center text announces 'GOOD HAIR, UNWRAPPED' with a prominent '21% OFF' discount, detailing key benefits: 'Free delivery', '30-day returns', and '2-year warranty'. A red ticker banner runs across the bottom repeating '21% OFF • GOOD HAIR, UNWRAPPED'.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "GOOD HAIR, UNWRAPPED",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "21% OFF",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "Turblow Pro Fast-Drying Hair Dryer",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "✓ Free delivery\n✓ 30-day returns\n✓ 2-year warranty",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "21% OFF • GOOD HAIR, UNWRAPPED • 21% OFF • GOOD HAIR, UNW",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "A light grey studio backdrop with decorative red ribbons and pink gift-box line icons. The pink WavyTalk Turblow Pro hair dryer sits on the left side, with promotional holiday copy and value propositions in bold text on the right.",
+    "action": "Static image presentation of the product and offer.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Festive holiday graphic showcasing the pink Turblow Pro hair dryer with bold text 'GOOD HAIR, UNWRAPPED' and '21% OFF'.",
+   "visual_0_3s": "Festive holiday graphic showcasing the pink Turblow Pro hair dryer with bold text 'GOOD HAIR, UNWRAPPED' and '21% OFF'.",
+   "spoken_0_3s": "",
+   "text_0_3s": "GOOD HAIR, UNWRAPPED / 21% OFF",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "none",
+   "pattern_interrupt": "Bold seasonal discount callout paired with minimalist product design and festive ribbons."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Seasonal gift campaign announcement",
+    "Product highlight (Turblow Pro)",
+    "Promotional discount offer (21% off)",
+    "Risk-reversal assurances (free delivery, 30-day returns, 2-year warranty)"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "saves_time"
+   ],
+   "key_claims": [
+    "Fast-Drying Hair Dryer",
+    "21% OFF holiday discount",
+    "Free delivery included",
+    "30-day returns guarantee",
+    "2-year warranty"
+   ],
+   "pain_points": [
+    "High price of premium hair dryers",
+    "Slow hair drying time",
+    "Risk of buying without warranty or easy returns"
+   ],
+   "objections_handled": [
+    "Shipping cost objection handled by 'Free delivery'",
+    "Buyer's remorse objection handled by '30-day returns'",
+    "Durability / reliability objection handled by '2-year warranty'"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Turblow Pro Fast-Drying Hair Dryer"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "21% OFF Turblow Pro Fast-Drying Hair Dryer with free delivery, 30-day returns, and 2-year warranty",
+   "price_mentioned": "21% OFF",
+   "discount_code": "",
+   "urgency": "Holiday / seasonal campaign theme ('GOOD HAIR, UNWRAPPED')",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "graphic design overlay",
+    "vector illustrations"
+   ],
+   "ending": "Static promo ad frame"
+  },
+  "notes": "Static ad creative designed for Meta feed placement (4:5 vertical format), emphasizing seasonal holiday discount promotion and risk-reversal guarantees."
+ }
+}

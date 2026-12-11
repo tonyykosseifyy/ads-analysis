@@ -1,0 +1,169 @@
+{
+ "media_key": "i_fe3d0f04595f480720072cc49ccadd64",
+ "analyzed_at": "2026-12-11T19:55:04+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "e4a5de39dfe1205e8b7f026b80155d33da945f2ade750eb9626125bb7e3728e2",
+ "source": {
+  "kind": "image",
+  "id": "fe3d0f04595f480720072cc49ccadd64"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Festive holiday bundle ad offering the WavyTalk Blowout Boost and Whirlwind Curl for $129 with a free tote bag.",
+  "full_description": "Static holiday promotional creative featuring the pink WavyTalk Blowout Boost thermal round brush and Whirlwind Curl styler side by side on a soft off-white background. The background is adorned with festive red ribbons and illustrated gift boxes. Bold typography displays 'GOOD HAIR, UNWRAPPED', '$129 FOR BOTH', 'SAVE $69', listing the bundle contents 'Blowout Boost + Whirlwind Curl + 🎁 FREE TOTE BAG', with an image of the branded canvas tote bag displayed below.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "GOOD HAIR, UNWRAPPED",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$129 FOR BOTH",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "SAVE $69",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "Blowout Boost + Whirlwind Curl + 🎁 FREE TOTE BAG",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "A holiday-themed product composite showing the pink Blowout Boost thermal brush, pink Whirlwind Curl styler, and a branded canvas tote bag next to bold discount offer text and festive gift box illustrations.",
+    "action": "Static product and discount showcase.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Holiday bundle deal showing the Blowout Boost brush and Whirlwind Curl styler with text '$129 FOR BOTH' and 'SAVE $69'.",
+   "visual_0_3s": "Holiday bundle deal showing the Blowout Boost brush and Whirlwind Curl styler with text '$129 FOR BOTH' and 'SAVE $69'.",
+   "spoken_0_3s": "",
+   "text_0_3s": "GOOD HAIR, UNWRAPPED - $129 FOR BOTH - SAVE $69",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "none",
+   "pattern_interrupt": "Prominent, bold high-contrast pricing '$129 FOR BOTH' and red 'SAVE $69' against clean holiday gift elements."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Holiday gift theme presentation ('GOOD HAIR, UNWRAPPED')",
+    "Bundle showcase: Blowout Boost brush + Whirlwind Curl iron",
+    "Price and discount highlight ($129 for both, Save $69)",
+    "Free gift incentive (+ Free Tote Bag)"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion"
+   ],
+   "key_claims": [
+    "Both tools for $129",
+    "Save $69 off original price",
+    "Includes free WavyTalk tote bag"
+   ],
+   "pain_points": [
+    "High cost of purchasing multiple styling tools separately",
+    "Finding high-value holiday gifts for hair styling"
+   ],
+   "objections_handled": [
+    "Affordability addressed with a bundle discount of $69 savings plus free merchandise"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost",
+    "WavyTalk Whirlwind Curl",
+    "WavyTalk Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Bundle deal: Blowout Boost + Whirlwind Curl + Free Tote Bag for $129 (Save $69)",
+   "price_mentioned": "$129",
+   "discount_code": "",
+   "urgency": "Holiday season gifting theme",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "graphic design overlay",
+    "digital illustration"
+   ],
+   "ending": "Static image graphic"
+  },
+  "notes": "Static ad creative designed for social feed placement (likely Christmas/Holiday season campaign) combining two bestsellers into a value bundle."
+ }
+}

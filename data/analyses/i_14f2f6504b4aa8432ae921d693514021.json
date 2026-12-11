@@ -1,0 +1,173 @@
+{
+ "media_key": "i_14f2f6504b4aa8432ae921d693514021",
+ "analyzed_at": "2026-12-11T19:55:24+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "a9540f71cb1113ab740047b52945f8959ddf81794dfe5e85da1b833af215f542",
+ "source": {
+  "kind": "image",
+  "id": "14f2f6504b4aa8432ae921d693514021"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Christmas bundle promotion graphic featuring a WavyTalk pink hair dryer, styling iron, and free tote bag for $149.",
+  "full_description": "A static promotional banner on a soft pink holiday background with faint snowflake patterns. At the top, bold black text announces 'WAVYTALK | CHRISTMAS OFFER' and 'DRY & CURL', accompanied by '+ Free Tote Bag' and a black pill badge reading 'LIMITED STOCK'. Centered on a white rounded card area are two light-pink styling tools—a high-speed ionic blow dryer and a 2-in-1 flat iron/curler—alongside a canvas tote bag inscribed with 'TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK'. A circular badge on the upper right highlights the price at '$149' against an original '$228.99 VALUE'.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK | CHRISTMAS OFFER",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "DRY & CURL",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "+ Free Tote Bag",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "LIMITED STOCK",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$149",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$228.99 VALUE",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "flat lay / promotional graphic",
+    "visual": "A light pink Christmas-themed graphic featuring a pink WavyTalk hair dryer, a pink 2-in-1 curler/straightener, a branded tote bag, headline text, and a $149 price bubble.",
+    "action": "Static image display.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Static graphic with headline 'WAVYTALK | CHRISTMAS OFFER' and 'DRY & CURL' with pink tools and $149 price tag.",
+   "visual_0_3s": "Static graphic with headline 'WAVYTALK | CHRISTMAS OFFER' and 'DRY & CURL' with pink tools and $149 price tag.",
+   "spoken_0_3s": "",
+   "text_0_3s": "WAVYTALK | CHRISTMAS OFFER DRY & CURL + Free Tote Bag LIMITED STOCK $149 $228.99 VALUE",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Prominent circular pricing badge and high-contrast holiday promotional text."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Christmas bundle offer presentation",
+    "Dual tool bundle showcasing drying and curling capabilities",
+    "Added value with free tote bag incentive",
+    "Price cut demonstration ($149 vs $228.99 value) with scarcity push"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "replaces_multiple_tools"
+   ],
+   "key_claims": [
+    "Dry & Curl complete bundle",
+    "Includes a free tote bag",
+    "Priced at $149 instead of $228.99 value",
+    "Limited stock available"
+   ],
+   "pain_points": [
+    "High cost of purchasing multiple premium styling tools individually"
+   ],
+   "objections_handled": [
+    "Price concerns addressed with discounted bundle pricing and bonus gift"
+   ],
+   "social_proof": [],
+   "comparison_to": "Full individual retail value of $228.99"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Ionic Hair Dryer",
+    "WavyTalk 2-in-1 Curler & Straightener",
+    "WavyTalk Canvas Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Christmas Offer: Dry & Curl Bundle (Hair Dryer + 2-in-1 Styling Iron + Free Tote Bag) for $149 ($228.99 Value)",
+   "price_mentioned": "$149",
+   "discount_code": "",
+   "urgency": "LIMITED STOCK",
+   "cta_spoken": "",
+   "cta_on_screen": "LIMITED STOCK",
+   "cta_at_s": 0
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio / graphic background",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [],
+   "ending": "Static image creative"
+  },
+  "notes": "Static ad creative designed for holiday campaign targeting Lebanon."
+ }
+}

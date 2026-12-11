@@ -1,0 +1,157 @@
+{
+ "media_key": "i_4b2751ff1789a609a26cac5701cc4d98",
+ "analyzed_at": "2026-12-11T19:55:21+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "83fba88e4d07a4aeb4f4686fb57c6c2ef8295d14624b3c6951629b460cee5b29",
+ "source": {
+  "kind": "image",
+  "id": "4b2751ff1789a609a26cac5701cc4d98"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Static Christmas promotional graphic advertising the Wavytalk Salon Pro bundle with a free tote bag for $159.",
+  "full_description": "A static promotional banner featuring a pastel pink festive background with faint snowflake patterns. In the upper center, text reads 'WAVYTALK | CHRISTMAS OFFER' above a bold headline 'SALON PRO' and '+ Free Tote Bag' alongside a black badge stating 'LIMITED STOCK'. A floating circle callout displays the discounted price '$159' with '$228.99 VALUE' crossed or listed below. Inside a rounded white frame on the lower half, product renders are displayed: a pale pink high-speed hair dryer, a pale pink ionic thermal straightening brush, and a canvas tote bag printed with 'TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK'.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK | CHRISTMAS OFFER",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "SALON PRO",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "+ Free Tote Bag LIMITED STOCK",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$159 $228.99 VALUE",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "Pink Christmas-themed layout with product renders of the Wavytalk hair dryer, thermal straightening brush, and tote bag displayed on a white rounded card.",
+    "action": "Static image display of the Christmas Salon Pro bundle offer.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Festive pink graphic featuring 'WAVYTALK | CHRISTMAS OFFER', 'SALON PRO', a $159 price badge, and product cutouts of the pink dryer, straightening brush, and tote bag.",
+   "visual_0_3s": "Festive pink graphic featuring 'WAVYTALK | CHRISTMAS OFFER', 'SALON PRO', a $159 price badge, and product cutouts of the pink dryer, straightening brush, and tote bag.",
+   "spoken_0_3s": "",
+   "text_0_3s": "WAVYTALK | CHRISTMAS OFFER SALON PRO + Free Tote Bag LIMITED STOCK $159 $228.99 VALUE",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Prominent price callout bubble showing $159 vs $228.99 value on a clean pink holiday aesthetic."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Christmas bundle offer presentation featuring hair dryer, thermal straightening brush, and free tote bag with price savings callout"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "salon_result_at_home"
+   ],
+   "key_claims": [
+    "Christmas offer on Salon Pro set",
+    "Free tote bag included",
+    "Priced at $159 instead of $228.99 total value"
+   ],
+   "pain_points": [],
+   "objections_handled": [],
+   "social_proof": [],
+   "comparison_to": "$228.99 original value"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Salon Pro Hair Dryer",
+    "Wavytalk Straightening Brush",
+    "Wavytalk Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Christmas Offer: Salon Pro bundle + Free Tote Bag for $159 ($228.99 Value)",
+   "price_mentioned": "$159",
+   "discount_code": "",
+   "urgency": "LIMITED STOCK",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "graphic design overlay",
+    "snowflake background pattern",
+    "price badge graphic"
+   ],
+   "ending": "Static image"
+  },
+  "notes": "Static ad creative focused purely on promotional price and holiday gift bundle."
+ }
+}

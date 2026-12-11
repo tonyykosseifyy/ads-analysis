@@ -1,0 +1,164 @@
+{
+ "media_key": "i_4f33c0a061da7da9b8c47e698039ff31",
+ "analyzed_at": "2026-12-11T19:55:07+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "5ba0ce7a4744b2026eb4102573dfc7eb356191836e17cb0b5f02c60c56bb8b94",
+ "source": {
+  "kind": "image",
+  "id": "4f33c0a061da7da9b8c47e698039ff31"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Christmas bundle promotion offering the 'Sleek & Bounce' hair styling set with a free tote bag for $138 ($198 value).",
+  "full_description": "A static promotional banner featuring a festive pink Christmas theme with snowflake patterns. At the top, bold text reads 'WAVYTALK | CHRISTMAS OFFER' above 'SLEEK & BOUNCE' and '+ Free Tote Bag LIMITED STOCK'. Inside a rounded white frame are three items: the WavyTalk straightening brush in pastel pink, the WavyTalk thermal round brush in matching pink/rose gold, and a beige canvas tote bag printed with 'TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK'. A circular price badge on the top right shows '$138' slashed from '$198 VALUE'.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK | CHRISTMAS OFFER",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "SLEEK & BOUNCE",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "+ Free Tote Bag LIMITED STOCK",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "$138 $198 VALUE",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "TALK HAIR STYLE HAIR LOVE HAIR WAVYTALK",
+    "role": "brand"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "A graphic design layout featuring the pink WavyTalk straightening brush, thermal round brush, and tote bag displayed on a white rounded container over a festive pink snowflake background.",
+    "action": "Static image ad showcasing product bundle offer with Christmas holiday graphic elements.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Festive pink Christmas banner announcing 'WAVYTALK | CHRISTMAS OFFER' and 'SLEEK & BOUNCE' bundle discount.",
+   "visual_0_3s": "Festive pink Christmas banner announcing 'WAVYTALK | CHRISTMAS OFFER' and 'SLEEK & BOUNCE' bundle discount.",
+   "spoken_0_3s": "",
+   "text_0_3s": "WAVYTALK | CHRISTMAS OFFER - SLEEK & BOUNCE - $138 ($198 VALUE)",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Prominent discount price badge ($138 vs $198 value) and holiday-themed seasonal graphics."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Christmas holiday offer announcement",
+    "Bundle presentation (straightening brush + thermal round brush + tote bag)",
+    "Urgency and value comparison ($138 vs $198, limited stock)"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion",
+    "replaces_multiple_tools"
+   ],
+   "key_claims": [
+    "$198 value bundle for only $138",
+    "Includes a free tote bag",
+    "Limited stock available"
+   ],
+   "pain_points": [
+    "Expensive salon tools",
+    "Needing both straightening and volume/blowout tools separately"
+   ],
+   "objections_handled": [
+    "High price handled by bundle savings and free gift"
+   ],
+   "social_proof": [],
+   "comparison_to": "Full price individual items ($198 total value)"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Ionic Straightening Brush",
+    "WavyTalk Thermal Round Brush (Blowout Boost)",
+    "WavyTalk Tote Bag"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Sleek & Bounce bundle ($138 instead of $198 value) + Free Tote Bag",
+   "price_mentioned": "$138",
+   "discount_code": "",
+   "urgency": "LIMITED STOCK / CHRISTMAS OFFER",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "graphic design overlays",
+    "drop shadow on product shots",
+    "vector snowflakes background"
+   ],
+   "ending": "Static image asset"
+  },
+  "notes": "Static image ad created for Christmas holiday promotion targeting Lebanon/regional audience."
+ }
+}

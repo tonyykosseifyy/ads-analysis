@@ -1,0 +1,167 @@
+{
+ "media_key": "i_77adb0ddd1422cbb467a2c6a65f68906",
+ "analyzed_at": "2026-12-11T19:55:08+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "85309405b95f8f8061df382e5676791a6b7e56cbcdd28450fce43a769ca08b32",
+ "source": {
+  "kind": "image",
+  "id": "77adb0ddd1422cbb467a2c6a65f68906"
+ },
+ "role": "rotating",
+ "flags": [],
+ "analysis": {
+  "asset_type": "image",
+  "duration_s": 0,
+  "aspect_ratio": "4:5",
+  "one_line_summary": "Holiday promotional static ad offering 27% off the WavyTalk Whirlwind Curl Airflow Styler and Straightener.",
+  "full_description": "A festive static graphic advertisement featuring the pale pink WavyTalk Whirlwind Curl Airflow Styler and Straightener on the left side, surrounded by festive red ribbons and illustrated gift boxes. The bold headline announces 'GOOD HAIR, UNWRAPPED' alongside a large '27% OFF' discount badge, product name, and trust badges: Free delivery, 30-day returns, and 2-year warranty. A running banner along the bottom repeats the discount and slogan.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "WAVYTALK",
+    "role": "brand"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "GOOD HAIR, UNWRAPPED",
+    "role": "hook"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "27% OFF",
+    "role": "offer_price"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "Whirlwind Curl Airflow Styler and Straightener",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "✓ Free delivery\n✓ 30-day returns\n✓ 2-year warranty",
+    "role": "benefit"
+   },
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "text": "27% OFF • GOOD HAIR, UNWRAPPED • 27% OFF • GOOD HAIR, UNW",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0,
+    "end_s": 0,
+    "shot_type": "product shot",
+    "visual": "Static graphic layout on an off-white background with red ribbons curling at the sides and top, floating red outline gift box illustrations, product cutout of the pale pink Whirlwind Curl tool on the left, central discount text and value propositions, and a ticker banner at the bottom.",
+    "action": "Static product display with graphic text and illustrations.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Holiday gifting design featuring 'GOOD HAIR, UNWRAPPED', large '27% OFF' typography, and the pink WavyTalk Whirlwind Curl tool framed by festive ribbons.",
+   "visual_0_3s": "Holiday gifting design featuring 'GOOD HAIR, UNWRAPPED', large '27% OFF' typography, and the pink WavyTalk Whirlwind Curl tool framed by festive ribbons.",
+   "spoken_0_3s": "",
+   "text_0_3s": "GOOD HAIR, UNWRAPPED 27% OFF",
+   "hook_type": "offer_or_price",
+   "hook_type_secondary": "other",
+   "pattern_interrupt": "Clean e-commerce holiday gift guide aesthetic with prominent discount callout and red ribbons."
+  },
+  "structure": {
+   "format": "slideshow_or_static",
+   "narrative_beats": [
+    "Holiday gift theme hook",
+    "Major promotional discount (27% OFF)",
+    "Product identification",
+    "Risk-reversal and purchase assurances"
+   ],
+   "main_angle": "offer_discount_urgency",
+   "secondary_angles": [
+    "gift_or_occasion"
+   ],
+   "key_claims": [
+    "27% OFF",
+    "Free delivery",
+    "30-day returns",
+    "2-year warranty"
+   ],
+   "pain_points": [],
+   "objections_handled": [
+    "Delivery cost (Free delivery)",
+    "Risk of regret / wrong purchase (30-day returns)",
+    "Product durability / authenticity (2-year warranty)"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Whirlwind Curl Airflow Styler and Straightener"
+   ],
+   "first_seen_s": 0,
+   "first_used_on_hair_s": -1,
+   "final_result_shown_s": -1,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "27% OFF",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Holiday gifting theme ('GOOD HAIR, UNWRAPPED')",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 0,
+   "talent_type": "no_person",
+   "name_if_shown": "",
+   "age_range": "",
+   "hair_before": "",
+   "hair_after": "",
+   "setting": "studio",
+   "faces_camera": false,
+   "energy_tone": ""
+  },
+  "audio_and_edit": {
+   "audio_type": "silent",
+   "music_description": "",
+   "captions_burned_in": false,
+   "production_style": "static_design",
+   "cut_count": 0,
+   "avg_shot_length_s": 0,
+   "pacing": "slow",
+   "effects": [
+    "vector graphic illustrations",
+    "photoshop product cutout drop shadow"
+   ],
+   "ending": "Static image ad"
+  },
+  "notes": "Static image creative designed for festive / Christmas / holiday seasonal campaigns."
+ }
+}
