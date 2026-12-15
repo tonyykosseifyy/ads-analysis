@@ -1,0 +1,463 @@
+{
+ "media_key": "v_1463531515992516",
+ "analyzed_at": "2026-12-15T23:31:41+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d34f30999516cccad71ff16cb9625c927ed10e2e3ad17cbebf0e6e08313e37ae",
+ "source": {
+  "kind": "video",
+  "id": "1463531515992516",
+  "video_id": "1463531515992516",
+  "length_s": 89.3,
+  "permalink": "/reel/1463531515992516/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 89.2,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A blonde creator demos the Wavytalk Thermal Brush, curling and de-frizzing section by section to show a salon blowout at home for the holidays.",
+  "full_description": "A creator with long blonde hair sits on her bed demonstrating the Wavytalk Thermal Brush (Blowout Boost). She begins by releasing a section of hair from the heated barrel brush, exclaiming how shiny and smooth it looks. Throughout the video, she styles individual sections of hair, demonstrating how to wrap and create tension to eliminate frizz. She emphasizes holiday styling, dual-voltage travel benefits, negative ion technology at 360 degrees, and the capability of handling thick hair sections. After completing several sections, a quick transition shows her entire head styled with bouncy, shiny blowout curls, ending with a call to action highlighting holiday and Black Friday discounts.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "none",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": []
+  },
+  "transcript": [
+   {
+    "start_s": 2.5,
+    "end_s": 6.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Oh my gosh, that is so cute! Look how shiny and smooth that is.",
+    "text_english": "Oh my gosh, that is so cute! Look how shiny and smooth that is."
+   },
+   {
+    "start_s": 6.2,
+    "end_s": 9.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Are you still wondering what hairstyle to wear for Christmas?",
+    "text_english": "Are you still wondering what hairstyle to wear for Christmas?"
+   },
+   {
+    "start_s": 9.2,
+    "end_s": 12.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "You can create your dream holiday look with just one styling tool.",
+    "text_english": "You can create your dream holiday look with just one styling tool."
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 15.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is the Wavytalk Thermal Brush, the best tool for a perfect blowout.",
+    "text_english": "This is the Wavytalk Thermal Brush, the best tool for a perfect blowout."
+   },
+   {
+    "start_s": 15.7,
+    "end_s": 19.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's compact and dual-voltage, so it comes with me when I travel for the holidays.",
+    "text_english": "It's compact and dual-voltage, so it comes with me when I travel for the holidays."
+   },
+   {
+    "start_s": 19.2,
+    "end_s": 21.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It is so freaking cute!",
+    "text_english": "It is so freaking cute!"
+   },
+   {
+    "start_s": 21.1,
+    "end_s": 26.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm using this on 360°, it has negative ion technology so it helps with winter frizz.",
+    "text_english": "I'm using this on 360°, it has negative ion technology so it helps with winter frizz."
+   },
+   {
+    "start_s": 26.1,
+    "end_s": 29.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look how shiny and smooth that is. Oh gosh, that is literally the perfect blowout.",
+    "text_english": "Look how shiny and smooth that is. Oh gosh, that is literally the perfect blowout."
+   },
+   {
+    "start_s": 29.6,
+    "end_s": 34.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look how frizzy my hair is before, and then I'm going to use this tool and it's going to completely disappear.",
+    "text_english": "Look how frizzy my hair is before, and then I'm going to use this tool and it's going to completely disappear."
+   },
+   {
+    "start_s": 35.8,
+    "end_s": 38.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And just like that, the frizz is completely gone!",
+    "text_english": "And just like that, the frizz is completely gone!"
+   },
+   {
+    "start_s": 38.7,
+    "end_s": 42.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Can you guys see the difference? Oh my gosh, look at that!",
+    "text_english": "Can you guys see the difference? Oh my gosh, look at that!"
+   },
+   {
+    "start_s": 42.5,
+    "end_s": 45.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "We're going to go ahead and do this front piece right here.",
+    "text_english": "We're going to go ahead and do this front piece right here."
+   },
+   {
+    "start_s": 45.2,
+    "end_s": 48.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I love how this takes the frizz away, I cannot even believe it.",
+    "text_english": "I love how this takes the frizz away, I cannot even believe it."
+   },
+   {
+    "start_s": 49.6,
+    "end_s": 51.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "That is literally so adorable.",
+    "text_english": "That is literally so adorable."
+   },
+   {
+    "start_s": 51.6,
+    "end_s": 56.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Okay, next one. Make sure you have tension when you're doing this, it helps with the frizz.",
+    "text_english": "Okay, next one. Make sure you have tension when you're doing this, it helps with the frizz."
+   },
+   {
+    "start_s": 56.7,
+    "end_s": 59.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And it can actually handle a lot of hair at once.",
+    "text_english": "And it can actually handle a lot of hair at once."
+   },
+   {
+    "start_s": 59.6,
+    "end_s": 64.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Okay, and then when I get to the end I like to hold it up for a moment, and then time for the big reveal!",
+    "text_english": "Okay, and then when I get to the end I like to hold it up for a moment, and then time for the big reveal!"
+   },
+   {
+    "start_s": 64.3,
+    "end_s": 67.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look at how cute these little swishes are going.",
+    "text_english": "Look at how cute these little swishes are going."
+   },
+   {
+    "start_s": 67.6,
+    "end_s": 71.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Next one, I run it through and then I go and I wrap my hair around, roll my hair up.",
+    "text_english": "Next one, I run it through and then I go and I wrap my hair around, roll my hair up."
+   },
+   {
+    "start_s": 72.0,
+    "end_s": 75.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look at how cute that just came out, oh my gosh.",
+    "text_english": "Look at how cute that just came out, oh my gosh."
+   },
+   {
+    "start_s": 75.4,
+    "end_s": 78.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And my hair looks so shiny and healthy, the frizz is completely gone.",
+    "text_english": "And my hair looks so shiny and healthy, the frizz is completely gone."
+   },
+   {
+    "start_s": 78.6,
+    "end_s": 81.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "We're going to do my whole head, and these are the final results!",
+    "text_english": "We're going to do my whole head, and these are the final results!"
+   },
+   {
+    "start_s": 81.4,
+    "end_s": 84.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "A salon-quality blowout right at home, no need to spend a fortune.",
+    "text_english": "A salon-quality blowout right at home, no need to spend a fortune."
+   },
+   {
+    "start_s": 84.8,
+    "end_s": 87.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "With Black Friday and New Year coming, Wavytalk has their biggest discounts of the year,",
+    "text_english": "With Black Friday and New Year coming, Wavytalk has their biggest discounts of the year,"
+   },
+   {
+    "start_s": 87.6,
+    "end_s": 89.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "so search Wavytalk Thermal Brush to shop!",
+    "text_english": "so search Wavytalk Thermal Brush to shop!"
+   }
+  ],
+  "transcript_full_original": "Oh my gosh, that is so cute! Look how shiny and smooth that is. Are you still wondering what hairstyle to wear for Christmas? You can create your dream holiday look with just one styling tool. This is the Wavytalk Thermal Brush, the best tool for a perfect blowout. It's compact and dual-voltage, so it comes with me when I travel for the holidays. It is so freaking cute! I'm using this on 360°, it has negative ion technology so it helps with winter frizz. Look how shiny and smooth that is. Oh gosh, that is literally the perfect blowout. Look how frizzy my hair is before, and then I'm going to use this tool and it's going to completely disappear. And just like that, the frizz is completely gone! Can you guys see the difference? Oh my gosh, look at that! We're going to go ahead and do this front piece right here. I love how this takes the frizz away, I cannot even believe it. That is literally so adorable. Okay, next one. Make sure you have tension when you're doing this, it helps with the frizz. And it can actually handle a lot of hair at once. Okay, and then when I get to the end I like to hold it up for a moment, and then time for the big reveal! Look at how cute these little swishes are going. Next one, I run it through and then I go and I wrap my hair around, roll my hair up. Look at how cute that just came out, oh my gosh. And my hair looks so shiny and healthy, the frizz is completely gone. We're going to do my whole head, and these are the final results! A salon-quality blowout right at home, no need to spend a fortune. With Black Friday and New Year coming, Wavytalk has their biggest discounts of the year, so search Wavytalk Thermal Brush to shop!",
+  "transcript_full_english": "Oh my gosh, that is so cute! Look how shiny and smooth that is. Are you still wondering what hairstyle to wear for Christmas? You can create your dream holiday look with just one styling tool. This is the Wavytalk Thermal Brush, the best tool for a perfect blowout. It's compact and dual-voltage, so it comes with me when I travel for the holidays. It is so freaking cute! I'm using this on 360°, it has negative ion technology so it helps with winter frizz. Look how shiny and smooth that is. Oh gosh, that is literally the perfect blowout. Look how frizzy my hair is before, and then I'm going to use this tool and it's going to completely disappear. And just like that, the frizz is completely gone! Can you guys see the difference? Oh my gosh, look at that! We're going to go ahead and do this front piece right here. I love how this takes the frizz away, I cannot even believe it. That is literally so adorable. Okay, next one. Make sure you have tension when you're doing this, it helps with the frizz. And it can actually handle a lot of hair at once. Okay, and then when I get to the end I like to hold it up for a moment, and then time for the big reveal! Look at how cute these little swishes are going. Next one, I run it through and then I go and I wrap my hair around, roll my hair up. Look at how cute that just came out, oh my gosh. And my hair looks so shiny and healthy, the frizz is completely gone. We're going to do my whole head, and these are the final results! A salon-quality blowout right at home, no need to spend a fortune. With Black Friday and New Year coming, Wavytalk has their biggest discounts of the year, so search Wavytalk Thermal Brush to shop!",
+  "word_count": 272,
+  "speech_starts_at_s": 2.5,
+  "on_screen_text": [],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.4,
+    "shot_type": "medium shot",
+    "visual": "Blonde woman in bedroom holding a pink thermal heated brush, releasing a curled section of hair from the barrel.",
+    "action": "Unrolling hair from brush, admiring the instant smooth curl result.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.4,
+    "end_s": 6.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator faces camera running her fingers through the freshly curled, shiny strand.",
+    "action": "Running fingers through hair and smiling directly into the camera lens.",
+    "product_visible": false
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 18.5,
+    "shot_type": "medium shot",
+    "visual": "Creator sections another front lock and brushes through with the thermal brush, rolling it upwards.",
+    "action": "Brushing and rolling hair around the heated barrel while talking about holiday styling and travel portability.",
+    "product_visible": true
+   },
+   {
+    "start_s": 18.5,
+    "end_s": 20.8,
+    "shot_type": "medium shot",
+    "visual": "Creator poses with hair showing bouncy curls.",
+    "action": "Showing off styled strand.",
+    "product_visible": false
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 25.8,
+    "shot_type": "medium shot",
+    "visual": "Creator places brush at the root of a section and pulls through toward ends.",
+    "action": "Gliding the thermal brush down hair length, explaining heat setting and negative ions.",
+    "product_visible": true
+   },
+   {
+    "start_s": 25.8,
+    "end_s": 29.5,
+    "shot_type": "medium shot",
+    "visual": "Creator flips and touches the newly styled strand to showcase smooth shine.",
+    "action": "Running hand down hair strand.",
+    "product_visible": false
+   },
+   {
+    "start_s": 29.5,
+    "end_s": 35.0,
+    "shot_type": "close-up",
+    "visual": "Close-up of frizzy hair strand being gripped and smoothed by the bristles of the pink thermal brush.",
+    "action": "Applying brush to frizzy section to show direct transformation.",
+    "product_visible": true
+   },
+   {
+    "start_s": 35.0,
+    "end_s": 42.4,
+    "shot_type": "medium shot",
+    "visual": "Creator showing the smooth strand and comparing it to untreated sections.",
+    "action": "Displaying the smooth results and expressing amazement.",
+    "product_visible": false
+   },
+   {
+    "start_s": 42.4,
+    "end_s": 50.0,
+    "shot_type": "medium shot",
+    "visual": "Creator curling the upper front crown section by winding hair around the thermal brush.",
+    "action": "Rolling hair on top of head and unwinding to create lift and curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 50.0,
+    "end_s": 51.5,
+    "shot_type": "medium shot",
+    "visual": "Creator gestures with hands, showing the completed front curl.",
+    "action": "Smiling at camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 51.5,
+    "end_s": 103.0,
+    "shot_type": "medium shot",
+    "visual": "Creator styles another strand, wrapping and rolling while emphasizing proper tension.",
+    "action": "Demonstrating wrapping technique and holding at ends before releasing.",
+    "product_visible": true
+   },
+   {
+    "start_s": 103.0,
+    "end_s": 107.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the thermal brush upright while showcasing the released bouncy spiral curl.",
+    "action": "Inspecting and showing the curl shape to camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 107.5,
+    "end_s": 113.8,
+    "shot_type": "medium shot",
+    "visual": "Another repetition of wrapping hair around the brush and releasing a bouncy curl.",
+    "action": "Rolling up, releasing, and lifting the curled strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 113.8,
+    "end_s": 117.8,
+    "shot_type": "medium shot",
+    "visual": "Creator shaking out hair strands, showing smooth texture.",
+    "action": "Touching hair and talking to camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 117.8,
+    "end_s": 119.0,
+    "shot_type": "quick cut / medium shot",
+    "visual": "Quick cut of styling the back/side hair with the thermal brush.",
+    "action": "Brief action cut of rolling brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 119.0,
+    "end_s": 129.2,
+    "shot_type": "medium shot",
+    "visual": "Final look reveal: Creator with entire head styled in full, voluminous blowout curls, posing, shaking her hair, and delivering CTA.",
+    "action": "Posing, turning, fluffing hair at roots, and speaking to camera about holiday deals.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Blonde girl holding a pink thermal round brush horizontally against a section of hair in a bright bedroom.",
+   "visual_0_3s": "She slowly unrolls a section of hair from the pink barrel, revealing a smooth, shiny curl.",
+   "spoken_0_3s": "Oh my gosh, that is so cute!",
+   "text_0_3s": "",
+   "hook_type": "result_first",
+   "hook_type_secondary": "curiosity_gap",
+   "pattern_interrupt": "Starts mid-action with an immediate curl release from the styling tool followed by a genuine reaction."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Immediate curl reveal hook demonstrating product capability",
+    "Seasonal problem/need hook: Holiday and Christmas hairstyle inspiration",
+    "Product introduction: Wavytalk Thermal Brush features (compact, dual voltage)",
+    "Technical demo: 360-degree heat, negative ion technology for winter frizz",
+    "Direct before/after demonstration on a frizzy hair piece",
+    "Technique tips: importance of tension and handling large sections",
+    "Full head transformation reveal",
+    "Value proposition and Black Friday discount CTA"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "frizz_or_curly_solution",
+    "volume_and_bounce",
+    "travel_or_on_the_go",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Creates a salon-quality blowout at home without spending a fortune",
+    "Negative ion technology removes winter frizz completely",
+    "Dual-voltage and compact for holiday travel",
+    "Can handle large sections of hair at once"
+   ],
+   "pain_points": [
+    "Winter frizz and flyaways",
+    "Needing salon appointments or spending a fortune for holiday hair",
+    "Bulky tools difficult to travel with during holiday season"
+   ],
+   "objections_handled": [
+    "Works effectively even on frizzy, long hair",
+    "Fast and easy to use with single-tool styling"
+   ],
+   "social_proof": [],
+   "comparison_to": "Expensive salon blowouts"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Brush (Blowout Boost)"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 79.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Biggest discounts of the year for Black Friday and New Year",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Black Friday and New Year coming up",
+   "cta_spoken": "Search Wavytalk Thermal Brush to shop",
+   "cta_on_screen": "",
+   "cta_at_s": 87.6
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Very long, straight-to-slightly frizzy blonde hair",
+   "hair_after": "Voluminous, shiny, bouncy salon blowout with curled ends",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Upbeat, enthusiastic, friendly, informative"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Soft, upbeat electronic background instrumental music playing beneath speech",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 14,
+   "avg_shot_length_s": 5.9,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts between hair sections"
+   ],
+   "ending": "Creator playfully poses and fluffs her hair with final blowout results while urging viewers to search and shop."
+  },
+  "notes": "Original audio features creator speaking in native English. Clean video asset with no burned-in subtitles, graphic stickers, or logos."
+ }
+}

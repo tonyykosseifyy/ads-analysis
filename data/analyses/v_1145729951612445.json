@@ -1,0 +1,332 @@
+{
+ "media_key": "v_1145729951612445",
+ "analyzed_at": "2026-12-15T23:31:20+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "0b4ddc40fd837d6e9620d37f8d9522860451672e1d04fd20622580d6ece29b5d",
+ "source": {
+  "kind": "video",
+  "id": "1145729951612445",
+  "video_id": "1145729951612445",
+  "length_s": 24.633,
+  "permalink": "/reel/1145729951612445/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 24.7,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A woman demonstrates styling her hair into crimped waves using the baby blue Wavytalk Power Waver with AI voiceover detailing its features.",
+  "full_description": "A creator shows how to achieve deep crimped waves using the light blue Wavytalk Power Waver tool. An AI voiceover highlights the device's features, including customizable temperature settings, built-in timer beep for even waves, micro vents to vent heat and prevent burnt hair odor, and negative ion technology indicated by an internal blue light. She finishes by showing her completed wavy hair and suggesting it as a holiday hairstyle or gift idea.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.7,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "My most asked hairstyle is definitely the crimped look, and this Wavytalk crimper makes it so easy to achieve.",
+    "text_english": "My most asked hairstyle is definitely the crimped look, and this Wavytalk crimper makes it so easy to achieve."
+   },
+   {
+    "start_s": 3.7,
+    "end_s": 7.1,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "It has different temperature settings to adjust to your hair type,",
+    "text_english": "It has different temperature settings to adjust to your hair type,"
+   },
+   {
+    "start_s": 7.1,
+    "end_s": 11.2,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "plus I love the built-in timer for those even, consistent waves. No more guessing.",
+    "text_english": "plus I love the built-in timer for those even, consistent waves. No more guessing."
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 14.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "And the micro vents help release heat and reduce that burnt hair smell.",
+    "text_english": "And the micro vents help release heat and reduce that burnt hair smell."
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 18.9,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "The blue light indicates its negative ion technology to help smooth the hair and reduce frizz.",
+    "text_english": "The blue light indicates its negative ion technology to help smooth the hair and reduce frizz."
+   },
+   {
+    "start_s": 18.9,
+    "end_s": 22.9,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Whether you're creating a fun holiday hairstyle or looking for a gift, this is such a good option.",
+    "text_english": "Whether you're creating a fun holiday hairstyle or looking for a gift, this is such a good option."
+   },
+   {
+    "start_s": 22.9,
+    "end_s": 24.7,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "I'll have them linked in the orange cart.",
+    "text_english": "I'll have them linked in the orange cart."
+   }
+  ],
+  "transcript_full_original": "My most asked hairstyle is definitely the crimped look, and this Wavytalk crimper makes it so easy to achieve. It has different temperature settings to adjust to your hair type, plus I love the built-in timer for those even, consistent waves. No more guessing. And the micro vents help release heat and reduce that burnt hair smell. The blue light indicates its negative ion technology to help smooth the hair and reduce frizz. Whether you're creating a fun holiday hairstyle or looking for a gift, this is such a good option. I'll have them linked in the orange cart.",
+  "transcript_full_english": "My most asked hairstyle is definitely the crimped look, and this Wavytalk crimper makes it so easy to achieve. It has different temperature settings to adjust to your hair type, plus I love the built-in timer for those even, consistent waves. No more guessing. And the micro vents help release heat and reduce that burnt hair smell. The blue light indicates its negative ion technology to help smooth the hair and reduce frizz. Whether you're creating a fun holiday hairstyle or looking for a gift, this is such a good option. I'll have them linked in the orange cart.",
+  "word_count": 96,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 24.7,
+    "text": "WAVYTALK POWER WAVER 💙❄️🎁",
+    "role": "brand"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "text": "My most asked hairstyle is definitely the crimped",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 4.1,
+    "text": "look and this Wavytalk crimper makes it so easy to achieve",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 7.1,
+    "text": "It has different temperature settings to adjust to your hair type",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.1,
+    "end_s": 11.2,
+    "text": "Plus, I love the built in timer for those even consistent waves, no more guessing",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 14.5,
+    "text": "and the micro vents help release heat and reduce that burnt hair smell",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 18.9,
+    "text": "The blue light indicates its negative ion technology to help smooth the hair and reduce frizz",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.9,
+    "end_s": 22.9,
+    "text": "Whether you're creating a fun holiday hairstyle or looking for a gift, this is such a good option",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.9,
+    "end_s": 24.7,
+    "text": "I'll have them linked in the orange cart",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "shot_type": "medium close-up",
+    "visual": "Young woman holding the light blue Wavytalk Power Waver on her wavy hair near her face.",
+    "action": "Creator clamps the iron on hair, then tilts head slightly showing crimped texture.",
+    "product_visible": true
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 3.4,
+    "shot_type": "close-up",
+    "visual": "Side profile of her dark hair showing deep crimped S-waves.",
+    "action": "She runs her hand under her wavy hair to show off the wave pattern.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.4,
+    "end_s": 11.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling a lower section of her hair with the blue waver tool.",
+    "action": "She clamps down the waver section by section down the length of her hair.",
+    "product_visible": true
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 12.8,
+    "shot_type": "close-up",
+    "visual": "Back of the tool showing the micro ventilation holes.",
+    "action": "Hand points index finger directly to the micro vents on the plastic casing.",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.8,
+    "end_s": 14.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the iron on a strand of hair.",
+    "action": "She clamps and holds the tool on the hair strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 15.6,
+    "shot_type": "close-up",
+    "visual": "Inside of the barrel of the crimper illuminated with a bright blue LED light.",
+    "action": "Creator holds the open waver up to the camera to highlight the blue negative ion light.",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 17.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator clamping a section of hair close to her ear.",
+    "action": "She releases the waver to reveal newly formed wave shape.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.6,
+    "end_s": 19.3,
+    "shot_type": "medium close-up",
+    "visual": "Front view of creator showing completed crimped hair on one side.",
+    "action": "She tilts her head and smiles softly, displaying glossy shiny waves.",
+    "product_visible": false
+   },
+   {
+    "start_s": 19.3,
+    "end_s": 22.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling the front top section with the waver.",
+    "action": "She presses down the iron on the front section, then removes it to show consistent waves.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.8,
+    "end_s": 24.7,
+    "shot_type": "medium shot",
+    "visual": "Creator standing with fully styled hair, holding the tool upright in her hand.",
+    "action": "She talks with her hand pointing down towards the cart link while holding the waver.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator shown from chest up holding the blue waver iron on her already crimped hair.",
+   "visual_0_3s": "Creator demonstrates the crimping tool on her hair while showing off the defined crimped texture.",
+   "spoken_0_3s": "My most asked hairstyle is definitely the crimped look, and this Wavytalk",
+   "text_0_3s": "WAVYTALK POWER WAVER 💙❄️🎁 / My most asked hairstyle is definitely the crimped",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "social_proof",
+   "pattern_interrupt": "Immediate view of glossy, high-definition deep wave hairstyle being clamped right at the first second."
+  },
+  "structure": {
+   "format": "voiceover_broll",
+   "narrative_beats": [
+    "Hook addressing audience interest in her crimped hairstyle",
+    "Product demonstration showing step-by-step clamping",
+    "Feature breakdown: temperature settings and built-in timer beep",
+    "Feature breakdown: micro vents to eliminate burnt smell",
+    "Feature breakdown: blue light negative ion tech for frizz reduction",
+    "Callout for holiday styling and gifting with CTA to purchase"
+   ],
+   "main_angle": "easy_for_beginners",
+   "secondary_angles": [
+    "frizz_or_curly_solution",
+    "gift_or_occasion",
+    "less_heat_damage"
+   ],
+   "key_claims": [
+    "Achieves most-asked crimped hairstyle easily",
+    "Has adjustable temperature settings for any hair type",
+    "Built-in timer guarantees consistent waves with no guessing",
+    "Micro vents release heat and reduce burnt hair smell",
+    "Negative ion technology smooths hair and reduces frizz"
+   ],
+   "pain_points": [
+    "Guessing how long to hold heat tools",
+    "Inconsistent wave patterns across different hair sections",
+    "Unpleasant burnt hair smell from hot styling tools",
+    "Frizz and rough texture after heat styling"
+   ],
+   "objections_handled": [
+    "Will it burn my hair? (Micro vents release excess heat and prevent smell)",
+    "Is it suitable for my hair texture? (Multiple temperature settings available)",
+    "Will waves look uneven? (Built-in timer ensures identical hold time)"
+   ],
+   "social_proof": [
+    "Mentions it is her 'most asked hairstyle'"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Power Waver"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 17.6,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "I'll have them linked in the orange cart.",
+   "cta_on_screen": "I'll have them linked in the orange cart",
+   "cta_at_s": 22.9
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "25-34",
+   "hair_before": "Dark brown, medium length, partially styled crimped waves",
+   "hair_after": "Uniform, glossy deep crimped waves with high shine and zero frizz",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "calm, informative, and casual"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Soft, upbeat electronic background instrumental track",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 9,
+   "avg_shot_length_s": 2.5,
+   "pacing": "medium",
+   "effects": [
+    "Text overlays",
+    "Burned-in subtitles",
+    "Close-up detail shots"
+   ],
+   "ending": "Creator holds the tool in front of her chest and points toward the bottom of the screen."
+  },
+  "notes": "TikTok Shop style UGC ad highlighting the baby blue Wavytalk Power Waver (deep waver / crimper). The voiceover uses standard TikTok TTS / creator voiceover format."
+ }
+}

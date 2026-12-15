@@ -1,0 +1,348 @@
+{
+ "media_key": "v_1018779581307095",
+ "analyzed_at": "2026-12-15T23:31:23+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "70156e385635a798d91ca3f4215cd037f6a48f6abe7c38b409da5b16881e3db9",
+ "source": {
+  "kind": "video",
+  "id": "1018779581307095",
+  "video_id": "1018779581307095",
+  "length_s": 32.715,
+  "permalink": "/reel/1018779581307095/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 33.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates transforming thick 3C curls into sleek, straight hair in one pass using the Wavytalk steam straightening brush.",
+  "full_description": "A creator with voluminous 3C curly hair demonstrates straightening her hair with the Wavytalk steam straightener brush. The video opens with a quick before-and-after flash showing her curly vs sleek hair. An English voiceover explains key benefits: steam hydration, 3D comb teeth preventing burns at the roots, eliminating the need for a separate comb, one-pass straightening, and leaving hair bouncy rather than stiff and flat. Throughout the video, she does step-by-step passes on sectioned hair while wearing a heat-protective glove, finishing with glossy, straight hair and holding up the tool.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "From big curls to sleek and straight in literally 10 minutes with the Wavytalk Pro straightening brush.",
+    "text_english": "From big curls to sleek and straight in literally 10 minutes with the Wavytalk Pro straightening brush."
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 9.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "Yes, it uses steam, and with the 3D teeth design, you can get to your roots without scalding your scalp or body.",
+    "text_english": "Yes, it uses steam, and with the 3D teeth design, you can get to your roots without scalding your scalp or body."
+   },
+   {
+    "start_s": 9.5,
+    "end_s": 14.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "I love that this has a brush so that I don't have to follow with a comb, and I only need one pass on each section.",
+    "text_english": "I love that this has a brush so that I don't have to follow with a comb, and I only need one pass on each section."
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 18.9,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "The steam keeps your hair hydrated while you straighten, so it smooths everything out without that dry fried feeling.",
+    "text_english": "The steam keeps your hair hydrated while you straighten, so it smooths everything out without that dry fried feeling."
+   },
+   {
+    "start_s": 18.9,
+    "end_s": 27.6,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "And if you have curly hair, this is a game changer. It glides through your hair so easily, leaving your hair soft, shiny, and actually full of movement, not stiff and flat. In 2026, we're retiring old school straighteners.",
+    "text_english": "And if you have curly hair, this is a game changer. It glides through your hair so easily, leaving your hair soft, shiny, and actually full of movement, not stiff and flat. In 2026, we're retiring old school straighteners."
+   },
+   {
+    "start_s": 27.6,
+    "end_s": 32.5,
+    "speaker": "voiceover",
+    "language": "en",
+    "text_original": "If your goals are long, healthy, hydrated hair, you definitely need to grab this hair straightener.",
+    "text_english": "If your goals are long, healthy, hydrated hair, you definitely need to grab this hair straightener."
+   }
+  ],
+  "transcript_full_original": "From big curls to sleek and straight in literally 10 minutes with the Wavytalk Pro straightening brush. Yes, it uses steam, and with the 3D teeth design, you can get to your roots without scalding your scalp or body. I love that this has a brush so that I don't have to follow with a comb, and I only need one pass on each section. The steam keeps your hair hydrated while you straighten, so it smooths everything out without that dry fried feeling. And if you have curly hair, this is a game changer. It glides through your hair so easily, leaving your hair soft, shiny, and actually full of movement, not stiff and flat. In 2026, we're retiring old school straighteners. If your goals are long, healthy, hydrated hair, you definitely need to grab this hair straightener.",
+  "transcript_full_english": "From big curls to sleek and straight in literally 10 minutes with the Wavytalk Pro straightening brush. Yes, it uses steam, and with the 3D teeth design, you can get to your roots without scalding your scalp or body. I love that this has a brush so that I don't have to follow with a comb, and I only need one pass on each section. The steam keeps your hair hydrated while you straighten, so it smooths everything out without that dry fried feeling. And if you have curly hair, this is a game changer. It glides through your hair so easily, leaving your hair soft, shiny, and actually full of movement, not stiff and flat. In 2026, we're retiring old school straighteners. If your goals are long, healthy, hydrated hair, you definitely need to grab this hair straightener.",
+  "word_count": 121,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "text": "3C curls vs. wavytalk steam straightener",
+    "role": "hook"
+   },
+   {
+    "start_s": 3.1,
+    "end_s": 4.5,
+    "text": "with the wavy Talk Pro straightening brush.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 4.6,
+    "end_s": 6.7,
+    "text": "Yes, it uses steam",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 9.7,
+    "text": "and with the 3D teeth design, you can get to your roots without scalding your scalp or body.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 9.8,
+    "end_s": 12.3,
+    "text": "I love that this has a brush so that I don't have to follow with a comb",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 14.7,
+    "text": "and I only need one pass on each section.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.8,
+    "end_s": 17.5,
+    "text": "The steam keeps your hair hydrated while you straighten,",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.6,
+    "end_s": 19.3,
+    "text": "so it smooths everything out without that dry fried feeling.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 19.4,
+    "end_s": 22.0,
+    "text": "And if you have curly hair, this is a game changer. It glides through your hair so easily,",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.1,
+    "end_s": 24.3,
+    "text": "leaving your hair soft, shiny,",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 24.4,
+    "end_s": 27.6,
+    "text": "and actually full of movement, not stiff and flat. In 2026 we're retiring old school straighteners.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 27.7,
+    "end_s": 32.5,
+    "text": "If your goals are long, healthy, hydrated hair, you definitely need to grab this hair straightener.",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.7,
+    "shot_type": "medium close-up",
+    "visual": "Creator fluffs her natural 3C curly textured hair facing slightly away and turning toward the camera.",
+    "action": "Shakes out curly hair to show initial texture.",
+    "product_visible": false
+   },
+   {
+    "start_s": 1.7,
+    "end_s": 2.8,
+    "shot_type": "medium close-up",
+    "visual": "Flash forward to creator running fingers through sleek, glossy straight hair.",
+    "action": "Shows finished straight hair result.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.8,
+    "end_s": 4.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds pink Wavytalk steam straightening brush in front of camera against curly hair.",
+    "action": "Presents product to camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 9.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator with top half of hair tied in a scrunchie glides the straightening brush slowly down a section from root to tip.",
+    "action": "Straightens a bottom strand from root down, showing steam and immediate straightening in one pass.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.5,
+    "end_s": 11.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator examines straightened section with her fingers, showing comparison to curly sides.",
+    "action": "Flipping and inspecting the straightened section.",
+    "product_visible": false
+   },
+   {
+    "start_s": 11.5,
+    "end_s": 15.5,
+    "shot_type": "close-up",
+    "visual": "Straightener brush running through side section of hair in one slow pass.",
+    "action": "Brushing through curls to make them straight.",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.5,
+    "end_s": 18.9,
+    "shot_type": "close-up",
+    "visual": "Straightening another section near the ear while wearing a black heat-protective glove.",
+    "action": "Gliding tool through hair while steam gently rises.",
+    "product_visible": true
+   },
+   {
+    "start_s": 18.9,
+    "end_s": 22.8,
+    "shot_type": "medium close-up",
+    "visual": "Half-and-half comparison: one side of her head is straightened and smooth, the other side is fully curly.",
+    "action": "Creator poses showing side-by-side contrast between straightened hair and natural curls.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.8,
+    "end_s": 27.6,
+    "shot_type": "close-up",
+    "visual": "Straightening top root sections and crown hair with smooth slow glide.",
+    "action": "Smoothing front and top section right from the root.",
+    "product_visible": true
+   },
+   {
+    "start_s": 27.6,
+    "end_s": 31.5,
+    "shot_type": "medium shot",
+    "visual": "Fully straightened hair revealed; creator runs her fingers through hair, flipping it over her shoulder.",
+    "action": "Showing soft, bouncy, shiny finished hair with movement.",
+    "product_visible": false
+   },
+   {
+    "start_s": 31.5,
+    "end_s": 33.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator blows a kiss to camera while holding the pink Wavytalk tool up next to her face.",
+    "action": "Product display and confident closing pose.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera showing full, voluminous dark 3C curls with text '3C curls vs. wavytalk steam straightener'.",
+   "visual_0_3s": "Fast cut from curly hair to sleek straight hair, then revealing the Wavytalk straightening tool.",
+   "spoken_0_3s": "From big curls to sleek and straight in literally 10 minutes with the Wavytalk Pro straightening brush.",
+   "text_0_3s": "3C curls vs. wavytalk steam straightener",
+   "hook_type": "before_after",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Rapid 1-second transition showing dramatic before-to-after result before returning to the demo."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Hook: 3C curls transformation promise in 10 minutes",
+    "Problem / Feature solve: 3D teeth reaching roots safely without scalding",
+    "Key convenience: Built-in brush avoids needing a separate comb; single pass efficiency",
+    "Health benefit: Steam prevents dry/fried texture, infuses hydration",
+    "Half-and-half comparison showing clear visual proof",
+    "Result & Call-out: Healthy, shiny, bouncy hair, retire old straighteners"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "saves_time",
+    "less_heat_damage",
+    "salon_result_at_home"
+   ],
+   "key_claims": [
+    "Sleek and straight in literally 10 minutes",
+    "3D teeth reach roots without scalding scalp or body",
+    "Only need one pass on each section",
+    "Steam keeps hair hydrated without dry, fried feeling",
+    "Leaves hair soft, shiny, and full of movement rather than stiff and flat"
+   ],
+   "pain_points": [
+    "Burning scalp when trying to straighten roots",
+    "Having to follow with a comb using the chase method",
+    "Multiple passes damaging hair",
+    "Stiff, flat, fried-looking straightened hair"
+   ],
+   "objections_handled": [
+    "Will it work on coarse curly hair? (Specifically addresses 3C curls)",
+    "Does it burn the scalp? (3D teeth prevent scalding)",
+    "Will heat fry curly hair? (Steam keeps hair hydrated)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Old school traditional flat irons / straighteners"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Steambrush Pro / Steam Straightener"
+   ],
+   "first_seen_s": 2.8,
+   "first_used_on_hair_s": 4.5,
+   "final_result_shown_s": 1.7,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "You definitely need to grab this hair straightener.",
+   "cta_on_screen": "",
+   "cta_at_s": 27.6
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Voluminous, thick, dark brown/black 3C curly hair",
+   "hair_after": "Ultra-sleek, long, straight, glossy dark hair with movement",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "confident, instructional, enthusiastic"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Upbeat, rhythmic electronic lo-fi background beat",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 9,
+   "avg_shot_length_s": 3.67,
+   "pacing": "fast",
+   "effects": [
+    "burn-in animated captions",
+    "jump cuts",
+    "split comparison"
+   ],
+   "ending": "Creator holding the styling tool to her face, blowing a kiss to camera with sleek hair flowing over her shoulders."
+  },
+  "notes": "Text overlay in the spoken captions states 'In 2026 we're retiring old school straighteners'."
+ }
+}
