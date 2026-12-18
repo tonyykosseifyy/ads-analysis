@@ -1,0 +1,348 @@
+{
+ "media_key": "v_941147225656242",
+ "analyzed_at": "2026-12-18T09:55:17+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "8e304735e2eed3900cbe317e5b1611d81eac9c7563ebce8a68d22af340a99e18",
+ "source": {
+  "kind": "video",
+  "id": "941147225656242",
+  "video_id": "941147225656242",
+  "length_s": 43.118,
+  "permalink": "/reel/941147225656242/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 42.6,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A hairdresser creator demonstrates how to achieve a salon-quality bouncy blowout at home in 20 minutes using the Wavytalk thermal brush.",
+  "full_description": "A creator wearing a strapless top presents a tutorial on getting an at-home blowout in 20 minutes using the pink Wavytalk thermal brush. She demonstrates rolling sections of her hair around the barrel, releasing bouncy curled strands, and setting them with clips as pin curls. She highlights being a hairdresser herself, praising the tool's ionic frizz-smoothing capabilities and 5 heat settings, and emphasizing that it works on dry hair for quick styling. She unclips her hair to reveal voluminous, shiny curls, admiring the final bounce and texture.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "How to get an at-home blowout in just 20 minutes.",
+    "text_english": "How to get an at-home blowout in just 20 minutes."
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 4.1,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "Today I'm going to be using the Wavytalk thermal brush,",
+    "text_english": "Today I'm going to be using the Wavytalk thermal brush,"
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 8.7,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "wrapping each section of my hair around the barrel towards my face, and I'm wrapping it up to heat the hair.",
+    "text_english": "wrapping each section of my hair around the barrel towards my face, and I'm wrapping it up to heat the hair."
+   },
+   {
+    "start_s": 8.7,
+    "end_s": 12.5,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "Simply take out the brush, and you're left with this gorgeous bouncy blow-dry effect.",
+    "text_english": "Simply take out the brush, and you're left with this gorgeous bouncy blow-dry effect."
+   },
+   {
+    "start_s": 12.5,
+    "end_s": 16.3,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "I'm pinning each section of hair into place as I go to help set the blow-dry.",
+    "text_english": "I'm pinning each section of hair into place as I go to help set the blow-dry."
+   },
+   {
+    "start_s": 16.3,
+    "end_s": 19.4,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "As a hairdresser myself, and a lover of a bouncy blow-dry,",
+    "text_english": "As a hairdresser myself, and a lover of a bouncy blow-dry,"
+   },
+   {
+    "start_s": 19.4,
+    "end_s": 22.4,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "I can't get over how good this tool is at giving you the blowout effect.",
+    "text_english": "I can't get over how good this tool is at giving you the blowout effect."
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 26.3,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "And it also helps smooth frizz with the ionic technology and five different heat settings.",
+    "text_english": "And it also helps smooth frizz with the ionic technology and five different heat settings."
+   },
+   {
+    "start_s": 26.3,
+    "end_s": 30.5,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "Once my hair has cooled down, I then take out my pin curls and reveal this gorgeous bouncy blow-dry.",
+    "text_english": "Once my hair has cooled down, I then take out my pin curls and reveal this gorgeous bouncy blow-dry."
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 33.6,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "I love that the Wavytalk thermal brush is to be used on dry hair,",
+    "text_english": "I love that the Wavytalk thermal brush is to be used on dry hair,"
+   },
+   {
+    "start_s": 33.6,
+    "end_s": 36.3,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "which is perfect for those moments when you really don't have much time.",
+    "text_english": "which is perfect for those moments when you really don't have much time."
+   },
+   {
+    "start_s": 36.3,
+    "end_s": 40.2,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "Even though I have really long hair, I was able to do all of my hair within 20 minutes.",
+    "text_english": "Even though I have really long hair, I was able to do all of my hair within 20 minutes."
+   },
+   {
+    "start_s": 40.2,
+    "end_s": 42.6,
+    "speaker": "creator (voiceover)",
+    "language": "en",
+    "text_original": "And I love how much volume and bounce that's given my hair.",
+    "text_english": "And I love how much volume and bounce that's given my hair."
+   }
+  ],
+  "transcript_full_original": "How to get an at-home blowout in just 20 minutes. Today I'm going to be using the Wavytalk thermal brush, wrapping each section of my hair around the barrel towards my face, and I'm wrapping it up to heat the hair. Simply take out the brush, and you're left with this gorgeous bouncy blow-dry effect. I'm pinning each section of hair into place as I go to help set the blow-dry. As a hairdresser myself, and a lover of a bouncy blow-dry, I can't get over how good this tool is at giving you the blowout effect. And it also helps smooth frizz with the ionic technology and five different heat settings. Once my hair has cooled down, I then take out my pin curls and reveal this gorgeous bouncy blow-dry. I love that the Wavytalk thermal brush is to be used on dry hair, which is perfect for those moments when you really don't have much time. Even though I have really long hair, I was able to do all of my hair within 20 minutes. And I love how much volume and bounce that's given my hair.",
+  "transcript_full_english": "How to get an at-home blowout in just 20 minutes. Today I'm going to be using the Wavytalk thermal brush, wrapping each section of my hair around the barrel towards my face, and I'm wrapping it up to heat the hair. Simply take out the brush, and you're left with this gorgeous bouncy blow-dry effect. I'm pinning each section of hair into place as I go to help set the blow-dry. As a hairdresser myself, and a lover of a bouncy blow-dry, I can't get over how good this tool is at giving you the blowout effect. And it also helps smooth frizz with the ionic technology and five different heat settings. Once my hair has cooled down, I then take out my pin curls and reveal this gorgeous bouncy blow-dry. I love that the Wavytalk thermal brush is to be used on dry hair, which is perfect for those moments when you really don't have much time. Even though I have really long hair, I was able to do all of my hair within 20 minutes. And I love how much volume and bounce that's given my hair.",
+  "word_count": 178,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "text": "20-min salon at home blowout",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator rolling the top front bangs around the pink Wavytalk thermal brush with hook text overlay.",
+    "action": "Unwinding the brush from the front section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 1.9,
+    "shot_type": "medium shot",
+    "visual": "Creator showing the finished blowout result, smiling and admiring her hair.",
+    "action": "Looking forward and smiling.",
+    "product_visible": false
+   },
+   {
+    "start_s": 1.9,
+    "end_s": 3.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the Wavytalk thermal brush up horizontally toward camera.",
+    "action": "Presenting the brush to the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 3.9,
+    "shot_type": "medium shot",
+    "visual": "Creator brushing her long, straight unstyled hair with her hands before styling.",
+    "action": "Showing her natural long straight hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.9,
+    "end_s": 8.7,
+    "shot_type": "medium close-up",
+    "visual": "Creator winding a bottom front strand around the barrel of the brush inward.",
+    "action": "Twisting and rolling hair around the hot brush barrel.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.7,
+    "end_s": 12.4,
+    "shot_type": "medium close-up",
+    "visual": "Creator slowly pulling and releasing the brush from the strand to reveal a bouncy curl.",
+    "action": "Unwinding brush to reveal bouncy curled end.",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 14.8,
+    "shot_type": "medium shot",
+    "visual": "Creator showing the curled front section hanging, holding the brush down.",
+    "action": "Admiring the curled section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.8,
+    "end_s": 19.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling the middle layer section with the thermal brush, pinned curl visible at bottom.",
+    "action": "Brushing and rolling the middle strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 19.3,
+    "end_s": 22.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling top fringe/bangs upward with the thermal brush.",
+    "action": "Rolling bangs back and upward with the tool.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.3,
+    "end_s": 27.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator clipping sections into pin curls on her head to set the heat.",
+    "action": "Securing curled hair sections with salon duckbill clips.",
+    "product_visible": false
+   },
+   {
+    "start_s": 27.6,
+    "end_s": 30.7,
+    "shot_type": "medium close-up",
+    "visual": "Creator removing the clips from the top pin curls, shaking out big bouncy hair.",
+    "action": "Taking out hair clips and fluffing curls with fingers.",
+    "product_visible": false
+   },
+   {
+    "start_s": 30.7,
+    "end_s": 42.6,
+    "shot_type": "medium shot",
+    "visual": "Creator showing the finished, voluminous, glossy blowout from multiple angles, running fingers through strands.",
+    "action": "Touching hair, turning head side to side, smiling at camera showcasing bounce and shine.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding the thermal brush rolled in her top hair with bold text '20-min salon at home blowout'.",
+   "visual_0_3s": "Fast dynamic cut from unwinding brush in hair to finished glam hair result to presenting the tool.",
+   "spoken_0_3s": "'How to get an at-home blowout in just 20 minutes. Today I'm going to be using the Wavytalk thermal brush'",
+   "text_0_3s": "'20-min salon at home blowout'",
+   "hook_type": "result_first",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Quick cut from unwrapping the hot tool to finished glamorous bouncy hair within 1.5 seconds."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Hook: Promise of a 20-minute salon blowout at home with result sneak peek",
+    "Tool introduction: Wavytalk thermal brush",
+    "Step-by-step technique: Wrapping sections around barrel toward face and heating",
+    "Setting technique: Pinning curls with clips to set volume",
+    "Authority endorsement: Creator notes she is a professional hairdresser",
+    "Features & benefits: Ionic technology for frizz reduction and 5 heat settings",
+    "Key convenience factor: Works directly on dry hair for time-saving",
+    "Final big reveal and testimonial on volume and bounce"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "expert_endorsement",
+    "volume_and_bounce",
+    "frizz_or_curly_solution"
+   ],
+   "key_claims": [
+    "Full salon blowout in just 20 minutes even on long hair",
+    "Can be used directly on dry hair",
+    "Smooths frizz with ionic technology",
+    "Features 5 different heat settings"
+   ],
+   "pain_points": [
+    "Salon blowouts take too long or cost too much",
+    "Traditional styling requires washing and blow-drying from wet",
+    "Frizzy and flat unstyled hair"
+   ],
+   "objections_handled": [
+    "Works on long thick hair within 20 minutes",
+    "Endorsed by a professional hairdresser",
+    "No need to start with wet hair — works on dry hair"
+   ],
+   "social_proof": [
+    "Endorsement: 'As a hairdresser myself and a lover of a bouncy blow-dry, I can't get over how good this tool is'"
+   ],
+   "comparison_to": "Professional salon blowouts"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Brush (Blowout Boost)"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 1.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "hairdresser_expert",
+   "name_if_shown": "",
+   "age_range": "25-34",
+   "hair_before": "Long, dark brown, straight, smooth unstyled hair",
+   "hair_after": "Voluminous, shiny, bouncy salon-style blowout curls with side-swept bangs",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Warm, confident, instructive, and enthusiastic"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Soft upbeat modern pop background instrumental track under the voiceover",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 10,
+   "avg_shot_length_s": 4.2,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "text overlay in hook"
+   ],
+   "ending": "Creator smiling and touching her voluminous styled hair while looking sideways and into camera"
+  },
+  "notes": "Classic high-performing TikTok/Reels UGC tutorial format utilizing an expert hook ('as a hairdresser myself') to lend strong credibility to the Wavytalk thermal brush tool."
+ }
+}

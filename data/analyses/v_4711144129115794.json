@@ -1,0 +1,248 @@
+{
+ "media_key": "v_4711144129115794",
+ "analyzed_at": "2026-12-18T09:54:54+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "11ae8d3b572920d6471c3638dd376c0b90e5fec74a5291f2592e890f8175aa79",
+ "source": {
+  "kind": "video",
+  "id": "4711144129115794",
+  "video_id": "4711144129115794",
+  "length_s": 34.805,
+  "permalink": "/reel/4711144129115794/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 34.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator curls her short blonde bob with the pink WavyTalk Whirlwind Pro styler, accompanied by on-screen benefit callouts and background music.",
+  "full_description": "A silent UGC-style demo video set to background music featuring a young blonde woman styling her short hair into defined curls using the pink WavyTalk Whirlwind Pro. Throughout the video, simple on-screen text highlights product benefits such as cool-air technology for longer-lasting style, minimal heat stress, bouncy curls, frizz reduction, and dual straightener/curler capability. The creator curls multiple sections, fluffs out the bouncy finished hair, inspects the curls, and holds up the tool displaying its air vents and digital temperature screen.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.5,
+    "text": "Curling hair with Wavytalk\nNEW\nWavytalk Whirlwind Pro",
+    "role": "hook"
+   },
+   {
+    "start_s": 4.8,
+    "end_s": 10.6,
+    "text": "Cool air—longer lasting style",
+    "role": "benefit"
+   },
+   {
+    "start_s": 10.8,
+    "end_s": 13.8,
+    "text": "Minimal heat stress",
+    "role": "benefit"
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 20.8,
+    "text": "Bouncier curls",
+    "role": "benefit"
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 26.5,
+    "text": "Less frizz",
+    "role": "benefit"
+   },
+   {
+    "start_s": 26.8,
+    "end_s": 34.0,
+    "text": "Straightener and curler",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.5,
+    "shot_type": "medium close-up",
+    "visual": "Blonde woman in a white graphic tee clamping a top section of her hair into the pink WavyTalk Whirlwind Pro and rotating it downward.",
+    "action": "She glides the iron through the strand, releasing a defined spiral curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 10.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator working on another section of hair with the pink styler.",
+    "action": "She twists the styler while guiding the hair strand through the cool air barrel.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.6,
+    "end_s": 13.8,
+    "shot_type": "medium close-up",
+    "visual": "Side angle of creator curling a rear section of hair.",
+    "action": "She pulls the iron downward smoothly, creating a bouncy wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.8,
+    "end_s": 17.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator finishing a bottom layer curl.",
+    "action": "She releases the iron to reveal tight, defined curls hanging on the side of her head.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.2,
+    "end_s": 20.8,
+    "shot_type": "close-up",
+    "visual": "Front view close-up of creator styling front bangs/face-framing layers.",
+    "action": "She clamps the front piece and glides it through with a curve.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 23.8,
+    "shot_type": "medium shot",
+    "visual": "Side view of creator admiring her styled hair.",
+    "action": "She runs her fingers through her freshly curled bob, showing off the bounce and lack of frizz.",
+    "product_visible": false
+   },
+   {
+    "start_s": 23.8,
+    "end_s": 26.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling a final crown section of hair.",
+    "action": "She clamps and turns the styler through the crown.",
+    "product_visible": true
+   },
+   {
+    "start_s": 26.5,
+    "end_s": 28.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling a top strand towards the back.",
+    "action": "She twists the iron back and glides smoothly through.",
+    "product_visible": true
+   },
+   {
+    "start_s": 28.8,
+    "end_s": 32.2,
+    "shot_type": "medium close-up",
+    "visual": "Front-facing selfie view of creator touching up her styled curls.",
+    "action": "She looks into the camera/mirror, adjusting and fluffing her voluminous curls.",
+    "product_visible": false
+   },
+   {
+    "start_s": 32.2,
+    "end_s": 34.0,
+    "shot_type": "close-up",
+    "visual": "Creator holding the pink WavyTalk Whirlwind Pro up to the camera.",
+    "action": "She displays the barrel with cool-air perforations and the glowing digital temperature display.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Close-up of a blonde creator curling her hair with the pink WavyTalk Whirlwind Pro, with headline text 'Curling hair with Wavytalk NEW Wavytalk Whirlwind Pro'.",
+   "visual_0_3s": "The creator smoothly rotates the styler through a strand of blonde hair, immediately demonstrating the curling action.",
+   "spoken_0_3s": "",
+   "text_0_3s": "Curling hair with Wavytalk\nNEW\nWavytalk Whirlwind Pro",
+   "hook_type": "tutorial_promise",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Immediate hands-on styling motion with a distinctive pink perforated airflow tool."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Visual hook demonstrating the tool in action on short hair",
+    "Sequential benefit callouts over continuous curling demonstrations",
+    "Result reveal and hair fluffing to show bounce and shine",
+    "Final product showcase highlighting device features and display"
+   ],
+   "main_angle": "volume_and_bounce",
+   "secondary_angles": [
+    "less_heat_damage",
+    "replaces_multiple_tools",
+    "salon_result_at_home"
+   ],
+   "key_claims": [
+    "Cool air sets a longer-lasting style",
+    "Causes minimal heat stress",
+    "Produces bouncier curls",
+    "Results in less frizz",
+    "Functions as both straightener and curler"
+   ],
+   "pain_points": [
+    "Heat damage from hot styling tools",
+    "Curls dropping quickly on short hair",
+    "Frizz and flyaways after heat styling"
+   ],
+   "objections_handled": [
+    "Does it work on short bob-length hair?",
+    "Will heat styling cause damage?"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Whirlwind Pro"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 21.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Short blonde chin-length bob",
+   "hair_after": "Voluminous, defined bouncy curls",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "casual, aesthetic, effortless"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Mid-tempo indie alternative pop song with male vocals.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 9,
+   "avg_shot_length_s": 3.4,
+   "pacing": "medium",
+   "effects": [
+    "text overlays",
+    "jump cuts"
+   ],
+   "ending": "Creator holds the pink tool up in front of her face to show the device design and digital screen."
+  },
+  "notes": "Ad is completely silent in terms of speech; it relies on clear visual demonstration of curling short hair and on-screen text overlays highlighting product features."
+ }
+}

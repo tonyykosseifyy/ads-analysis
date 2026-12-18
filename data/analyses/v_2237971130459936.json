@@ -1,0 +1,516 @@
+{
+ "media_key": "v_2237971130459936",
+ "analyzed_at": "2026-12-18T09:55:48+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "8543fc961dd00336e89a5da98b3154719ea3e9b643cacf3475a60fe765ad8a57",
+ "source": {
+  "kind": "video",
+  "id": "2237971130459936",
+  "video_id": "2237971130459936",
+  "length_s": 84.868,
+  "permalink": "/122156392911058569/videos/2237971130459936"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 85.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator with thick curly hair demonstrates drying her hair in record time using the lightweight WavyTalk Turblow Pro with diffuser.",
+  "full_description": "A creator speaks directly to the camera about the struggle of drying thick curly hair with traditional heavy hair dryers that rely solely on extreme heat and take over an hour. She unboxes the pink WavyTalk Turblow Pro, highlighting its 390g lightweight build and high-velocity airflow technology. She attaches the diffuser and times her drying process with her phone stopwatch, showing dry defined curls after just 8 minutes on one side and a total blowout in 15 minutes, followed by a call to action with an up to 33% discount.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "primary_spoken_language": "mixed",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 80.0,
+    "en": 15.0,
+    "fr": 5.0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en",
+    "arabizi"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "تنشيف شعري العابي والـ curly بالـ séchoir كان كل مرة workout لإيدي.",
+    "text_english": "Drying my thick and curly hair with the blow dryer was a workout for my arm every single time."
+   },
+   {
+    "start_s": 4.2,
+    "end_s": 7.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بس خلص حمام شعري، هون كان يبلش التعب.",
+    "text_english": "As soon as I finished washing my hair, that's when the exhaustion would start."
+   },
+   {
+    "start_s": 7.3,
+    "end_s": 12.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شعري عابي منيح، فكنت مرق الـ séchoir كذا مرة ع نفس الخصلة بس لحتى يبلش ينشف.",
+    "text_english": "My hair is very thick, so I used to pass the blow dryer multiple times over the exact same strand just for it to begin drying."
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 15.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "والـ séchoir كان تقيل، فإيدي تتعب قبل ما أوصل لورا.",
+    "text_english": "And the blow dryer was heavy, so my hand would get tired before I even reached the back."
+   },
+   {
+    "start_s": 15.2,
+    "end_s": 17.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وبعد ساعة، يضل في wet hair.",
+    "text_english": "And after an hour, there would still be wet hair."
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 20.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "وصرت كل ما بدي اتحمم أعطل هم كيف بدي نشف شعري.",
+    "text_english": "And every time I had to shower, I started dreading how I was going to dry my hair."
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 24.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "لحد ما عرفت إنه المشكلة مش من شعري العابي،",
+    "text_english": "Until I realized that the problem wasn't my thick hair,"
+   },
+   {
+    "start_s": 24.5,
+    "end_s": 27.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "المشكلة كانت بالـ séchoir اللي كنت استعمله.",
+    "text_english": "The problem was with the blow dryer I was using."
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 31.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بيعتمد على الحرارة العالية وبس.",
+    "text_english": "It relies solely on high heat, and that's it."
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 34.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "وكنت علي الحرارة، بس ما كانت تنشف هالقد أسرع،",
+    "text_english": "And I would increase the heat, but it didn't dry that much faster,"
+   },
+   {
+    "start_s": 34.0,
+    "end_s": 37.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "لأنه مش الحرارة هي القوة اللي بتفرق.",
+    "text_english": "Because it's not the heat that makes the difference."
+   },
+   {
+    "start_s": 37.0,
+    "end_s": 41.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كرمال هيك جربت WavyTalk Turblow Pro.",
+    "text_english": "That's why I tried the WavyTalk Turblow Pro."
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 47.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "الفرق إنه بيعتمد على technology جديدة: قوة هواء عالية مش ع حرارة زايدة.",
+    "text_english": "The difference is that it relies on a new technology: high airflow power, not excessive heat."
+   },
+   {
+    "start_s": 47.0,
+    "end_s": 50.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فشعري صار ينشف بـ 15 minutes بس.",
+    "text_english": "So my hair now dries in just 15 minutes."
+   },
+   {
+    "start_s": 50.0,
+    "end_s": 53.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "Super خفيف، وزنه 390 gram بس!",
+    "text_english": "Super lightweight, weighing only 390 grams!"
+   },
+   {
+    "start_s": 53.5,
+    "end_s": 57.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "So بقدر أخلص شعري كله بلا ما حتى تتعب إيدي.",
+    "text_english": "So I can finish my whole hair without my hand getting tired at all."
+   },
+   {
+    "start_s": 57.5,
+    "end_s": 61.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "So ركبت الـ diffuser اللي بيجي معه،",
+    "text_english": "So I attached the diffuser that comes with it,"
+   },
+   {
+    "start_s": 61.0,
+    "end_s": 65.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا، بعد 8 minutes بس،",
+    "text_english": "Look, after just 8 minutes,"
+   },
+   {
+    "start_s": 65.5,
+    "end_s": 71.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيدي الميلة نشفت كلها، حتى من ورا، والـ curls بعدهن متل ما هني!",
+    "text_english": "This side is completely dry, even from behind, and the curls are still intact as they are!"
+   },
+   {
+    "start_s": 71.0,
+    "end_s": 73.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ليكوا الفرق بين هون وهون!",
+    "text_english": "Look at the difference between here and here!"
+   },
+   {
+    "start_s": 73.0,
+    "end_s": 80.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وهيدا the final result! ولا مرة تخيلت اقدر نشف شعري بهالسرعة! واو!",
+    "text_english": "And this is the final result! Never did I imagine I could dry my hair this fast! Wow!"
+   },
+   {
+    "start_s": 80.5,
+    "end_s": 85.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وإذا إنتي كمان بتعاني من تنشيف شعرك، جربي الـ Turblow Pro، حتربحي ع القليلة 45 دقيقة، والأحلى من هيك ما حتتعب إيدك.",
+    "text_english": "And if you also suffer from drying your hair, try the Turblow Pro. You'll save at least 45 minutes, and best of all, your hand won't get tired."
+   }
+  ],
+  "transcript_full_original": "تنشيف شعري العابي والـ curly بالـ séchoir كان كل مرة workout لإيدي. بس خلص حمام شعري، هون كان يبلش التعب. شعري عابي منيح، فكنت مرق الـ séchoir كذا مرة ع نفس الخصلة بس لحتى يبلش ينشف. والـ séchoir كان تقيل، فإيدي تتعب قبل ما أوصل لورا. وبعد ساعة، يضل في wet hair. وصرت كل ما بدي اتحمم أعطل هم كيف بدي نشف شعري. لحد ما عرفت إنه المشكلة مش من شعري العابي، المشكلة كانت بالـ séchoir اللي كنت استعمله. بيعتمد على الحرارة العالية وبس. وكنت علي الحرارة، بس ما كانت تنشف هالقد أسرع، لأنه مش الحرارة هي القوة اللي بتفرق. كرمال هيك جربت WavyTalk Turblow Pro. الفرق إنه بيعتمد على technology جديدة: قوة هواء عالية مش ع حرارة زايدة. فشعري صار ينشف بـ 15 minutes بس. Super خفيف، وزنه 390 gram بس! So بقدر أخلص شعري كله بلا ما حتى تتعب إيدي. So ركبت الـ diffuser اللي بيجي معه، شوفوا، بعد 8 minutes بس، هيدي الميلة نشفت كلها، حتى من ورا، والـ curls بعدهن متل ما هني! ليكوا الفرق بين هون وهون! وهيدا the final result! ولا مرة تخيلت اقدر نشف شعري بهالسرعة! واو! وإذا إنتي كمان بتعاني من تنشيف شعرك، جربي الـ Turblow Pro، حتربحي ع القليلة 45 دقيقة، والأحلى من هيك ما حتتعب إيدك.",
+  "transcript_full_english": "Drying my thick and curly hair with the blow dryer was a workout for my arm every single time. As soon as I finished washing my hair, that's when the exhaustion would start. My hair is very thick, so I used to pass the blow dryer multiple times over the exact same strand just for it to begin drying. And the blow dryer was heavy, so my hand would get tired before I even reached the back. And after an hour, there would still be wet hair. And every time I had to shower, I started dreading how I was going to dry my hair. Until I realized that the problem wasn't my thick hair, the problem was with the blow dryer I was using. It relies solely on high heat, and that's it. And I would increase the heat, but it didn't dry that much faster, because it's not the heat that makes the difference. That's why I tried the WavyTalk Turblow Pro. The difference is that it relies on a new technology: high airflow power, not excessive heat. So my hair now dries in just 15 minutes. Super lightweight, weighing only 390 grams! So I can finish my whole hair without my hand getting tired at all. So I attached the diffuser that comes with it, look, after just 8 minutes, this side is completely dry, even from behind, and the curls are still intact as they are! Look at the difference between here and here! And this is the final result! Never did I imagine I could dry my hair this fast! Wow! And if you also suffer from drying your hair, try the Turblow Pro. You'll save at least 45 minutes, and best of all, your hand won't get tired.",
+  "word_count": 218,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.0,
+    "text": "the biggest struggle of having thick curly hair? drying it.",
+    "role": "hook"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 7.5,
+    "text": "Sha3re 3abe mnih, fa kint marre2 el sechoir kaza marra 3a nafs el 5osle bas la yballesh yenchaf",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.5,
+    "end_s": 11.5,
+    "text": "W el sechoir ken t2il, fa 2ide tet3ab abel ma ousal la wara.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 13.5,
+    "text": "Still wet!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.5,
+    "end_s": 17.0,
+    "text": "Fa sert kel ma bade hamem sha3re, e3tal ham tenshifo.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.0,
+    "end_s": 22.0,
+    "text": "meshkle bel sechoir li kint esta3melo.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.0,
+    "end_s": 25.0,
+    "text": "Bye3temed 3al harara l 3alye w bas.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 25.0,
+    "end_s": 28.0,
+    "text": "kint 3alle el harara, bas ma kenet tneshef hal2ad asra3",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 31.0,
+    "text": "la2anno 2iwwet el hawa hiye li btefro2.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 34.0,
+    "text": "WavyTalk Turblow Pro",
+    "role": "brand"
+   },
+   {
+    "start_s": 34.0,
+    "end_s": 40.0,
+    "text": "bye3temed technology jdide: 2iwwet hawa 3alye, mish 3a harara zeyde.",
+    "role": "benefit"
+   },
+   {
+    "start_s": 40.5,
+    "end_s": 44.0,
+    "text": "15 minutes bas!",
+    "role": "benefit"
+   },
+   {
+    "start_s": 44.0,
+    "end_s": 48.0,
+    "text": "390g",
+    "role": "benefit"
+   },
+   {
+    "start_s": 48.0,
+    "end_s": 51.0,
+    "text": "So rakabt l diffuser",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 52.0,
+    "end_s": 55.0,
+    "text": "Ba3d 8 minutes bas",
+    "role": "benefit"
+   },
+   {
+    "start_s": 55.5,
+    "end_s": 63.0,
+    "text": "hal l mayle neshfit kella, hatta men wara, wel curls ba3don metel ma hene!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 64.0,
+    "end_s": 67.0,
+    "text": "final result!",
+    "role": "benefit"
+   },
+   {
+    "start_s": 67.0,
+    "end_s": 73.0,
+    "text": "So eza ente kamen bet3ane mn tenshif sha3rik, jarrbe el Turblow Pro.",
+    "role": "cta"
+   },
+   {
+    "start_s": 73.0,
+    "end_s": 79.0,
+    "text": "ha terba7e bel 2alile 45 d2i2a, wel ahla mn hek idik merteha.",
+    "role": "benefit"
+   },
+   {
+    "start_s": 80.0,
+    "end_s": 85.0,
+    "text": "UP TO 33% OFF",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator standing in her room holding a bulky black hair dryer, talking about drying struggles with thick curly hair.",
+    "action": "Creator holds old dryer, touches her wet/damp curls and gestures with frustration.",
+    "product_visible": false
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 14.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator attempting to blow-dry her wet curly hair with the heavy black blow dryer.",
+    "action": "Blow-drying a section, struggling to hold the heavy dryer above her head, making an exhausted face.",
+    "product_visible": false
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 27.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator talking to camera, touching still-damp curl strands, holding the black dryer and pointing to its heat settings.",
+    "action": "Explains how the old dryer only blasts high heat without enough air speed, showing the switches.",
+    "product_visible": false
+   },
+   {
+    "start_s": 27.0,
+    "end_s": 34.0,
+    "shot_type": "close-up",
+    "visual": "Creator holds the black hair dryer showing the heat control button, then holds up the pink WavyTalk Turblow Pro retail box.",
+    "action": "Shows old dryer switch, then cuts to displaying the front of the WavyTalk Turblow Pro box.",
+    "product_visible": true
+   },
+   {
+    "start_s": 34.0,
+    "end_s": 42.0,
+    "shot_type": "close-up",
+    "visual": "Unboxing shot opening the black presentation box revealing the pink Turblow Pro dryer and diffuser nozzle inside.",
+    "action": "Opens box, picks up the dryer, powers it on showing the glowing LED ring on the handle.",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.0,
+    "end_s": 50.0,
+    "shot_type": "medium shot",
+    "visual": "Creator holds up her phone showing stopwatch zeroed at 00:00:00, then demonstrates how light the 390g dryer is in her hand.",
+    "action": "Shows timer, holds dryer playfully with one hand, cuts back to timer ready to start.",
+    "product_visible": true
+   },
+   {
+    "start_s": 50.0,
+    "end_s": 55.0,
+    "shot_type": "medium shot",
+    "visual": "Creator snaps the magnetic/click-on diffuser attachment onto the pink Turblow Pro and begins diffusing her curls at the roots.",
+    "action": "Attaches diffuser, turns it on and presses it into her scalp/curls.",
+    "product_visible": true
+   },
+   {
+    "start_s": 55.0,
+    "end_s": 63.0,
+    "shot_type": "close-up / medium shot",
+    "visual": "Creator presents phone stopwatch showing 08:20, pointing at her fully dried, bouncy curls on that half of her head.",
+    "action": "Shows phone timer at 8 minutes, shakes curls to show definition and dryness.",
+    "product_visible": false
+   },
+   {
+    "start_s": 63.0,
+    "end_s": 73.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator shows the final fully dried hair result, flipping and touching her curls with full volume and zero frizz.",
+    "action": "Shows phone timer at 15 minutes, turns head side to side, showing defined shiny curls.",
+    "product_visible": false
+   },
+   {
+    "start_s": 73.0,
+    "end_s": 85.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the WavyTalk Turblow Pro box again, smiling and giving her final recommendation with an offer overlay.",
+    "action": "Speaks to camera, holds product box, gestures with hand.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding a large black hair dryer looking into camera with damp curly hair.",
+   "visual_0_3s": "Creator talking passionately while holding up an old bulky black hair dryer.",
+   "spoken_0_3s": "تنشيف شعري العابي والـ curly بالـ séchoir كان كل مرة workout لإيدي.",
+   "text_0_3s": "the biggest struggle of having thick curly hair? drying it.",
+   "hook_type": "problem_callout",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Calling drying thick curly hair an arm workout while demonstrating the struggle with a heavy salon dryer."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Relatable problem: thick curly hair takes forever to dry and tires your arm.",
+    "Agitation: Old dryer relies on extreme heat rather than air velocity, hair stays wet even after an hour.",
+    "Solution introduction: WavyTalk Turblow Pro high-speed hair dryer.",
+    "Key features: High airflow technology, 390g lightweight build, diffuser attachment.",
+    "Timed demonstration: Stopwatch proves one side takes only 8 minutes and full head takes 15 minutes.",
+    "Result & CTA: Bouncy defined curls, saved 45 minutes, up to 33% off."
+   ],
+   "main_angle": "saves_time",
+   "secondary_angles": [
+    "frizz_or_curly_solution",
+    "less_heat_damage",
+    "quiet_or_gentle"
+   ],
+   "key_claims": [
+    "Dries hair in 15 minutes total instead of an hour",
+    "Half head dried with diffuser in just 8 minutes",
+    "Ultralight weight of only 390g so arms do not get tired",
+    "Relies on high wind velocity rather than damaging high heat"
+   ],
+   "pain_points": [
+    "Heavy dryers that make arms ache after minutes",
+    "Waiting an hour and hair is still wet underneath and at the back",
+    "Heat damage from burning hair with high temperature dryers"
+   ],
+   "objections_handled": [
+    "Does it dry thick curly hair quickly? Yes, demonstrated with live stopwatch.",
+    "Will it ruin curl pattern? No, the diffuser attachment leaves curls intact and defined."
+   ],
+   "social_proof": [],
+   "comparison_to": "Old bulky traditional black salon blow dryer"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Turblow Pro"
+   ],
+   "first_seen_s": 27.0,
+   "first_used_on_hair_s": 53.0,
+   "final_result_shown_s": 63.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Up to 33% off",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "جربي الـ Turblow Pro",
+   "cta_on_screen": "UP TO 33% OFF",
+   "cta_at_s": 80.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Long, thick, damp curly brunette hair",
+   "hair_after": "Voluminous, bouncy, fully dried and defined curls",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, energetic, frustrated turned enthusiastic"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "Soft unobtrusive upbeat background music under voiceover and talking head.",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 14,
+   "avg_shot_length_s": 6.07,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "burned-in Arabizi subtitles",
+    "sticker text overlays"
+   ],
+   "ending": "Creator holding the WavyTalk box smiling as the discount overlay appears."
+  },
+  "notes": "Spoken in Lebanese dialect with frequent French and English code-switching ('workout', 'séchoir', 'wet hair', 'technology', 'diffuser', 'final result'). Arabizi subtitles are burned in throughout."
+ }
+}

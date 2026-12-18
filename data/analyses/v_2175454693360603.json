@@ -1,0 +1,200 @@
+{
+ "media_key": "v_2175454693360603",
+ "analyzed_at": "2026-12-18T09:55:10+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d51cf9c529cb208127a00fc41444341678e51c05296b6c80fa3cd7b483450f26",
+ "source": {
+  "kind": "video",
+  "id": "2175454693360603",
+  "video_id": "2175454693360603",
+  "length_s": 21.269,
+  "permalink": "/reel/2175454693360603/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 20.92,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A compilation of multiple creators using the WavyTalk thermal brush to achieve effortless, bouncy salon blowouts.",
+  "full_description": "A silent UGC compilation video set to a trending melodic song featuring several young women demonstrating and showing off their bouncy blowouts using the WavyTalk thermal brush in different colors (pink, blue, white). The video highlights dramatic curl release, smooth brushing of bangs and layers, and full voluminous results from all angles, accompanied by a persistent on-screen hook encouraging viewers to replace their traditional round brush and blow dryer with the thermal brush.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0.0,
+    "en": 0.0,
+    "fr": 0.0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 20.92,
+    "text": "This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.6,
+    "shot_type": "medium selfie shot",
+    "visual": "A young brunette woman with long, voluminous curled hair in a living room unrolling her curtain bangs from a pink WavyTalk thermal brush.",
+    "action": "She unwraps the thermal brush from her bangs, drops the tool, and fluffs her bouncy front layers toward the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.6,
+    "end_s": 6.7,
+    "shot_type": "close-up",
+    "visual": "A young woman with dark brown hair in a grey ribbed top showing her polished flipped-out curl ends in front of a grid mirror, then demonstrating curling an under-layer with a blue WavyTalk thermal brush.",
+    "action": "She shows off the glossy curved blowout ends, then twirls a section of hair around the blue heated round brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.7,
+    "end_s": 9.7,
+    "shot_type": "medium shot",
+    "visual": "A woman with highlighted brown and blonde hair wearing a burgundy cardigan sitting in front of a vanity mirror.",
+    "action": "She unspools the top front section of her hair from a white thermal brush, releasing a massive bouncy wave, and shakes out her blowout.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.7,
+    "end_s": 13.5,
+    "shot_type": "medium selfie shot",
+    "visual": "A blonde young woman in a grey t-shirt in a bathroom setting.",
+    "action": "She brushes and curls her layered curtain bangs downward and outward using a pink WavyTalk thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.5,
+    "end_s": 15.0,
+    "shot_type": "close-up",
+    "visual": "Close-up profile shot of brunette hair with perfectly defined, glossy ribbon blowout curls.",
+    "action": "The camera displays the definition, shine, and structure of the curl created with the thermal brush.",
+    "product_visible": false
+   },
+   {
+    "start_s": 15.0,
+    "end_s": 16.2,
+    "shot_type": "medium shot",
+    "visual": "The highlighted brunette creator sitting in front of the mirror.",
+    "action": "She shakes her head and fluffs her huge voluminous layers.",
+    "product_visible": false
+   },
+   {
+    "start_s": 16.2,
+    "end_s": 18.0,
+    "shot_type": "medium shot from behind",
+    "visual": "The blonde creator turning her back to the camera to display the back of her layered blowout.",
+    "action": "She runs her hands through her blonde hair, demonstrating bounce, volume, and movement.",
+    "product_visible": false
+   },
+   {
+    "start_s": 18.0,
+    "end_s": 20.92,
+    "shot_type": "medium close-up",
+    "visual": "The dark-haired creator in the grey top flipping her hair and posing.",
+    "action": "She flips her head back to show the bouncy side curls, touches her cheek, smiles, and holds up the blue WavyTalk thermal brush toward the lens.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera with bangs rolled up in pink WavyTalk thermal brush with overlay text 'This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush'.",
+   "visual_0_3s": "Brunette unrolls the heated thermal brush from her bangs, revealing a perfectly curled, voluminous curtain bang.",
+   "spoken_0_3s": "",
+   "text_0_3s": "This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush",
+   "hook_type": "result_first",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Immediate, satisfying curl drop/reveal right at the first second."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Satisfying reveal hook with curl drop from bangs",
+    "Call to ditch traditional two-handed blow dryer and round brush routine",
+    "Fast montage of multiple creators styling layers and showing glossy curls",
+    "Final volume and bounce showcase from multiple angles",
+    "Hero product close-up shot held toward camera"
+   ],
+   "main_angle": "replaces_multiple_tools",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Replaces the need for both a round brush and blow dryer simultaneously",
+    "Delivers voluminous salon-style blowout results easily at home"
+   ],
+   "pain_points": [
+    "Coordinating a blow dryer and round brush simultaneously is exhausting and clumsy",
+    "Difficulty achieving bouncy blowout curls at home"
+   ],
+   "objections_handled": [
+    "Works across different hair lengths, types, and colors (blonde, brunette, highlighted)"
+   ],
+   "social_proof": [
+    "Multiple real creators demonstrating authentic results"
+   ],
+   "comparison_to": "Traditional round brush and hair blow dryer combination"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Thermal Brush (Blowout Boost)"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 1.5,
+   "demo_clarity": "partial",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 4,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Not shown (already styled/in-progress)",
+   "hair_after": "Voluminous, bouncy salon blowouts with soft curls and flipped layers",
+   "setting": "bedroom, bathroom",
+   "faces_camera": true,
+   "energy_tone": "aesthetic, effortless, glamorous"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Melodic, dreamy vintage-style vocal song playing throughout ('It's all because of you... and the birds call, they sing a song with love').",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 7,
+   "avg_shot_length_s": 2.62,
+   "pacing": "medium",
+   "effects": [
+    "cut transitions",
+    "speed pacing to music beat"
+   ],
+   "ending": "Creator smiles, poses, and pushes the blue WavyTalk thermal brush into the frame."
+  },
+  "notes": "Ad relies entirely on visual ASMR-style satisfaction, aesthetic hair goals, and a relatable 'this is your sign' TikTok format without voiceover."
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "media_key": "v_1187092187064475",
+ "analyzed_at": "2026-12-18T09:54:49+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "2dd137cbd63676889250a7eaced868e6713a21f72651bf7cb0a08367e274f861",
+ "source": {
+  "kind": "video",
+  "id": "1187092187064475",
+  "video_id": "1187092187064475",
+  "length_s": 34.133,
+  "permalink": "/reel/1187092187064475/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 33.7,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A blonde creator demonstrates achieving a bouncy salon-quality blowout at home using the Wavytalk thermal heated round brush.",
+  "full_description": "The video starts with the creator showcasing her finished voluminous, salon-style blowout while running her hands through her blonde hair. Static text reading 'Your sign to get a salon-worthy blowout at home' is pinned on screen throughout. She displays the pink Wavytalk thermal round brush and sectioning clips, sections her hair, and demonstrates rolling strands of hair around the heated barrel to produce glossy, flipped curls. She finishes by styling her crown/curtain bangs and fluffs out the bouncy final result, posing proudly with the tool.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 33.7,
+    "text": "Your sign to get a salon-worthy blowout at home",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.3,
+    "shot_type": "selfie medium shot",
+    "visual": "Blonde creator flaunts finished bouncy blowout, running hands through layers and presenting the tool",
+    "action": "Creator poses, shakes hair, and smiles at the camera",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.3,
+    "end_s": 6.3,
+    "shot_type": "selfie medium shot",
+    "visual": "Creator holding two hair sectioning clips and clipping up the top half of her hair",
+    "action": "Creator shows clips and sections hair to prepare for styling",
+    "product_visible": false
+   },
+   {
+    "start_s": 6.3,
+    "end_s": 7.8,
+    "shot_type": "close-up",
+    "visual": "Pink Wavytalk thermal brush held up close, showing bristles and digital temperature display",
+    "action": "Creator holds the heated brush in front of camera",
+    "product_visible": true
+   },
+   {
+    "start_s": 7.8,
+    "end_s": 16.5,
+    "shot_type": "selfie medium shot",
+    "visual": "Creator styling bottom sections of hair with the heated round brush",
+    "action": "Creator wraps hair around barrel, pulls through, and inspects glossy flipped curl",
+    "product_visible": true
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 20.8,
+    "shot_type": "selfie medium shot",
+    "visual": "Creator curling mid-length side hair strands",
+    "action": "Creator rolls brush through hair to create curl and volume",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.8,
+    "end_s": 24.8,
+    "shot_type": "selfie medium shot",
+    "visual": "Creator curling front curtain bangs backwards from the crown",
+    "action": "Creator wraps front hair section around barrel and rolls backwards for lift",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.8,
+    "end_s": 33.7,
+    "shot_type": "selfie medium shot",
+    "visual": "Creator shaking out hair, showcasing voluminous bouncy layers and holding brush next to face",
+    "action": "Creator runs hands through hair, turns head to show bounce, and poses smiling",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Blonde woman with finished blowout holding the pink Wavytalk thermal brush with hook text overlay",
+   "visual_0_3s": "Blonde creator flaunting luscious, bouncy blowout curls while running her hands through her hair",
+   "spoken_0_3s": "",
+   "text_0_3s": "Your sign to get a salon-worthy blowout at home",
+   "hook_type": "result_first",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Immediate flaunting of bouncy, salon-quality blowout hair combined with a relatable 'Your sign to...' POV caption"
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Tease final bouncy blowout result",
+    "Show tool and section hair",
+    "Step-by-step curling demonstration of bottom, sides, and bangs",
+    "Showcase final voluminous blowout and pose with product"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Get a salon-worthy blowout at home"
+   ],
+   "pain_points": [
+    "Expensive salon blowouts",
+    "Difficulty achieving blowout volume at home"
+   ],
+   "objections_handled": [],
+   "social_proof": [],
+   "comparison_to": "salon blowout"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Blonde mid-length hair sectioned with hair clips",
+   "hair_after": "Bouncy, glossy, layered blonde blowout with flipped curled ends",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "confident, aesthetic, smooth"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Mid-tempo pop/R&B music track with female vocals and electronic beat",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 10,
+   "avg_shot_length_s": 3.3,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "static text overlay"
+   ],
+   "ending": "Creator smiling and posing with the Wavytalk thermal brush beside her face"
+  },
+  "notes": "Silent aesthetic UGC demonstration video repurposed for social ads. Contains no spoken audio, relying entirely on visual tutorial and single hook overlay text."
+ }
+}

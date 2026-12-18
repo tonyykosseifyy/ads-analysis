@@ -1,0 +1,196 @@
+{
+ "media_key": "v_956679797410652",
+ "analyzed_at": "2026-12-18T09:54:45+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "f032c173a15cc6dbda95351a7a4b188177b11960a93e44f55c51f1aba1c6b86b",
+ "source": {
+  "kind": "video",
+  "id": "956679797410652",
+  "video_id": "956679797410652",
+  "length_s": 20.967,
+  "permalink": "/reel/956679797410652/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 20.92,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A fast-paced UGC montage of multiple women styling bouncy salon-quality blowouts at home using the Wavytalk thermal brush.",
+  "full_description": "A silent UGC compilation set to trending background music showcasing four different women using the Wavytalk thermal blowout brush (Blowout Boost) in pink and blue shades. A persistent text hook reads 'when you don't want to waste hours at the salon'. The video cuts rapidly between creators rolling and pulling the thermal brush through their bangs and layers, followed by back-and-front reveals of voluminous, shiny blowout results, ending with one creator holding the blue Wavytalk tool to the camera.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "none",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 20.92,
+    "text": "when you don't want to waste hours at the salon",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.8,
+    "shot_type": "medium close-up",
+    "visual": "Young woman with dark hair in a teal knit top using a pink thermal round brush on her bangs, rolling it up and releasing.",
+    "action": "She brushes her front fringe upward, rolls the thermal brush, and releases it to create a curtain bang flip.",
+    "product_visible": true
+   },
+   {
+    "start_s": 2.8,
+    "end_s": 6.6,
+    "shot_type": "close-up",
+    "visual": "Young woman in a gray top curling her mid-length dark hair with a sky blue thermal brush.",
+    "action": "She twists and rolls the blue heated round brush through a strand of dark hair, revealing a smooth, bouncy curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 9.8,
+    "shot_type": "medium shot",
+    "visual": "Woman with long balayage hair in a maroon cardigan unrolling the thermal brush from her hair.",
+    "action": "She pulls the heated brush downward out of her hair to reveal voluminous salon waves.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.8,
+    "end_s": 12.7,
+    "shot_type": "medium close-up",
+    "visual": "Blonde woman in an olive t-shirt styling her blonde curtain bangs with a pink thermal brush.",
+    "action": "She rolls the heated brush through her front layers and glides it out smoothly.",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.7,
+    "end_s": 14.9,
+    "shot_type": "close-up",
+    "visual": "Close-up of the brunette woman gliding the blue thermal brush through her hair to form bouncy curls.",
+    "action": "She rotates the brush as she glides it through her hair, forming tight, glossy curls.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.9,
+    "end_s": 16.8,
+    "shot_type": "medium shot",
+    "visual": "Blonde creator running her fingers through her freshly styled hair, then turning to display the back.",
+    "action": "She fluffs her front layers and turns around to display full, bouncy blonde hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 16.8,
+    "end_s": 18.8,
+    "shot_type": "medium close-up",
+    "visual": "Brunette creator shaking and showing her finished glossy, bouncy curls from the back.",
+    "action": "She turns her head and shakes her shiny, curled dark hair toward the mirror.",
+    "product_visible": false
+   },
+   {
+    "start_s": 18.8,
+    "end_s": 20.92,
+    "shot_type": "medium close-up",
+    "visual": "Brunette creator holding the blue Wavytalk thermal brush up to the camera while posing and winking.",
+    "action": "She presents the tool facing the camera and gives a playful look.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator rolling a pink thermal round brush through her front bangs with text 'when you don't want to waste hours at the salon'.",
+   "visual_0_3s": "Creator rolls the thermal brush through her bangs and releases a bouncy curl.",
+   "spoken_0_3s": "",
+   "text_0_3s": "when you don't want to waste hours at the salon",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "result_first",
+   "pattern_interrupt": "Immediate quick demonstration of effortless salon styling at home with relatable text overlay."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Hook calling out the pain point of wasting hours at the hair salon",
+    "Compilation of various hair types and lengths effortlessly using the thermal brush",
+    "Showcase of final bouncy, shiny blowout results from multiple angles",
+    "Product display hero shot at the end"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "easy_for_beginners",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Achieve salon blowout results without wasting hours at the salon"
+   ],
+   "pain_points": [
+    "Wasting hours at the hair salon for a blowout"
+   ],
+   "objections_handled": [
+    "Works on different hair types and colors (brunette, blonde, balayage, layers)"
+   ],
+   "social_proof": [
+    "Multiple diverse creators successfully demonstrating the product and results"
+   ],
+   "comparison_to": "Professional hair salon blowouts"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Thermal Brush / Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 14.9,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 4,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Wavy / straight unstyled or partially styled hair across different creators",
+   "hair_after": "Bouncy, voluminous, glossy salon-style blowout curls and curtain bangs",
+   "setting": "bathroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, trendy, effortless"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Upbeat acoustic/indie pop trending song ('and the birds call they sing a song with love...')",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 7,
+   "avg_shot_length_s": 2.62,
+   "pacing": "fast",
+   "effects": [
+    "text overlay"
+   ],
+   "ending": "Creator holding the blue thermal brush directly in front of the lens and giving a kiss face / wink."
+  },
+  "notes": "Classic UGC compilation montage designed for TikTok/Reels style organic feed ads. Relies purely on visual social proof, attractive results, and a relatable time-saving hook rather than voiceover or dialogue."
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "media_key": "v_1649491656926169",
+ "analyzed_at": "2026-12-18T09:55:23+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "098fd7bcab88cebbc37fa98094d89a31c9a9d2dc9f77a5b711640256fe396a21",
+ "source": {
+  "kind": "video",
+  "id": "1649491656926169",
+  "video_id": "1649491656926169",
+  "length_s": 17.833,
+  "permalink": "/122156392911058569/videos/1649491656926169"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 17.4,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates refreshing her day 3 blowout using a pink thermal heated round brush.",
+  "full_description": "A silent UGC-style demo video set to background music where a young woman with long brunette hair uses a pink heated thermal round brush to refresh and restyle her day 3 hair. She styles the top crown and curtain bangs, rolling the brush backwards to create lift and bounce, finishing with a voluminous, polished blowout look.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 17.4,
+    "text": "The only thing that makes my day 3 hair look good",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 5.5,
+    "shot_type": "medium shot",
+    "visual": "Young woman in a black long-sleeve top styling the crown section of her hair with a pink thermal round brush.",
+    "action": "She wraps a top section of hair around the heated brush, rolls it back at the root, holds, and releases it smoothly.",
+    "product_visible": true
+   },
+   {
+    "start_s": 5.5,
+    "end_s": 8.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator checks the newly styled section as it falls into place.",
+    "action": "She shakes her head slightly and touches her voluminous curtain bangs with her fingers.",
+    "product_visible": false
+   },
+   {
+    "start_s": 8.5,
+    "end_s": 14.5,
+    "shot_type": "medium shot",
+    "visual": "Creator taking another section near the top front of her hair with the heated brush.",
+    "action": "She places the pink thermal brush underneath the hair at the roots and rolls backward to lift and curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 17.4,
+    "shot_type": "medium close-up",
+    "visual": "Creator showing off the full refreshed blowout result.",
+    "action": "She fluffs her bouncy, shiny hair with her hands and poses confidently into the camera.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding a pink thermal round brush to her hair with text overlay 'The only thing that makes my day 3 hair look good'.",
+   "visual_0_3s": "Creator wrapping hair around the pink thermal brush at the root to create volume.",
+   "spoken_0_3s": "",
+   "text_0_3s": "The only thing that makes my day 3 hair look good",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "problem_callout",
+   "pattern_interrupt": "Instant action demonstrating root volume styling on already polished hair."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Relatable hook calling out day 3 hair styling challenge",
+    "Step-by-step demonstration of lifting root sections with thermal brush",
+    "Showcasing bouncy curtain bangs result",
+    "Styling final section for balance",
+    "Final hair flip and beauty result reveal"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "saves_time",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Makes day 3 unwashed or flat hair look fresh and voluminous"
+   ],
+   "pain_points": [
+    "Flat, lifeless day 3 hair"
+   ],
+   "objections_handled": [
+    "Quick restyle without needing to wash and blow-dry hair from scratch"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Thermal Heated Round Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 14.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-29",
+   "hair_before": "Long, thick, dark brunette hair with soft waves needing crown refresh",
+   "hair_after": "Voluminous, bouncy, shiny blowout with flipped-back curtain bangs",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Calm, aesthetic, effortless"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Mellow chill-hop / electronic pop beat with subtle synth melodies",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 3,
+   "avg_shot_length_s": 4.35,
+   "pacing": "medium",
+   "effects": [
+    "static text overlay"
+   ],
+   "ending": "Creator tosses her head and runs fingers through her voluminous hair."
+  },
+  "notes": "Short aesthetic organic UGC video designed for TikTok/Reels/Meta ads demonstrating day-after blowout maintenance with a heated styling brush."
+ }
+}

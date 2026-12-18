@@ -1,0 +1,185 @@
+{
+ "media_key": "v_3609653239212422",
+ "analyzed_at": "2026-12-18T09:55:12+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d5229a71efc8cb750cdb29d5c3a48a3c3d3d2791d4ba87c4e6a35f5447f58690",
+ "source": {
+  "kind": "video",
+  "id": "3609653239212422",
+  "video_id": "3609653239212422",
+  "length_s": 16.966,
+  "permalink": "/122156392911058569/videos/3609653239212422"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 16.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A young professional demonstrates styling her hair at 9 AM with the Steamline Pro and checks in throughout her 9-to-5 workday to show lasting sleekness and volume.",
+  "full_description": "The video follows a young East Asian creator styling her layered dark hair with the Wavytalk Steamline Pro straightening brush in an office bathroom or break area at 9:00 AM. A hook text overlay reads 'Beating office hair allegations at our 9-5 with the Steamline Pro'. She glides the steam straightener through her hair and shows the tool to the camera. The video then cuts to check-ins at 12:00 PM in the hallway, 3:00 PM seated in front of company product display shelves, and 5:00 PM walking out with her purse, showing her hair remaining perfectly styled, smooth, and voluminous all day. Upbeat pop music plays throughout with no spoken voiceover.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 6.6,
+    "text": "Beating office hair allegations at our 9-5 with the Steamline Pro",
+    "role": "hook"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 6.6,
+    "text": "9:00 AM touch up",
+    "role": "benefit"
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 9.3,
+    "text": "12:00 PM mid-day check up",
+    "role": "benefit"
+   },
+   {
+    "start_s": 9.3,
+    "end_s": 12.3,
+    "text": "3:00 PM",
+    "role": "benefit"
+   },
+   {
+    "start_s": 12.3,
+    "end_s": 16.5,
+    "text": "5:00 PM home time!",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 6.6,
+    "shot_type": "medium close-up selfie",
+    "visual": "Young woman in a black long-sleeve top glides the pink Steamline Pro brush through her long dark hair, then holds the brush facing the camera.",
+    "action": "Straightening and smoothing hair, then presenting the product surface to camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 9.3,
+    "shot_type": "medium shot",
+    "visual": "Creator standing in an office corridor fluffing and running fingers through her voluminous hair.",
+    "action": "Tossing and shaking hair to show movement and hold at noon.",
+    "product_visible": false
+   },
+   {
+    "start_s": 9.3,
+    "end_s": 12.3,
+    "shot_type": "medium shot",
+    "visual": "Creator seated in an office chair against shelves filled with branded pink boxes, running her hand over her shoulders.",
+    "action": "Checking her hairstyle in the camera at 3:00 PM.",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.3,
+    "end_s": 16.5,
+    "shot_type": "moving selfie medium close-up",
+    "visual": "Creator walking down the office hallway with a leather shoulder bag, looking fresh with styled hair at 5:00 PM.",
+    "action": "Touching her hair and smiling while walking towards the exit at end of day.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator actively styling her hair with the pink Steamline Pro with bold text 'Beating office hair allegations at our 9-5 with the Steamline Pro'.",
+   "visual_0_3s": "Creator looks at the camera while clamping and gliding the straightening brush through her front hair section.",
+   "spoken_0_3s": "",
+   "text_0_3s": "Beating office hair allegations at our 9-5 with the Steamline Pro / 9:00 AM touch up",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "trend_or_sound",
+   "pattern_interrupt": "Relatable relatable workplace problem ('office hair allegations') paired with immediate in-action styling."
+  },
+  "structure": {
+   "format": "grwm_lifestyle",
+   "narrative_beats": [
+    "Relatable hook introducing the workday hair challenge and fast 9 AM touch-up with Steamline Pro",
+    "12 PM midday check-in showing volume and shine still intact",
+    "3 PM mid-afternoon check-in showing zero frizz or drooping",
+    "5 PM home time check-in proving all-day lasting results"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Keeps hair sleek, voluminous, and frizz-free throughout an entire 9-to-5 workday"
+   ],
+   "pain_points": [
+    "Flat, messy, or frizzy 'office hair' by midday or end of workday"
+   ],
+   "objections_handled": [
+    "Whether the styling lasts the whole day without falling flat"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Steamline Pro"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 6.6,
+   "demo_clarity": "partial",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Dark brown/black long layered hair",
+   "hair_after": "Smooth, glossy, bouncy layered blowout",
+   "setting": "indoor office / hallway / product stockroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, chic, effortless"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Pop track featuring vocal lyrics ('Look around, everywhere you turn is heartache, it's everywhere that you go...') over an upbeat dance tempo.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 3,
+   "avg_shot_length_s": 4.1,
+   "pacing": "medium",
+   "effects": [
+    "time-stamped on-screen text overlays"
+   ],
+   "ending": "Creator walks down the hallway with her handbag, running her fingers through her hair at 5:00 PM."
+  },
+  "notes": "Ad utilizes a wear-test / wear-through-the-day format popular on TikTok and Reels to demonstrate styling longevity without requiring spoken narration."
+ }
+}

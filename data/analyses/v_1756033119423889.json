@@ -1,0 +1,215 @@
+{
+ "media_key": "v_1756033119423889",
+ "analyzed_at": "2026-12-18T09:54:48+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "c060c6cdd44cda16c0bc3520c5756250d84b1c346385f95d3b75af5d7c2c81bf",
+ "source": {
+  "kind": "video",
+  "id": "1756033119423889",
+  "video_id": "1756033119423889",
+  "length_s": 21.266,
+  "permalink": "/reel/1756033119423889/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 20.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A trending music montage of multiple creators demonstrating and showing blowout results using the WavyTalk thermal brush.",
+  "full_description": "A dynamic social proof UGC montage set to a trending audio track ('Blue' by Billie Eilish). Throughout the entire video, a persistent text overlay states: 'This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush'. Multiple creators with different hair types, lengths, and colors (brunette, blonde, balayage) are shown releasing sections of hair from the thermal brush and flaunting glossy, bouncy, salon-quality blowout results. The video concludes with a creator showing off her styled hair and holding up the blue WavyTalk thermal brush.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 20.8,
+    "text": "This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.7,
+    "shot_type": "medium selfie shot",
+    "visual": "A brunette woman in a white button-up cardigan unrolls her front bang section from a pink WavyTalk thermal brush, letting it fall into place and flipping her long, voluminous styled hair.",
+    "action": "Unrolls front hair section with thermal brush and fluffs voluminous blowout curls.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.7,
+    "end_s": 5.4,
+    "shot_type": "close-up",
+    "visual": "Close-up of a brunette creator showing silky, flipped-up curled ends.",
+    "action": "Displays shiny, styled hair ends to the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 5.4,
+    "end_s": 6.8,
+    "shot_type": "close-up",
+    "visual": "The same creator rotates and glides a blue WavyTalk thermal brush through a curled strand of hair.",
+    "action": "Styling hair with the thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 9.6,
+    "shot_type": "medium shot",
+    "visual": "A woman with blonde balayage hair in a maroon cardigan unspools the thermal brush from her crown layer, revealing bouncy blowout volume.",
+    "action": "Releases hair from the hot brush and shakes her voluminous blowout.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.6,
+    "end_s": 13.5,
+    "shot_type": "medium selfie shot",
+    "visual": "A blonde creator in a grey shirt releases a face-framing layer from a pink thermal brush, showing layered framing.",
+    "action": "Unwinds thermal brush from styled blonde layer.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.5,
+    "end_s": 14.8,
+    "shot_type": "close-up",
+    "visual": "Detailed shot of defined, bouncy brunette ringlet curls.",
+    "action": "Hair curl bounce showcased.",
+    "product_visible": false
+   },
+   {
+    "start_s": 14.8,
+    "end_s": 15.8,
+    "shot_type": "medium shot",
+    "visual": "The balayage creator smooths her fingers under her bouncy, layered curls.",
+    "action": "Shows off finished voluminous hair result.",
+    "product_visible": false
+   },
+   {
+    "start_s": 15.8,
+    "end_s": 17.5,
+    "shot_type": "medium shot from behind",
+    "visual": "Blonde creator turns around to reveal back length and layered movement.",
+    "action": "Turns to display hair from behind.",
+    "product_visible": false
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 19.4,
+    "shot_type": "medium selfie shot",
+    "visual": "Brunette creator flips and tosses her glossy curled blowout.",
+    "action": "Flips hair and poses for the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 19.4,
+    "end_s": 20.8,
+    "shot_type": "close-up selfie shot",
+    "visual": "Brunette creator holds up the blue WavyTalk thermal brush directly toward the camera with styled hair visible.",
+    "action": "Presents product to camera.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator unwinding her front fringe section from a pink thermal brush with bold hook text overlay.",
+   "visual_0_3s": "Creator rolls out her bangs with the thermal brush and lets voluminous waves bounce over her shoulders.",
+   "spoken_0_3s": "",
+   "text_0_3s": "This is your sign to ditch the round brush + blow dryer and switch to Wavytalk's thermal brush",
+   "hook_type": "bold_claim",
+   "hook_type_secondary": "result_first",
+   "pattern_interrupt": "Instant satisfying hair reveal of perfectly curled bangs falling into place in the first second."
+  },
+  "structure": {
+   "format": "product_showcase",
+   "narrative_beats": [
+    "Bold hook claim suggesting viewers ditch their round brush and blow dryer",
+    "Fast montage of multiple creators releasing thermal brush curls",
+    "Visual proof across multiple hair textures and colors (brunette, blonde, balayage)",
+    "Final product presentation showing the blue thermal brush"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "replaces_multiple_tools",
+    "easy_for_beginners",
+    "volume_and_bounce",
+    "social_proof_popularity"
+   ],
+   "key_claims": [
+    "Replaces the combination of a traditional round brush and blow dryer",
+    "Delivers salon-quality voluminous blowouts and bouncy curls easily"
+   ],
+   "pain_points": [
+    "Juggling a separate blow dryer and round brush is clumsy and difficult"
+   ],
+   "objections_handled": [
+    "Works on different hair lengths, textures, and colors"
+   ],
+   "social_proof": [
+    "Montage of diverse UGC creators showing glossy results"
+   ],
+   "comparison_to": "traditional round brush and blow dryer combo"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 2.0,
+   "demo_clarity": "partial",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 4,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-30",
+   "hair_before": "Already styled during demo",
+   "hair_after": "Voluminous, bouncy blowout curls with high shine across brunette, blonde, and balayage tones",
+   "setting": "bedroom and bathroom interiors",
+   "faces_camera": true,
+   "energy_tone": "Aesthetic, trendy, confident"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Melancholic pop song 'Blue' by Billie Eilish",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 9,
+   "avg_shot_length_s": 2.1,
+   "pacing": "fast",
+   "effects": [
+    "Montage pacing timed to music beats",
+    "Persistent center text banner"
+   ],
+   "ending": "Creator holds up the blue WavyTalk thermal brush and poses"
+  },
+  "notes": "Classic TikTok-style social proof compilation using viral 'This is your sign to ditch...' hook format and trending sound to drive organic-feeling conversions."
+ }
+}

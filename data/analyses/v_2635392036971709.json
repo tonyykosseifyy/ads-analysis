@@ -1,0 +1,506 @@
+{
+ "media_key": "v_2635392036971709",
+ "analyzed_at": "2026-12-18T09:55:41+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "6e5cd2ea68cadc462e906cc5e8744722aa28c8f91e1eb2e45e30c4b7ce3814d2",
+ "source": {
+  "kind": "video",
+  "id": "2635392036971709",
+  "video_id": "2635392036971709",
+  "length_s": 139.766,
+  "permalink": "/reel/2635392036971709/"
+ },
+ "role": "primary",
+ "flags": [
+  "longer_than_2_min"
+ ],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 139.46,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A female creator tests and reviews the Wavytalk Steam Straightener Brush, demonstrating a 1-pass sleek result on thick wavy hair and highlighting a Black Friday discount.",
+  "full_description": "The video starts with a teaser hook showing an impressive, shiny first pass on a section of hair. It then jumps back to the creator introducing her natural wavy, frizzy hair and explaining she has 5 minutes to get ready. She unboxes the Wavytalk steam straightener brush and accessories, explains the steam technology for locking in moisture without dry heat damage, and demonstrates straightening thick sections in slow, single passes with a slight bevel at the ends. She expresses shock at the shine and efficiency compared to standard straightening brushes, shows the finished sleek blowout result, and concludes with a call to action mentioning up to 60% off during Black Friday.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm not sure if it's completely ready cause the temperature thing is still blinking,",
+    "text_english": "I'm not sure if it's completely ready cause the temperature thing is still blinking,"
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 6.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "but that was the first pass.",
+    "text_english": "but that was the first pass."
+   },
+   {
+    "start_s": 6.9,
+    "end_s": 10.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "That looks 10 times shinier.",
+    "text_english": "That looks 10 times shinier."
+   },
+   {
+    "start_s": 10.8,
+    "end_s": 13.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "My hair looks like this and I need to be ready in five minutes,",
+    "text_english": "My hair looks like this and I need to be ready in five minutes,"
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 17.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and we're gonna try out Wavytalk's new steam straightener brush.",
+    "text_english": "and we're gonna try out Wavytalk's new steam straightener brush."
+   },
+   {
+    "start_s": 17.3,
+    "end_s": 20.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look how cool this is, it has like a little compartment for water,",
+    "text_english": "Look how cool this is, it has like a little compartment for water,"
+   },
+   {
+    "start_s": 20.9,
+    "end_s": 22.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "a glove, it comes with some clips,",
+    "text_english": "a glove, it comes with some clips,"
+   },
+   {
+    "start_s": 22.3,
+    "end_s": 25.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and I guess this is like to fill up the water compartment.",
+    "text_english": "and I guess this is like to fill up the water compartment."
+   },
+   {
+    "start_s": 25.9,
+    "end_s": 28.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm gonna try to get this done with super duper quick.",
+    "text_english": "I'm gonna try to get this done with super duper quick."
+   },
+   {
+    "start_s": 28.6,
+    "end_s": 31.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Wavytalk never disappoint, so I know it's gonna take super quick.",
+    "text_english": "Wavytalk never disappoint, so I know it's gonna take super quick."
+   },
+   {
+    "start_s": 31.8,
+    "end_s": 34.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I never used this before so first I'm just gonna turn it on,",
+    "text_english": "I never used this before so first I'm just gonna turn it on,"
+   },
+   {
+    "start_s": 34.7,
+    "end_s": 38.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and I'm gonna have it go to the highest temperature, which is 410 degrees.",
+    "text_english": "and I'm gonna have it go to the highest temperature, which is 410 degrees."
+   },
+   {
+    "start_s": 38.7,
+    "end_s": 42.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And this has a steam mode, so like you have to put water inside.",
+    "text_english": "And this has a steam mode, so like you have to put water inside."
+   },
+   {
+    "start_s": 42.2,
+    "end_s": 45.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It creates steam to like lock in the moisture into your hair,",
+    "text_english": "It creates steam to like lock in the moisture into your hair,"
+   },
+   {
+    "start_s": 45.4,
+    "end_s": 49.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "cause every time you apply like dry heat to your hair it removes all that moisture.",
+    "text_english": "cause every time you apply like dry heat to your hair it removes all that moisture."
+   },
+   {
+    "start_s": 49.4,
+    "end_s": 53.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "To take a big piece like this like I normally do with my straightening brush,",
+    "text_english": "To take a big piece like this like I normally do with my straightening brush,"
+   },
+   {
+    "start_s": 53.1,
+    "end_s": 58.7,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and I'm just gonna brush it through like normal.",
+    "text_english": "and I'm just gonna brush it through like normal."
+   },
+   {
+    "start_s": 58.8,
+    "end_s": 62.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm not sure if it's completely ready cause the temperature thing is still blinking,",
+    "text_english": "I'm not sure if it's completely ready cause the temperature thing is still blinking,"
+   },
+   {
+    "start_s": 62.9,
+    "end_s": 65.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "but that was the first pass.",
+    "text_english": "but that was the first pass."
+   },
+   {
+    "start_s": 65.6,
+    "end_s": 109.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "That looks 10 times shinier and it feels so silky smooth,",
+    "text_english": "That looks 10 times shinier and it feels so silky smooth,"
+   },
+   {
+    "start_s": 109.9,
+    "end_s": 113.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "and it's not even at that temperature yet.",
+    "text_english": "and it's not even at that temperature yet."
+   },
+   {
+    "start_s": 114.0,
+    "end_s": 121.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Okay, I'm gonna add a little like wave at the bottom.",
+    "text_english": "Okay, I'm gonna add a little like wave at the bottom."
+   },
+   {
+    "start_s": 122.0,
+    "end_s": 126.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "That looks so good! That is like a significant difference from my other straightening brush.",
+    "text_english": "That looks so good! That is like a significant difference from my other straightening brush."
+   },
+   {
+    "start_s": 127.0,
+    "end_s": 133.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And the key is to take your time through each pass too,",
+    "text_english": "And the key is to take your time through each pass too,"
+   },
+   {
+    "start_s": 133.6,
+    "end_s": 140.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "cause I notice like people don't get like immediate results when they're like brushing through their hair,",
+    "text_english": "cause I notice like people don't get like immediate results when they're like brushing through their hair,"
+   },
+   {
+    "start_s": 140.6,
+    "end_s": 145.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "so you really have to take your time with each pass.",
+    "text_english": "so you really have to take your time with each pass."
+   },
+   {
+    "start_s": 146.0,
+    "end_s": 151.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is actually crazy that what normally happens in like three passes, this is doing in one.",
+    "text_english": "This is actually crazy that what normally happens in like three passes, this is doing in one."
+   },
+   {
+    "start_s": 151.9,
+    "end_s": 156.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Like that was one pass over that section of my hair.",
+    "text_english": "Like that was one pass over that section of my hair."
+   },
+   {
+    "start_s": 161.0,
+    "end_s": 164.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Wavytalk is having up to 60% off on all their products.",
+    "text_english": "Wavytalk is having up to 60% off on all their products."
+   },
+   {
+    "start_s": 164.6,
+    "end_s": 167.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I'm gonna leave this one linked, and this is definitely my new favorite.",
+    "text_english": "I'm gonna leave this one linked, and this is definitely my new favorite."
+   },
+   {
+    "start_s": 167.9,
+    "end_s": 172.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "So go check it out, I have so many other options too, they're all gonna be in my showcase,",
+    "text_english": "So go check it out, I have so many other options too, they're all gonna be in my showcase,"
+   },
+   {
+    "start_s": 172.1,
+    "end_s": 177.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "so if you just look up Wavytalk they'll all come up, and take advantage of this Black Friday sales while you can,",
+    "text_english": "so if you just look up Wavytalk they'll all come up, and take advantage of this Black Friday sales while you can,"
+   },
+   {
+    "start_s": 177.6,
+    "end_s": 179.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "because these sales are not gonna last very long.",
+    "text_english": "because these sales are not gonna last very long."
+   }
+  ],
+  "transcript_full_original": "I'm not sure if it's completely ready cause the temperature thing is still blinking, but that was the first pass. That looks 10 times shinier. My hair looks like this and I need to be ready in five minutes, and we're gonna try out Wavytalk's new steam straightener brush. Look how cool this is, it has like a little compartment for water, a glove, it comes with some clips, and I guess this is like to fill up the water compartment. I'm gonna try to get this done with super duper quick. Wavytalk never disappoint, so I know it's gonna take super quick. I never used this before so first I'm just gonna turn it on, and I'm gonna have it go to the highest temperature, which is 410 degrees. And this has a steam mode, so like you have to put water inside. It creates steam to like lock in the moisture into your hair, cause every time you apply like dry heat to your hair it removes all that moisture. To take a big piece like this like I normally do with my straightening brush, and I'm just gonna brush it through like normal. I'm not sure if it's completely ready cause the temperature thing is still blinking, but that was the first pass. That looks 10 times shinier and it feels so silky smooth, and it's not even at that temperature yet. Okay, I'm gonna add a little like wave at the bottom. That looks so good! That is like a significant difference from my other straightening brush. And the key is to take your time through each pass too, cause I notice like people don't get like immediate results when they're like brushing through their hair, so you really have to take your time with each pass. This is actually crazy that what normally happens in like three passes, this is doing in one. Like that was one pass over that section of my hair. Wavytalk is having up to 60% off on all their products. I'm gonna leave this one linked, and this is definitely my new favorite. So go check it out, I have so many other options too, they're all gonna be in my showcase, so if you just look up Wavytalk they'll all come up, and take advantage of this Black Friday sales while you can, because these sales are not gonna last very long.",
+  "transcript_full_english": "I'm not sure if it's completely ready cause the temperature thing is still blinking, but that was the first pass. That looks 10 times shinier. My hair looks like this and I need to be ready in five minutes, and we're gonna try out Wavytalk's new steam straightener brush. Look how cool this is, it has like a little compartment for water, a glove, it comes with some clips, and I guess this is like to fill up the water compartment. I'm gonna try to get this done with super duper quick. Wavytalk never disappoint, so I know it's gonna take super quick. I never used this before so first I'm just gonna turn it on, and I'm gonna have it go to the highest temperature, which is 410 degrees. And this has a steam mode, so like you have to put water inside. It creates steam to like lock in the moisture into your hair, cause every time you apply like dry heat to your hair it removes all that moisture. To take a big piece like this like I normally do with my straightening brush, and I'm just gonna brush it through like normal. I'm not sure if it's completely ready cause the temperature thing is still blinking, but that was the first pass. That looks 10 times shinier and it feels so silky smooth, and it's not even at that temperature yet. Okay, I'm gonna add a little like wave at the bottom. That looks so good! That is like a significant difference from my other straightening brush. And the key is to take your time through each pass too, cause I notice like people don't get like immediate results when they're like brushing through their hair, so you really have to take your time with each pass. This is actually crazy that what normally happens in like three passes, this is doing in one. Like that was one pass over that section of my hair. Wavytalk is having up to 60% off on all their products. I'm gonna leave this one linked, and this is definitely my new favorite. So go check it out, I have so many other options too, they're all gonna be in my showcase, so if you just look up Wavytalk they'll all come up, and take advantage of this Black Friday sales while you can, because these sales are not gonna last very long.",
+  "word_count": 421,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 10.6,
+    "text": "Watch till the end for the final results...",
+    "role": "hook"
+   },
+   {
+    "start_s": 0.0,
+    "end_s": 139.46,
+    "text": "Burned-in word-by-word captions matching creator's speech",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 10.6,
+    "shot_type": "medium close-up",
+    "visual": "Creator in brown knit sweater sitting in bedroom styling a section of hair with the white Wavytalk steam brush and showing the shiny result",
+    "action": "Creator finishes first pass on lower hair section and expresses disbelief at how shiny and straight it got",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.7,
+    "end_s": 17.2,
+    "shot_type": "medium shot",
+    "visual": "Creator sitting with naturally frizzy/wavy hair, holding up the retail box for the Wavytalk Steam Straightener Brush",
+    "action": "Creator talks to camera explaining she has five minutes to get ready and introduces the product box",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.3,
+    "end_s": 25.8,
+    "shot_type": "close-up",
+    "visual": "Creator holding the white tool and demonstrating unboxed accessories (water tank, heat glove, clips, dropper bottle)",
+    "action": "Creator points out the water tank and included accessories to the camera",
+    "product_visible": true
+   },
+   {
+    "start_s": 25.9,
+    "end_s": 31.7,
+    "shot_type": "medium shot",
+    "visual": "Creator pinning the top half of her hair into a bun",
+    "action": "Creator sections her hair while expressing brand trust in Wavytalk",
+    "product_visible": false
+   },
+   {
+    "start_s": 31.8,
+    "end_s": 49.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the brush facing camera, pointing at the temperature buttons and water compartment",
+    "action": "Creator explains how steam mode preserves natural hair moisture unlike dry heat tools",
+    "product_visible": true
+   },
+   {
+    "start_s": 49.4,
+    "end_s": 71.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator separating a wide section of hair and gliding the tool through from root to tip",
+    "action": "Creator performs the full first pass, gasping in shock at the high-gloss straightened result",
+    "product_visible": true
+   },
+   {
+    "start_s": 71.1,
+    "end_s": 85.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator curling the ends with the brush to bevel it inwards",
+    "action": "Creator curves the brush at the bottom of the section to demonstrate styling versatility",
+    "product_visible": true
+   },
+   {
+    "start_s": 85.1,
+    "end_s": 105.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator slowly brushing through another section of hair",
+    "action": "Creator explains her technique tip: taking time and brushing slowly for one-pass results",
+    "product_visible": true
+   },
+   {
+    "start_s": 105.1,
+    "end_s": 116.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator taking a section from the upper front portion and passing the brush through",
+    "action": "Creator straightens the front section in a single pass and marvels at the speed",
+    "product_visible": true
+   },
+   {
+    "start_s": 116.6,
+    "end_s": 121.0,
+    "shot_type": "medium shot",
+    "visual": "Creator showcasing her fully finished, silky straight, dark hair",
+    "action": "Creator runs her fingers through her hair, parting it and showing the soft, bouncy blowout finish",
+    "product_visible": false
+   },
+   {
+    "start_s": 121.1,
+    "end_s": 139.46,
+    "shot_type": "medium shot",
+    "visual": "Creator holding the white tool up next to her face while talking directly to camera",
+    "action": "Creator delivers the CTA about the Black Friday promotion and up to 60% discount",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding the hot brush on a straightened section of hair with overlay text 'Watch till the end for the final results...'",
+   "visual_0_3s": "Creator gliding the white straightening brush through a section of hair, revealing instant glossy straightness",
+   "spoken_0_3s": "I'm not sure if it's completely ready cause the temperature thing is still blinking,",
+   "text_0_3s": "Watch till the end for the final results...",
+   "hook_type": "result_first",
+   "hook_type_secondary": "curiosity_gap",
+   "pattern_interrupt": "Starts mid-action with a finished glowing straight strand contrasting with her top half bun before rewinding to start."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Teaser result first pass",
+    "Problem context (5 minutes to get ready, messy hair)",
+    "Product introduction and unboxing of accessories",
+    "Feature explanation: steam technology locks in moisture vs dry heat",
+    "Live tutorial & demonstration of single-pass technique",
+    "Reaction to extreme shine and time savings",
+    "Full final result reveal",
+    "Offer & CTA (Black Friday up to 60% off)"
+   ],
+   "main_angle": "saves_time",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "less_heat_damage",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Straightens in a single pass what normally takes three passes",
+    "Leaves hair 10 times shinier and silky smooth",
+    "Steam locks in moisture instead of stripping it with dry heat",
+    "Up to 60% off during Black Friday"
+   ],
+   "pain_points": [
+    "Running late / needing to get ready in 5 minutes",
+    "Standard straighteners taking multiple passes",
+    "Dry heat stripping hair moisture and causing damage"
+   ],
+   "objections_handled": [
+    "Takes too long: single pass achieves complete straightness when done slowly",
+    "Heat damage: steam moisturizes hair cuticle while styling"
+   ],
+   "social_proof": [
+    "Wavytalk never disappoints (repeat loyal customer statement)"
+   ],
+   "comparison_to": "Traditional hair straighteners and standard straightening brushes without steam"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Steam Straightener Brush / Steambrush Pro"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 116.6,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Up to 60% off Black Friday sale on all Wavytalk products",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Take advantage of these Black Friday sales while you can, because these sales are not gonna last very long",
+   "cta_spoken": "Go check it out, I have so many other options too, they're all gonna be in my showcase",
+   "cta_on_screen": "",
+   "cta_at_s": 121.1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Dark brown/black, thick, wavy, slightly frizzy natural texture",
+   "hair_after": "Ultra-glossy, pin-straight with slightly beveled ends, smooth blowout look",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Enthusiastic, authentic, relatable, impressed"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "No prominent background music; direct live vocal audio from creator",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 10,
+   "avg_shot_length_s": 13.9,
+   "pacing": "medium",
+   "effects": [
+    "Jump cuts between steps",
+    "Teaser pre-roll clip edit"
+   ],
+   "ending": "Creator waves her hand toward the camera lens to close out the video after giving the CTA."
+  },
+  "notes": "Classic high-performing TikTok/Meta UGC format using a 'results teaser' hook followed by quick setup, feature demonstration, authentic reaction, and urgency-driven promotional CTA."
+ }
+}

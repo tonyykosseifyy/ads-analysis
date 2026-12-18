@@ -1,0 +1,313 @@
+{
+ "media_key": "v_1076092875518424",
+ "analyzed_at": "2026-12-18T09:55:09+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "7676241881dcc5e59a63245b08d0ab02aa61f37b7c1bd9061a56c86bf6493de8",
+ "source": {
+  "kind": "video",
+  "id": "1076092875518424",
+  "video_id": "1076092875518424",
+  "length_s": 23.6,
+  "permalink": "/reel/1076092875518424/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 23.97,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A curly-haired woman demonstrates how the Wavytalk Steam Straightener transforms 3C curls into silky straight, shiny hair in one pass using steam technology.",
+  "full_description": "The ad features a woman with voluminous 3C curls showcasing the Wavytalk Steam Straightener brush. It opens with her holding the pink styling tool showing the water tank with a curious hook question. She then demonstrates straightening a section of her tight curls with a single pass using a heat-protective glove, explaining that the fine steam infuses moisture while heat smooths from root to tip. The video cuts to her full hair transformed into sleek, ultra-shiny, straight hair with body and movement, ending with a call to action recommending the tool for tight curls.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Water usually makes my 3C curls revert, so tell me why I'm putting it in my straightener?",
+    "text_english": "Water usually makes my 3C curls revert, so tell me why I'm putting it in my straightener?"
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 7.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "The Wavytalk Steam Straightener turns the water in this little tank into fine steam.",
+    "text_english": "The Wavytalk Steam Straightener turns the water in this little tank into fine steam."
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 10.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "The steam adds moisture to the hair while a heated brush smooths my curls from root to tip.",
+    "text_english": "The steam adds moisture to the hair while a heated brush smooths my curls from root to tip."
+   },
+   {
+    "start_s": 11.0,
+    "end_s": 13.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Look at this section. It straightens in one pass all the way up to the root.",
+    "text_english": "Look at this section. It straightens in one pass all the way up to the root."
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 17.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And when I turn my head, the shine is so crazy.",
+    "text_english": "And when I turn my head, the shine is so crazy."
+   },
+   {
+    "start_s": 17.1,
+    "end_s": 18.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "It's sleek and still has so much movement.",
+    "text_english": "It's sleek and still has so much movement."
+   },
+   {
+    "start_s": 18.7,
+    "end_s": 21.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "If you've been looking for a straightener that can handle tight curls,",
+    "text_english": "If you've been looking for a straightener that can handle tight curls,"
+   },
+   {
+    "start_s": 21.1,
+    "end_s": 23.5,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "check out the Wavytalk Steam Straightener.",
+    "text_english": "check out the Wavytalk Steam Straightener."
+   }
+  ],
+  "transcript_full_original": "Water usually makes my 3C curls revert, so tell me why I'm putting it in my straightener? The Wavytalk Steam Straightener turns the water in this little tank into fine steam. The steam adds moisture to the hair while a heated brush smooths my curls from root to tip. Look at this section. It straightens in one pass all the way up to the root. And when I turn my head, the shine is so crazy. It's sleek and still has so much movement. If you've been looking for a straightener that can handle tight curls, check out the Wavytalk Steam Straightener.",
+  "transcript_full_english": "Water usually makes my 3C curls revert, so tell me why I'm putting it in my straightener? The Wavytalk Steam Straightener turns the water in this little tank into fine steam. The steam adds moisture to the hair while a heated brush smooths my curls from root to tip. Look at this section. It straightens in one pass all the way up to the root. And when I turn my head, the shine is so crazy. It's sleek and still has so much movement. If you've been looking for a straightener that can handle tight curls, check out the Wavytalk Steam Straightener.",
+  "word_count": 92,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.0,
+    "text": "Why does my straightener have a water tank?",
+    "role": "hook"
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 5.0,
+    "text": "The Wavy Talk Steam Straightener",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 5.1,
+    "end_s": 7.3,
+    "text": "turns the water in this little tank into fine steam.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 9.0,
+    "text": "The steam adds moisture to the hair",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 9.1,
+    "end_s": 11.0,
+    "text": "while a heated brush smooths my curls from root to tip.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.1,
+    "end_s": 13.9,
+    "text": "Look at this section. It straightens in one pass all the way up to the root.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 17.0,
+    "text": "And when I turn my head, the shine is so crazy.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.1,
+    "end_s": 18.6,
+    "text": "It's sleek and still has so much movement.",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.7,
+    "end_s": 21.0,
+    "text": "If you've been looking for a straightener that can handle tight curls,",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.1,
+    "end_s": 23.5,
+    "text": "check out the wavy Talk Steam straightener.",
+    "role": "cta"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.0,
+    "shot_type": "medium close-up",
+    "visual": "Young woman with voluminous 3C curls holding up the pink Wavytalk steam brush and turning it around to show the water tank and comb bristles.",
+    "action": "Showing the product to the camera and tilting it to reveal the water compartment.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 10.9,
+    "shot_type": "close-up",
+    "visual": "Close-up of the woman wearing a heat-resistant styling glove, slowly gliding the steam straightener down a section of curly hair.",
+    "action": "Brushing down through curly hair, visibly straightening it from roots to ends with steam.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.9,
+    "end_s": 11.8,
+    "shot_type": "medium shot",
+    "visual": "Half-and-half view showing the freshly straightened section against the rest of her natural curly hair.",
+    "action": "Smiling towards the camera and showing the immediate contrast of the straightened piece.",
+    "product_visible": false
+   },
+   {
+    "start_s": 11.8,
+    "end_s": 14.5,
+    "shot_type": "medium shot",
+    "visual": "Fully styled hair result, sleek dark brown straight hair framing her face.",
+    "action": "Swishing and touching her sleek straight hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 17.5,
+    "shot_type": "medium close-up side angle",
+    "visual": "Side profile showing high glossy shine and light reflection across the straight hair strands.",
+    "action": "Turning head to the side and running fingers gently through the hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 20.5,
+    "shot_type": "medium shot back view",
+    "visual": "Back of the woman's head showing long, silky, straight hair falling down her back.",
+    "action": "Swaying back and forth to show bounce, movement, and shine from behind.",
+    "product_visible": false
+   },
+   {
+    "start_s": 20.5,
+    "end_s": 23.97,
+    "shot_type": "medium close-up",
+    "visual": "Glamour pose showing the finished sleek look with glossy makeup.",
+    "action": "Touching jawline and hair while gazing into camera with confidence.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holds pink steam brush straightener showing water reservoir in front of her curly hair with caption 'Why does my straightener have a water tank?'.",
+   "visual_0_3s": "Creator presents the steam straightener, displaying the back water tank and bristle face.",
+   "spoken_0_3s": "Water usually makes my 3C curls revert, so tell me why I'm putting it in my straightener?",
+   "text_0_3s": "Why does my straightener have a water tank?",
+   "hook_type": "curiosity_gap",
+   "hook_type_secondary": "question",
+   "pattern_interrupt": "A paradoxical question highlighting how water usually ruins straight hair, yet this straightener uses water."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Curiosity hook about water tank on a hair straightener",
+    "Explanation of steam technology and moisture benefit",
+    "Live demonstration of one-pass straightening on curly hair",
+    "Reveal of finished shiny, sleek hair with natural movement",
+    "Call-to-action recommending the tool for tight curls"
+   ],
+   "main_angle": "frizz_or_curly_solution",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "saves_time"
+   ],
+   "key_claims": [
+    "Straightens 3C curls in one pass all the way up to the root",
+    "Steam adds moisture while heating brush smooths",
+    "Provides extreme shine without losing movement"
+   ],
+   "pain_points": [
+    "Water usually makes tight curls revert",
+    "Difficulty straightening tight 3C curls to the root",
+    "Straightened hair looking dry, stiff, or dull"
+   ],
+   "objections_handled": [
+    "Water will make curls frizzy/curly (clarified that fine steam hydrates while ceramic bristles smooth)",
+    "Cannot straighten tight curls in one pass"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional straighteners / water causing hair to revert"
+  },
+  "product": {
+   "products_shown": [
+    "Wavytalk Steam Straightener (Steambrush Pro)"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 3.0,
+   "final_result_shown_s": 11.8,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "Check out the Wavytalk Steam Straightener.",
+   "cta_on_screen": "check out the wavy Talk Steam straightener.",
+   "cta_at_s": 21.1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Dark brown / black 3C tight curly voluminous hair",
+   "hair_after": "Pin-straight, ultra-glossy, smooth dark hair with healthy movement",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "confident, educational, aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "voiceover",
+   "music_description": "Subtle ambient background beat under clear English narration",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 3.4,
+   "pacing": "medium",
+   "effects": [
+    "quick transition cut to final result",
+    "subtle digital zoom"
+   ],
+   "ending": "Creator running hand through styled glossy hair and posing confidently."
+  },
+  "notes": "Targeted at audience looking for heat tools suitable for curly / textured hair. Ad highlights moisture replenishment via steam technology."
+ }
+}
