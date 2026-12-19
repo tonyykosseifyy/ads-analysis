@@ -1,0 +1,287 @@
+{
+ "media_key": "v_1488513373388608",
+ "analyzed_at": "2026-12-19T09:29:45+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "efb7bd810b3d513614f37c53051e4dde267252554ea888d4931815dd636580be",
+ "source": {
+  "kind": "video",
+  "id": "1488513373388608",
+  "video_id": "1488513373388608",
+  "length_s": 76.416,
+  "permalink": "/reel/1488513373388608/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 74.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator details her frustration with salon hairdressers failing to style her hair properly, demonstrating how she achieves her ideal voluminous blowout at home in 15 minutes using the WavyTalk thermal brush.",
+  "full_description": "A direct-to-camera UGC talking head and tutorial video by a young Lebanese creator. She begins by recounting the relatable pain point of booking salon appointments, dealing with traffic and parking, only to leave dissatisfied with the hairstyle. At 00:06, she brings out the pink WavyTalk thermal brush (Blowout Boost) and demonstrates curling and smoothing sections of her long dark hair while explaining how quick and effortless it is (taking just 15 minutes for thick hair). At 01:00, she showcases the bouncy, voluminous final blowout result, showing off her styled hair with her outfit and makeup, before delivering a call-to-action mentioning an active discount and a 30-day return guarantee from WavyTalk.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 80.0,
+    "en": 18.0,
+    "fr": 2.0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 5.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كم مرة جربتي تشرحي للهيردريسر الـ styling اللي بدك ياه، بس ما فهم عليكي مزبوط، وما حبيتي الـ end result؟",
+    "text_english": "How many times have you tried explaining the styling you want to the hairdresser, but they didn't understand you properly, and you didn't like the end result?"
+   },
+   {
+    "start_s": 5.9,
+    "end_s": 19.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "So من بعد ما تكون أخدت موعد، وتكون أخدت لي وقت الطريق، وجربت لاقي صفة، ونطرت دوري، إجي إشرح للهيردريسر كيف بدي يطلع شعري، وبعد نص ساعة شغل، ما يطلع متل ما أنا بدي. إنه عن جد شي بيزعج كتير.",
+    "text_english": "So after making an appointment, spending time on the road, trying to find parking, waiting for my turn, coming to explain to the hairdresser how I want my hair to look, and after half an hour of work, it doesn't turn out how I want. It's honestly so annoying."
+   },
+   {
+    "start_s": 19.4,
+    "end_s": 27.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "والفكرة إنه بكون محمسة كتير قبله، ودجا مقررة الـ outfit وكل شي، وضيعت نص ساعة على شعري، وما عجبني بالآخر.",
+    "text_english": "And the thing is, I'm super excited beforehand, I've already decided on my outfit and everything, and I wasted half an hour on my hair, and in the end I didn't like it."
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 36.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فقد ما كانت عم بتصير معي، زيدي أنا شخص بحب يرتب حاله ع طول، صرت عم نبش على حل. لحد ما لقيت this thermal brush.",
+    "text_english": "Because it kept happening to me so often, plus I'm someone who always likes to look put together, I started searching for a solution. Until I found this thermal brush."
+   },
+   {
+    "start_s": 36.4,
+    "end_s": 45.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "الحلو بهيدا الـ tool إنه كتير هين استعماله. Literally بقدر أتخيل الـ hairstyle اللي بدي ياه، اعمله فيه، وبقدر اعمله عالقد متل ما أنا بدي.",
+    "text_english": "The great thing about this tool is that it's so easy to use. Literally, I can imagine whatever hairstyle I want, create it with it, and do it exactly how I want it."
+   },
+   {
+    "start_s": 45.5,
+    "end_s": 53.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وع فكرة كتير سريعة، يعني شوفوا قديش شعري عبي، بس بتاخد max 15 minutes لخلصه كله.",
+    "text_english": "And by the way, it's super fast. I mean look how thick my hair is, but it takes maximum 15 minutes to finish it all."
+   },
+   {
+    "start_s": 53.3,
+    "end_s": 59.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وماني بقى مضطرة انطر، وادفع، وما حب. صار فيي اعمل الـ look اللي بدي ياه كل مرة من البيت.",
+    "text_english": "And I no longer have to wait, pay, and not like it. Now I can create whatever look I want every time from home."
+   },
+   {
+    "start_s": 60.0,
+    "end_s": 66.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وليكو الـ final result! ليكو الـ outfit والميك آب، وهيدا exactly اللي كان بدي ياه.",
+    "text_english": "And look at the final result! Look at the outfit and the makeup, and this is exactly what I wanted."
+   },
+   {
+    "start_s": 66.3,
+    "end_s": 73.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وإذا إنتي متلي وعبالك هيك look، فيكي تطلبي هل brush من عند WavyTalk، عاملين عليها discount هلا مع 30 days return guarantee.",
+    "text_english": "And if you're like me and want a look like this, you can order this brush from WavyTalk, they have a discount on it right now along with a 30-day return guarantee."
+   }
+  ],
+  "transcript_full_original": "كم مرة جربتي تشرحي للهيردريسر الـ styling اللي بدك ياه، بس ما فهم عليكي مزبوط، وما حبيتي الـ end result؟ So من بعد ما تكون أخدت موعد، وتكون أخدت لي وقت الطريق، وجربت لاقي صفة، ونطرت دوري، إجي إشرح للهيردريسر كيف بدي يطلع شعري، وبعد نص ساعة شغل، ما يطلع متل ما أنا بدي. إنه عن جد شي بيزعج كتير. والفكرة إنه بكون محمسة كتير قبله، ودجا مقررة الـ outfit وكل شي، وضيعت نص ساعة على شعري، وما عجبني بالآخر. فقد ما كانت عم بتصير معي، زيدي أنا شخص بحب يرتب حاله ع طول، صرت عم نبش على حل. لحد ما لقيت this thermal brush. الحلو بهيدا الـ tool إنه كتير هين استعماله. Literally بقدر أتخيل الـ hairstyle اللي بدي ياه، اعمله فيه، وبقدر اعمله عالقد متل ما أنا بدي. وع فكرة كتير سريعة، يعني شوفوا قديش شعري عبي، بس بتاخد max 15 minutes لخلصه كله. وماني بقى مضطرة انطر، وادفع، وما حب. صار فيي اعمل الـ look اللي بدي ياه كل مرة من البيت. وليكو الـ final result! ليكو الـ outfit والميك آب، وهيدا exactly اللي كان بدي ياه. وإذا إنتي متلي وعبالك هيك look، فيكي تطلبي هل brush من عند WavyTalk، عاملين عليها discount هلا مع 30 days return guarantee.",
+  "transcript_full_english": "How many times have you tried explaining the styling you want to the hairdresser, but they didn't understand you properly, and you didn't like the end result? So after making an appointment, spending time on the road, trying to find parking, waiting for my turn, coming to explain to the hairdresser how I want my hair to look, and after half an hour of work, it doesn't turn out how I want. It's honestly so annoying. And the thing is, I'm super excited beforehand, I've already decided on my outfit and everything, and I wasted half an hour on my hair, and in the end I didn't like it. Because it kept happening to me so often, plus I'm someone who always likes to look put together, I started searching for a solution. Until I found this thermal brush. The great thing about this tool is that it's so easy to use. Literally, I can imagine whatever hairstyle I want, create it with it, and do it exactly how I want it. And by the way, it's super fast. I mean look how thick my hair is, but it takes maximum 15 minutes to finish it all. And I no longer have to wait, pay, and not like it. Now I can create whatever look I want every time from home. And look at the final result! Look at the outfit and the makeup, and this is exactly what I wanted. And if you're like me and want a look like this, you can order this brush from WavyTalk, they have a discount on it right now along with a 30-day return guarantee.",
+  "word_count": 218,
+  "speech_starts_at_s": 0.1,
+  "on_screen_text": [
+   {
+    "start_s": 73.5,
+    "end_s": 74.0,
+    "text": "CapCut | CapCut ID: 5016059173",
+    "role": "other"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 5.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator in a sleeveless knit top holding a regular pink paddle brush, brushing her dark hair while speaking directly to the camera.",
+    "action": "Creator brushes her hair and poses the relatable hook question about hairdressers failing to deliver the requested styling.",
+    "product_visible": false
+   },
+   {
+    "start_s": 5.9,
+    "end_s": 27.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the pink WavyTalk thermal brush, wrapping and rolling a thick lower strand of hair around the barrel.",
+    "action": "Creator details the hassle of going to the salon (traffic, parking, waiting, dissatisfaction) while slowly brushing and curling her hair section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 27.9,
+    "end_s": 36.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator twirls the heated brush through her hair strand, releasing a defined smooth curl.",
+    "action": "Creator explains how she actively searched for a better solution until discovering this thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 36.3,
+    "end_s": 53.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator demonstrates wrapping another section around the brush barrel, showing how easy and quick the tool works.",
+    "action": "Creator explains how simple it is to achieve exactly what she imagines, noting it takes a maximum of 15 minutes for her thick hair.",
+    "product_visible": true
+   },
+   {
+    "start_s": 53.2,
+    "end_s": 59.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator gently releases a curled strand from the heated brush, revealing bouncy volume.",
+    "action": "Creator emphasizes that she no longer has to wait or pay for disappointing salon visits when she can do it from home.",
+    "product_visible": true
+   },
+   {
+    "start_s": 59.9,
+    "end_s": 62.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator with full voluminous blowout style runs her fingers through her bouncy hair.",
+    "action": "Creator presents the finished hairstyle, shaking and framing her voluminous curled hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 62.5,
+    "end_s": 65.0,
+    "shot_type": "full body",
+    "visual": "Creator stands further back showing her complete outfit (sleeveless top and dark jeans) and matching blowout hairstyle.",
+    "action": "Creator poses and turns slightly to show the full look.",
+    "product_visible": false
+   },
+   {
+    "start_s": 65.0,
+    "end_s": 73.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator holds the pink WavyTalk thermal brush up next to her face while pointing at it and addressing the audience.",
+    "action": "Creator delivers the call to action, telling viewers to order the brush from WavyTalk with the discount and 30-day guarantee.",
+    "product_visible": true
+   },
+   {
+    "start_s": 73.5,
+    "end_s": 74.0,
+    "shot_type": "graphic",
+    "visual": "Black CapCut outro screen with CapCut logo and template ID.",
+    "action": "Video ends on standard CapCut animation.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator brushing her long dark hair with a regular paddle brush while looking directly into the camera.",
+   "visual_0_3s": "Creator speaks animatedly into camera while brushing her hair with a flat paddle brush.",
+   "spoken_0_3s": "كم مرة جربتي تشرحي للهيردريسر الـ styling اللي بدك ياه",
+   "text_0_3s": "",
+   "hook_type": "question",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Calling out the universal relatable frustration of hairdressers never giving you the hairstyle you asked for."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Relatable problem hook: Hairdresser fails to understand requested hairstyle.",
+    "Agitation of pain point: Time lost in traffic, parking, waiting, and paying only to hate the result.",
+    "Discovery: Creator searched for a better DIY solution and found WavyTalk thermal brush.",
+    "Product demo & features: Tool is intuitive, allows full control, and takes under 15 minutes.",
+    "Final transformation reveal: Bouncy blowout matched with outfit and makeup.",
+    "Call to action: Discount and 30-day money-back guarantee mentioned."
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Achieve exact desired blowout at home without hairdresser miscommunication",
+    "Styles full head of thick hair in maximum 15 minutes",
+    "Comes with active discount and 30-day return guarantee"
+   ],
+   "pain_points": [
+    "Hairdressers failing to understand or execute requested styling",
+    "Wasting time traveling, finding parking, and waiting at salons",
+    "Paying salon prices for styling you end up disliking",
+    "Ruining planned outfits and events with bad hair"
+   ],
+   "objections_handled": [
+    "Too difficult to style hair yourself: tool is exceptionally easy to control",
+    "Takes too long with thick hair: completed in max 15 minutes",
+    "Risk of buying online: backed by a 30-day return guarantee"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional salon hairdresser appointments"
+  },
+  "product": {
+   "products_shown": [
+    "Blowout Boost"
+   ],
+   "first_seen_s": 5.9,
+   "first_used_on_hair_s": 6.2,
+   "final_result_shown_s": 60.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Discount currently available with a 30-day return guarantee",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Discount available now ('عاملين عليها discount هلا')",
+   "cta_spoken": "فيكي تطلبي هل brush من عند WavyTalk، عاملين عليها discount هلا مع 30 days return guarantee.",
+   "cta_on_screen": "",
+   "cta_at_s": 68.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long, thick dark brown/black straight hair, upper half clipped up",
+   "hair_after": "Voluminous, bouncy salon-style blowout with curled ends",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, conversational, animated, confident"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "No background music; raw natural direct speech with room acoustic.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 4,
+   "avg_shot_length_s": 14.8,
+   "pacing": "medium",
+   "effects": [
+    "Jump cuts between continuous styling demonstration and final full-body reveal"
+   ],
+   "ending": "CapCut outro screen"
+  },
+  "notes": "The video is natural organic-style UGC addressing the common pain point among Lebanese women regarding salon appointments and blowouts. Product shown is WavyTalk Blowout Boost (pink thermal round styling brush)."
+ }
+}

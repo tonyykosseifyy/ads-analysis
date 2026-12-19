@@ -1,0 +1,475 @@
+{
+ "media_key": "v_1149749901111509",
+ "analyzed_at": "2026-12-19T09:30:00+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "c479c858ad831289017deae1ab2488cf77eb2448e016d8724018025f84ae9a1b",
+ "source": {
+  "kind": "video",
+  "id": "1149749901111509",
+  "video_id": "1149749901111509",
+  "length_s": 75.3,
+  "permalink": "/reel/1149749901111509/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 74.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator demos the WavyTalk Blowout Boost thermal brush while pitching it as the must-have Christmas gift for voluminous holiday hair.",
+  "full_description": "A young female creator in a beige knit and faux-fur trim top addresses the camera, opening with a hook telling viewers to send the video to whoever is buying them a Christmas gift. She sections and styles her dark hair using the pink WavyTalk Blowout Boost thermal brush, highlighting its ceramic plates, dual heaters for single-pass styling, and 5 heat settings that prevent heat damage. Throughout the tutorial, she demonstrates how fast and easy it is to achieve salon-style volume and curled ends in 10 minutes, reveals her finished bouncy blowout, and closes with a call to action mentioning WavyTalk's holiday website sale.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 70,
+    "en": 30,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.9,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Send this video to whoever is getting you a gift this Christmas.",
+    "text_english": "Send this video to whoever is getting you a gift this Christmas."
+   },
+   {
+    "start_s": 2.9,
+    "end_s": 7.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "So ما حدا منا بحب يطلع من البيت بلا ما شعره يكون special, especially هلا during Christmas",
+    "text_english": "So none of us likes leaving the house without their hair looking special, especially now during Christmas"
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 9.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "لأنه عنا كتير events وضهرات.",
+    "text_english": "because we have so many events and outings."
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 15.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "أكيد ما حدا منا بده يقفشي، و no way نكون بالـ mood نروح حيالله محل إذا شعرنا منه ready.",
+    "text_english": "Surely none of us wants to skip anything, and there's no way we're in the mood to go anywhere if our hair isn't ready."
+   },
+   {
+    "start_s": 15.0,
+    "end_s": 22.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ومش إنه حيالله شي ready يعني، بده يكون شي wow، بده يكون مع volume, blowout، شي عنجد out of the box.",
+    "text_english": "And not just any kind of ready—it has to be something wow, with volume, a blowout, something truly out of the box."
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 28.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "So كرمال هيك بستعمل Blowout Boost من WavyTalk، وعنجد guys, it's the best in the market.",
+    "text_english": "So that's why I use Blowout Boost from WavyTalk, and honestly guys, it's the best in the market."
+   },
+   {
+    "start_s": 28.1,
+    "end_s": 32.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Literally إلي سنة بستعمله, it's my first choice when it comes to styling.",
+    "text_english": "Literally I've been using it for a year, it's my first choice when it comes to styling."
+   },
+   {
+    "start_s": 32.2,
+    "end_s": 35.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "As you can see guys, it's so easy to use.",
+    "text_english": "As you can see guys, it's so easy to use."
+   },
+   {
+    "start_s": 35.8,
+    "end_s": 41.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بخلص شعري literally بس بـ ten minutes لأنه فيه ceramic plate و two heaters",
+    "text_english": "I finish my hair literally in just ten minutes because it has a ceramic plate and two heaters"
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 45.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "بيعطوا even heat so ما بحتاج إلا pass وحدة على كل خصلة.",
+    "text_english": "giving even heat, so I only need one single pass on each strand."
+   },
+   {
+    "start_s": 45.4,
+    "end_s": 49.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وأنا كنت خاف حط heat على شعري كل ما يكون عندي شي، بس الحلو بـ this tool",
+    "text_english": "And I used to be afraid to apply heat to my hair whenever I had an event, but the great thing about this tool"
+   },
+   {
+    "start_s": 49.3,
+    "end_s": 53.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "إنه فيه five heat settings, so فيي نقي الحرارة اللي بتناسب شعري على القد.",
+    "text_english": "is that it has five heat settings, so I can choose the exact temperature that suits my hair."
+   },
+   {
+    "start_s": 53.8,
+    "end_s": 58.7,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وفيي قلكم guys عنجد إنه ولا مرة حسيت شعري احترق أو صار damage من ورا هيدا الـ tool.",
+    "text_english": "And I can honestly tell you guys that I never once felt my hair burned or got damaged from this tool."
+   },
+   {
+    "start_s": 58.7,
+    "end_s": 62.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هلا عم نعمل الـ final touches، وبحس صرت guys ready.",
+    "text_english": "Now we're doing the final touches, and I feel like, guys, I'm ready."
+   },
+   {
+    "start_s": 62.4,
+    "end_s": 66.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "I think كل بنت بتستحق يكون عندها هيك tool بـ 2024.",
+    "text_english": "I think every girl deserves to have a tool like this in 2024."
+   },
+   {
+    "start_s": 66.0,
+    "end_s": 70.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "By the way WavyTalk عاملين sale during Christmas على الـ website تبعهم, so go check it out.",
+    "text_english": "By the way, WavyTalk is running a sale during Christmas on their website, so go check it out."
+   },
+   {
+    "start_s": 70.0,
+    "end_s": 73.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ولحقي حالك وبعتيله الفيديو قبل ما يكون جابلك غير gift.",
+    "text_english": "And hurry up and send him the video before he gets you another gift."
+   },
+   {
+    "start_s": 73.1,
+    "end_s": 74.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Bye and Merry Christmas!",
+    "text_english": "Bye and Merry Christmas!"
+   }
+  ],
+  "transcript_full_original": "Send this video to whoever is getting you a gift this Christmas. So ما حدا منا بحب يطلع من البيت بلا ما شعره يكون special, especially هلا during Christmas لأنه عنا كتير events وضهرات. أكيد ما حدا منا بده يقفشي، و no way نكون بالـ mood نروح حيالله محل إذا شعرنا منه ready. ومش إنه حيالله شي ready يعني، بده يكون شي wow، بده يكون مع volume, blowout، شي عنجد out of the box. So كرمال هيك بستعمل Blowout Boost من WavyTalk، وعنجد guys, it's the best in the market. Literally إلي سنة بستعمله, it's my first choice when it comes to styling. As you can see guys, it's so easy to use. بخلص شعري literally بس بـ ten minutes لأنه فيه ceramic plate و two heaters بيعطوا even heat so ما بحتاج إلا pass وحدة على كل خصلة. وأنا كنت خاف حط heat على شعري كل ما يكون عندي شي، بس الحلو بـ this tool إنه فيه five heat settings, so فيي نقي الحرارة اللي بتناسب شعري على القد. وفيي قلكم guys عنجد إنه ولا مرة حسيت شعري احترق أو صار damage من ورا هيدا الـ tool. هلا عم نعمل الـ final touches، وبحس صرت guys ready. I think كل بنت بتستحق يكون عندها هيك tool بـ 2024. By the way WavyTalk عاملين sale during Christmas على الـ website تبعهم, so go check it out. ولحقي حالك وبعتيله الفيديو قبل ما يكون جابلك غير gift. Bye and Merry Christmas!",
+  "transcript_full_english": "Send this video to whoever is getting you a gift this Christmas. So none of us likes leaving the house without their hair looking special, especially now during Christmas because we have so many events and outings. Surely none of us wants to skip anything, and there's no way we're in the mood to go anywhere if our hair isn't ready. And not just any kind of ready—it has to be something wow, with volume, a blowout, something truly out of the box. So that's why I use Blowout Boost from WavyTalk, and honestly guys, it's the best in the market. Literally I've been using it for a year, it's my first choice when it comes to styling. As you can see guys, it's so easy to use. I finish my hair literally in just ten minutes because it has a ceramic plate and two heaters giving even heat, so I only need one single pass on each strand. And I used to be afraid to apply heat to my hair whenever I had an event, but the great thing about this tool is that it has five heat settings, so I can choose the exact temperature that suits my hair. And I can honestly tell you guys that I never once felt my hair burned or got damaged from this tool. Now we're doing the final touches, and I feel like, guys, I'm ready. I think every girl deserves to have a tool like this in 2024. By the way, WavyTalk is running a sale during Christmas on their website, so go check it out. And hurry up and send him the video before he gets you another gift. Bye and Merry Christmas!",
+  "word_count": 219,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.8,
+    "text": "SEND THIS VIDEO TO WHOEVER IS GETTING YOU A GIFT THIS CHRISTMAS",
+    "role": "hook"
+   },
+   {
+    "start_s": 2.9,
+    "end_s": 7.3,
+    "text": "SO ما حدا منا بحب يطلع من البيت بلا ما شعره يكون SPECIAL ESPECIALLY هلا DURING CHRISTMAS",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 9.8,
+    "text": "لأنه عنا كتير EVENTS وضهرات",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 12.0,
+    "text": "أكيد ما حدا منا بده يقفشي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.1,
+    "end_s": 14.9,
+    "text": "ونو واي نكون بال MOOD نروح حيالله محل إذا شعرنا منه READY",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 15.0,
+    "end_s": 22.3,
+    "text": "ومش إنه حيالله شي READY يعني بده يكون شي WOW بده يكون مع VOLUME BLOWOUT شي عنجد OUT OF THE BOX",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 28.0,
+    "text": "SO كرمال هيك بستعمل BLOWOUT BOOST من WAVYTALK وعنجد GUYS IT'S THE BEST IN THE MARKET",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 28.1,
+    "end_s": 32.1,
+    "text": "LITERALLY إلي سنة بستعمله IT'S MY FIRST CHOICE WHEN IT COMES TO STYLING",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 32.2,
+    "end_s": 35.7,
+    "text": "AS YOU CAN SEE GUYS IT'S SO EASY TO USE",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 35.8,
+    "end_s": 41.4,
+    "text": "بخلص شعري LITERALLY بس بـ 10 MINUTES لأنه فيه CERAMIC PLATE و 2 HEATERS",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 45.3,
+    "text": "بيعطوا EVEN HEAT SO ما بحتاج إلا PASS وحدة على كل خصلة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 45.4,
+    "end_s": 49.2,
+    "text": "وأنا كنت خاف حط HEAT على شعري كل ما يكون عندي شي بس الحلو بـ THIS TOOL",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 49.3,
+    "end_s": 53.7,
+    "text": "إنه فيه 5 HEAT SETTINGS SO فيي نقي الحرارة اللي بتناسب شعري على القد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 53.8,
+    "end_s": 58.6,
+    "text": "وفيي قلكم GUYS عنجد إنه ولا مرة حسيت شعري احترق أو صار DAMAGE من ورا هيدا الـ TOOL",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 58.7,
+    "end_s": 62.3,
+    "text": "هلا عم نعمل الـ FINAL TOUCHES وبحس صرت GUYS READY",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 62.4,
+    "end_s": 65.9,
+    "text": "I THINK كل بنت بتستحق يكون عندها هيك TOOL بـ 2024",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 66.0,
+    "end_s": 69.9,
+    "text": "BY THE WAY WAVYTALK عاملين SALE DURING CHRISTMAS على الـ WEBSITE تبعهم SO GO CHECK IT OUT",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 70.0,
+    "end_s": 73.0,
+    "text": "ولحقي حالك وبعتيله الفيديو قبل ما يكون جابلك غير GIFT",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 73.1,
+    "end_s": 74.8,
+    "text": "BYE AND MERRY CHRISTMAS",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.9,
+    "shot_type": "medium close-up selfie",
+    "visual": "Female creator facing camera directly with front hair section pinned back, pointing down at camera.",
+    "action": "Creator delivers the hook telling viewers to forward the video to whoever is buying them a Christmas gift.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.9,
+    "end_s": 22.4,
+    "shot_type": "medium close-up",
+    "visual": "Creator wrapping a strand of dark hair around the pink WavyTalk thermal brush and holding it.",
+    "action": "She begins styling while talking about holiday outings and the need for a stunning blowout.",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 24.8,
+    "shot_type": "close-up product showcase",
+    "visual": "Close-up of the pink WavyTalk Blowout Boost brush head, digital temperature display, and blue light indicator.",
+    "action": "Creator shows the brand name and digital display on the handle.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.8,
+    "end_s": 35.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator brushing through hair sections, curling the ends with the heated brush, then releasing smooth waves.",
+    "action": "She demonstrates how effortlessly and smoothly the brush glides through hair strands.",
+    "product_visible": true
+   },
+   {
+    "start_s": 35.8,
+    "end_s": 41.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator rolling hair around the thermal brush barrel while explaining the ceramic plate and dual heaters.",
+    "action": "She holds the barrel in place and points out the fast 10-minute full hair styling.",
+    "product_visible": true
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 58.7,
+    "shot_type": "medium close-up",
+    "visual": "Creator continuing to curl middle and upper hair sections while explaining the 5 heat settings.",
+    "action": "She explains heat protection, custom temperature selection, and zero damage.",
+    "product_visible": true
+   },
+   {
+    "start_s": 58.7,
+    "end_s": 61.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling her front bang / fringe section, rolling the brush outward for face-framing volume.",
+    "action": "She completes the final touches on her front curtain bangs.",
+    "product_visible": true
+   },
+   {
+    "start_s": 61.5,
+    "end_s": 65.9,
+    "shot_type": "medium close-up",
+    "visual": "Creator reveals her fully styled bouncy voluminous hair and holds up the pink Blowout Boost next to her face.",
+    "action": "She smiles showing off the bouncy curls and frames the tool beside her face.",
+    "product_visible": true
+   },
+   {
+    "start_s": 65.9,
+    "end_s": 74.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the WavyTalk tool, gesturing and delivering the CTA about the Christmas website sale.",
+    "action": "She urges viewers to hurry and send the hint before getting an unwanted gift, then waves goodbye.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera directly with her hair partially up, pointing downward with both hands.",
+   "visual_0_3s": "Creator talking directly to camera with engaging facial expressions and pointing gestures.",
+   "spoken_0_3s": "Send this video to whoever is getting you a gift this Christmas.",
+   "text_0_3s": "SEND THIS VIDEO TO WHOEVER IS GETTING YOU A GIFT THIS CHRISTMAS",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "offer_or_price",
+   "pattern_interrupt": "Direct callout to forward the video to gift-givers as a holiday wishlist hint."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Relatable holiday gift hint hook ('send this to whoever is getting you a gift')",
+    "Problem context: holiday party season demands ready, high-volume hair",
+    "Product introduction: WavyTalk Blowout Boost as her daily go-to styling tool",
+    "Live demonstration of curling and smoothing passes",
+    "Feature & benefit deep dive: ceramic plate, 2 heaters for single-pass styling in 10 minutes",
+    "Handling heat damage objection: 5 custom heat settings protect hair completely",
+    "Final reveal: bouncy salon-grade volume and curtain bangs",
+    "Call to action: Christmas holiday sale on the website"
+   ],
+   "main_angle": "gift_or_occasion",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "saves_time",
+    "less_heat_damage",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Styles entire hair in just 10 minutes",
+    "Ceramic plate and 2 heaters provide even heat requiring only one pass per strand",
+    "5 heat settings let you choose the exact safe temperature for your hair",
+    "Leaves hair with zero burns or heat damage",
+    "Creates salon-level volume and bounce at home"
+   ],
+   "pain_points": [
+    "Skipping events or not feeling in the mood because hair isn't styled",
+    "Fear of damaging or burning hair with frequent heat styling during the holidays",
+    "Slow, tedious styling routines before busy holiday gatherings"
+   ],
+   "objections_handled": [
+    "Heat damage / burned hair: solved by 5 adjustable temperature settings and even ceramic heating",
+    "Time-consuming: only takes 10 minutes and one pass per section",
+    "Difficulty of use: creator repeatedly shows how effortless single-hand curling is"
+   ],
+   "social_proof": [
+    "Creator states she has personally used it for a full year and it remains her #1 styling tool"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 2.9,
+   "first_used_on_hair_s": 2.9,
+   "final_result_shown_s": 61.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Christmas sale on the official WavyTalk website",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Hurry and send the video before they buy you another gift during the Christmas sale",
+   "cta_spoken": "Go check it out, ولحقي حالك وبعتيله الفيديو قبل ما يكون جابلك غير gift",
+   "cta_on_screen": "",
+   "cta_at_s": 66.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Dark brown/black long hair pinned up in sections, natural texture",
+   "hair_after": "Polished, voluminous blowout with inward bouncy curls and face-framing curtain bangs",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, warm, relatable holiday bestie vibe"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Soft, upbeat acoustic/holiday background instrumental playing underneath the creator's voice",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 13,
+   "avg_shot_length_s": 5.75,
+   "pacing": "medium",
+   "effects": [
+    "burned-in animated word-by-word subtitles",
+    "jump cuts between hair styling sections"
+   ],
+   "ending": "Creator waves at the camera smiling, holding the pink styling tool beside her styled hair and saying 'Bye and Merry Christmas!'"
+  },
+  "notes": "Targeted at Lebanese women looking for holiday styling solutions or gifting ideas. Features smooth code-switching between Lebanese Arabic and English, typical of Beirut/Lebanese UGC creators."
+ }
+}

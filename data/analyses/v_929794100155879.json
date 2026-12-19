@@ -1,0 +1,319 @@
+{
+ "media_key": "v_929794100155879",
+ "analyzed_at": "2026-12-19T09:29:47+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "f6e7fd39429889b34c14ac755e3c08287d8f45530ac52b2d896f56fdc29f1796",
+ "source": {
+  "kind": "video",
+  "id": "929794100155879",
+  "video_id": "929794100155879",
+  "length_s": 55.466,
+  "permalink": "/reel/929794100155879/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 55.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator pitches WavyTalk hair tools, highlighting the Blowout Boost as the ideal Christmas gift for moms with holiday discounts.",
+  "full_description": "A talking-head UGC ad where a Lebanese female creator speaks directly to camera, advising viewers on choosing the perfect Christmas gift for their mother. She recommends WavyTalk hair tools as practical daily essentials, highlighting social proof (5M+ customers worldwide and 3,000+ in Lebanon), hair safety, and ease of use. She presents the best-selling Blowout Boost thermal brush, mentions 24/7 customer support assistance, flexible exchange/refund policies, and ends with a holiday promotion of up to 35% off and bundles.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 85,
+    "en": 15,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "عبالك تجيب Christmas gift لأمك؟ خلي يكون شي تستفيد منه كل يوم وتنبسط فيه.",
+    "text_english": "Do you want to get a Christmas gift for your mom? Let it be something she uses every day and enjoys."
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 9.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "gift لشعرها هي gift تستعمله كل يوم، وعلى الأكيد شي هي عايزته كتير بس عم بتأجل فيه.",
+    "text_english": "A gift for her hair is a gift she'll use every day, and definitely something she really needs but keeps postponing."
+   },
+   {
+    "start_s": 9.4,
+    "end_s": 13.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Wavytalk عندهم كل الـ hair tools يلي حيالله بنت بتتمناها.",
+    "text_english": "WavyTalk has all the hair tools that any girl wishes for."
+   },
+   {
+    "start_s": 13.1,
+    "end_s": 17.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "صاروا بايعين لأكتر من 5 million people worldwide و 3000 بنت بلبنان وثقوا فينا.",
+    "text_english": "They have sold to more than 5 million people worldwide, and 3,000 girls in Lebanon trusted us."
+   },
+   {
+    "start_s": 17.8,
+    "end_s": 22.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "ومش بس هيك، هنّي أكتر hair tools بيخلوا الـ styling يكون هيّن وسريع على حيالله بنت.",
+    "text_english": "And not only that, they are the hair tools that make styling the easiest and fastest for any girl."
+   },
+   {
+    "start_s": 22.3,
+    "end_s": 26.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وبيستعملوا advanced technology لتتأكد إنو ما حياذولها شعرها.",
+    "text_english": "And they use advanced technology to make sure they won't damage her hair."
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 29.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وإذا ضايع شو تجبلها، هيدا الـ Blowout Boost our best seller.",
+    "text_english": "And if you're confused about what to get her, this is the Blowout Boost, our best seller."
+   },
+   {
+    "start_s": 29.1,
+    "end_s": 31.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "الحلو فيه إنه بيمشي على all hair types.",
+    "text_english": "The great thing about it is that it works on all hair types."
+   },
+   {
+    "start_s": 31.6,
+    "end_s": 39.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وإذا عبالك تكون أكتر picky، our customer support team is available 24/7 during كل الكريسماس كرمال تكون عم تنقيلها the perfect gift for her.",
+    "text_english": "And if you want to be more picky, our customer support team is available 24/7 all through Christmas so you can pick the perfect gift for her."
+   },
+   {
+    "start_s": 39.8,
+    "end_s": 45.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "وحتى إذا ما حبت الـ tool، فيها تكون عم تبدله بحيالله tool تاني أو حتى تعمل a full refund.",
+    "text_english": "And even if she doesn't like the tool, she can exchange it for any other tool or even get a full refund."
+   },
+   {
+    "start_s": 45.4,
+    "end_s": 50.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "و by the way Wavytalk عاملين up to 35% off وفي كتير bundles على كريسماس.",
+    "text_english": "And by the way, WavyTalk is offering up to 35% off, and there are many bundles for Christmas."
+   },
+   {
+    "start_s": 50.4,
+    "end_s": 53.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Basically عم تاخد more value you're paying less.",
+    "text_english": "Basically, you are getting more value and paying less."
+   },
+   {
+    "start_s": 53.2,
+    "end_s": 55.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "So get yours now قبل ما يروح الـ offer.",
+    "text_english": "So get yours now before the offer is gone."
+   }
+  ],
+  "transcript_full_original": "عبالك تجيب Christmas gift لأمك؟ خلي يكون شي تستفيد منه كل يوم وتنبسط فيه. gift لشعرها هي gift تستعمله كل يوم، وعلى الأكيد شي هي عايزته كتير بس عم بتأجل فيه. Wavytalk عندهم كل الـ hair tools يلي حيالله بنت بتتمناها. صاروا بايعين لأكتر من 5 million people worldwide و 3000 بنت بلبنان وثقوا فينا. ومش بس هيك، هنّي أكتر hair tools بيخلوا الـ styling يكون هيّن وسريع على حيالله بنت. وبيستعملوا advanced technology لتتأكد إنو ما حياذولها شعرها. وإذا ضايع شو تجبلها، هيدا الـ Blowout Boost our best seller. الحلو فيه إنه بيمشي على all hair types. وإذا عبالك تكون أكتر picky، our customer support team is available 24/7 during كل الكريسماس كرمال تكون عم تنقيلها the perfect gift for her. وحتى إذا ما حبت الـ tool، فيها تكون عم تبدله بحيالله tool تاني أو حتى تعمل a full refund. و by the way Wavytalk عاملين up to 35% off وفي كتير bundles على كريسماس. Basically عم تاخد more value you're paying less. So get yours now قبل ما يروح الـ offer.",
+  "transcript_full_english": "Do you want to get a Christmas gift for your mom? Let it be something she uses every day and enjoys. A gift for her hair is a gift she'll use every day, and definitely something she really needs but keeps postponing. WavyTalk has all the hair tools that any girl wishes for. They have sold to more than 5 million people worldwide, and 3,000 girls in Lebanon trusted us. And not only that, they are the hair tools that make styling the easiest and fastest for any girl. And they use advanced technology to make sure they won't damage her hair. And if you're confused about what to get her, this is the Blowout Boost, our best seller. The great thing about it is that it works on all hair types. And if you want to be more picky, our customer support team is available 24/7 all through Christmas so you can pick the perfect gift for her. And even if she doesn't like the tool, she can exchange it for any other tool or even get a full refund. And by the way, WavyTalk is offering up to 35% off, and there are many bundles for Christmas. Basically, you are getting more value and paying less. So get yours now before the offer is gone.",
+  "word_count": 178,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 13.2,
+    "end_s": 15.1,
+    "text": "5M+ customers worldwide",
+    "role": "benefit"
+   },
+   {
+    "start_s": 15.2,
+    "end_s": 17.5,
+    "text": "3,000+ customers in Lebanon",
+    "role": "benefit"
+   },
+   {
+    "start_s": 34.8,
+    "end_s": 37.2,
+    "text": "24/7 customer support",
+    "role": "benefit"
+   },
+   {
+    "start_s": 46.5,
+    "end_s": 48.8,
+    "text": "Up to 35% off",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 9.4,
+    "shot_type": "medium close-up",
+    "visual": "A young brunette woman with styled blowout hair speaks directly to camera in an apartment hallway/room.",
+    "action": "She gestures with her hands while explaining why a hair tool is the best practical Christmas gift for a mother.",
+    "product_visible": false
+   },
+   {
+    "start_s": 9.4,
+    "end_s": 13.0,
+    "shot_type": "medium close-up",
+    "visual": "The creator continues speaking while multiple WavyTalk hair tools float as graphical cutouts around her head and shoulders.",
+    "action": "Five different pink WavyTalk styling tools animate into the frame surrounding the creator.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.0,
+    "end_s": 26.2,
+    "shot_type": "medium close-up",
+    "visual": "The creator speaks to the camera with text callouts appearing on screen.",
+    "action": "She talks about social proof numbers and gentle heat technology while on-screen text overlays highlight customer counts.",
+    "product_visible": false
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 34.5,
+    "shot_type": "medium close-up",
+    "visual": "The creator holds up the pink WavyTalk Blowout Boost thermal round brush beside her face.",
+    "action": "She presents the physical tool to the camera, rotating and showcasing it as the brand's best seller.",
+    "product_visible": true
+   },
+   {
+    "start_s": 34.5,
+    "end_s": 55.8,
+    "shot_type": "medium close-up",
+    "visual": "The creator continues speaking with animated text overlays for customer support and discount rates.",
+    "action": "She details the return policy, Christmas bundles, and up to 35% discount, delivering a direct call to action.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Close-up of a young woman with voluminous, glossy dark blowout curls smiling at the camera.",
+   "visual_0_3s": "The creator directly addresses the camera with expressive hand gestures and fully styled blowout hair.",
+   "spoken_0_3s": "عبالك تجيب Christmas gift لأمك؟ خلي يكون شي تستفيد منه كل يوم وتنبسط فيه.",
+   "text_0_3s": "",
+   "hook_type": "question",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Direct question addressing holiday shoppers looking for a gift for their mother."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Hook questioning what Christmas gift to get mom",
+    "Positioning hair tools as practical daily gifts women postpone buying for themselves",
+    "Brand introduction and global + local social proof stats",
+    "Product recommendation (Blowout Boost best seller for all hair types)",
+    "Risk reversal with 24/7 customer support, free exchanges, and full refunds",
+    "Holiday offer announcement (up to 35% off and bundles) with urgency CTA"
+   ],
+   "main_angle": "gift_or_occasion",
+   "secondary_angles": [
+    "social_proof_popularity",
+    "offer_discount_urgency",
+    "less_heat_damage",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "5M+ customers worldwide and 3,000+ customers in Lebanon",
+    "Easiest and fastest styling tools for any girl",
+    "Uses advanced technology that won't damage hair",
+    "Blowout Boost works on all hair types",
+    "24/7 customer support available throughout Christmas",
+    "Full refund or exchange if the recipient doesn't like it",
+    "Up to 35% off and holiday bundles"
+   ],
+   "pain_points": [
+    "Mothers postponing buying styling tools for themselves",
+    "Confusion over what gift to pick for Christmas",
+    "Fear of choosing the wrong tool or hair damage",
+    "Complicated or slow hair styling routines"
+   ],
+   "objections_handled": [
+    "What if she doesn't like it? (Can exchange for another tool or get a full refund)",
+    "What if it doesn't match her hair type? (Blowout Boost works on all hair types)",
+    "Will it damage her hair? (Uses advanced technology designed not to harm hair)",
+    "What if I don't know what to choose? (Customer support is available 24/7 to assist)"
+   ],
+   "social_proof": [
+    "5M+ customers worldwide",
+    "3,000+ customers in Lebanon"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "Blowout Boost",
+    "Power Wave",
+    "Turblow Pro",
+    "Steamline Pro",
+    "Thermal straightening brush"
+   ],
+   "first_seen_s": 9.5,
+   "first_used_on_hair_s": -1.0,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "none",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "Up to 35% off and special Christmas bundles",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "Before the offer expires ('قبل ما يروح الـ offer')",
+   "cta_spoken": "So get yours now قبل ما يروح الـ offer.",
+   "cta_on_screen": "",
+   "cta_at_s": 53.2
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Already styled, long dark brown/black voluminous blowout curls",
+   "hair_after": "Already styled, long dark brown/black voluminous blowout curls",
+   "setting": "indoor_living_room",
+   "faces_camera": true,
+   "energy_tone": "warm, conversational, reassuring, enthusiastic"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "None, natural spoken voice only.",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 6.98,
+   "pacing": "medium",
+   "effects": [
+    "Floating graphic cutouts of hair tools",
+    "Clean bold typography pop-ups for stats and offers"
+   ],
+   "ending": "Direct to camera CTA with creator smiling at the viewer."
+  },
+  "notes": "Video contains no live demonstration of styling; the creator acts as an advisor for Christmas gift shoppers, relying on her own finished hair look, tool showcase, and risk-reversal guarantees (exchanges and refunds) to convert buyers."
+ }
+}
