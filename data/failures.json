@@ -19,6 +19,11 @@
   "last_at": "2026-11-28T11:52:40+00:00",
   "reason": "Instagram fallback 18136788616708011 failed (400 Unsupported get request. Object with ID '18136788616708011' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api); video errors: "
  },
+ "ig_18137361772685960": {
+  "attempts": 1,
+  "last_at": "2026-12-20T09:35:58+00:00",
+  "reason": "Instagram fallback 18137361772685960 failed (400 Unsupported get request. Object with ID '18137361772685960' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api); video errors: "
+ },
  "ig_18145669990714467": {
   "attempts": 3,
   "last_at": "2026-12-05T12:18:01+00:00",
