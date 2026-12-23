@@ -1,0 +1,314 @@
+{
+ "media_key": "v_1647930313289916",
+ "analyzed_at": "2026-12-23T10:31:01+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "65f59d65214e065a0b1e965f8ee24207bfe477f7c915f2f4b1b4cbe31feb3331",
+ "source": {
+  "kind": "video",
+  "id": "1647930313289916",
+  "video_id": "1647930313289916",
+  "length_s": 23.6,
+  "permalink": "/reel/1647930313289916/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 23.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "In a hair salon, a young woman asks hairdresser Sami how to style bangs with the WavyTalk Blowout Boost, and he demonstrates the technique.",
+  "full_description": "The video starts inside a modern hair salon where a young brunette woman is sitting in a styling chair holding the pink WavyTalk Blowout Boost thermal brush while her hairdresser, Sami, stands behind her. She asks him how to style her front bangs. Sami takes the heated round brush, wraps her fringe section around it, rolls it upward, and pulls it through smoothly, creating voluminous, swept bangs. She marvels at the result ('Wow! Shou hilween!') as he touches up the sides with his fingers. She then faces the camera, holding up the Blowout Boost tool, praising how amazing it is and emphasizing that anyone can easily achieve these salon results at home by themselves.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 85,
+    "en": 15,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "طب سامي هلق كيف بعمل الـ bangs هيك؟",
+    "text_english": "So Sami, now how do I do the bangs like this?"
+   },
+   {
+    "start_s": 2.5,
+    "end_s": 4.5,
+    "speaker": "second person",
+    "language": "mixed",
+    "text_original": "Bangs? تعي لقلك كيف تعملي الـ bangs.",
+    "text_english": "Bangs? Let me show you how to do the bangs."
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 9.5,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "بتنزلي فيها هيك...",
+    "text_english": "You glide down like this..."
+   },
+   {
+    "start_s": 10.0,
+    "end_s": 11.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Wow! شو حلوين!",
+    "text_english": "Wow! How pretty!"
+   },
+   {
+    "start_s": 11.5,
+    "end_s": 14.5,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "بترجعي بتسحبي فيها هيك شوي صغيرة.",
+    "text_english": "Then you pull it out just a little bit like this."
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 16.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "كتير حلوين!",
+    "text_english": "So pretty!"
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 23.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys عن جد، هيدا الـ tool، الـ WavyTalk Blowout Boost بيعقد! وبتعملوه لحالكن بكتير سهولة.",
+    "text_english": "Guys seriously, this tool, the WavyTalk Blowout Boost is incredible! And you can do it by yourselves so easily."
+   }
+  ],
+  "transcript_full_original": "طب سامي هلق كيف بعمل الـ bangs هيك؟ Bangs? تعي لقلك كيف تعملي الـ bangs. بتنزلي فيها هيك... Wow! شو حلوين! بترجعي بتسحبي فيها هيك شوي صغيرة. كتير حلوين! Guys عن جد، هيدا الـ tool، الـ WavyTalk Blowout Boost بيعقد! وبتعملوه لحالكن بكتير سهولة.",
+  "transcript_full_english": "So Sami, now how do I do the bangs like this? Bangs? Let me show you how to do the bangs. You glide down like this... Wow! How pretty! Then you pull it out just a little bit like this. So pretty! Guys seriously, this tool, the WavyTalk Blowout Boost is incredible! And you can do it by yourselves so easily.",
+  "word_count": 39,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "طب سامي هلق كيف",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 2.2,
+    "text": "بعمل الـ bangs",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 3.0,
+    "text": "الـ bangs هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 4.5,
+    "text": "بتعملي الـ bangs",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 7.0,
+    "text": "بتنزلي فيها هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 10.0,
+    "end_s": 12.0,
+    "text": "wow! شو حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 13.0,
+    "text": "بترجعي بتسحبي فيها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.0,
+    "end_s": 14.5,
+    "text": "هيك شوي زغيرة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.8,
+    "end_s": 16.5,
+    "text": "كتير حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 18.0,
+    "text": "guys عن جد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.0,
+    "end_s": 19.5,
+    "text": "هيدا الـ tool",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 19.5,
+    "end_s": 21.0,
+    "text": "الـ WavyTalk Blowout Boost",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 22.0,
+    "text": "بيعقد!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.0,
+    "end_s": 23.8,
+    "text": "وبتعملوه لحالكن بكتير سهولة",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.0,
+    "shot_type": "medium shot",
+    "visual": "A young woman sits in a salon chair holding her bangs and the pink WavyTalk Blowout Boost brush, speaking to hairdresser Sami standing behind her.",
+    "action": "She asks him how to style bangs; Sami takes the tool from her hand to demonstrate.",
+    "product_visible": true
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 9.8,
+    "shot_type": "medium close-up",
+    "visual": "Hairdresser Sami takes the front section of the client's hair with the WavyTalk brush.",
+    "action": "He brushes the bangs downward then rolls upward and pulls smoothly out to form volume and curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.8,
+    "end_s": 14.5,
+    "shot_type": "medium shot",
+    "visual": "Hair falls in perfectly styled curtain bangs; Sami uses the brush to touch up a small front layer on the side.",
+    "action": "The client gasps in admiration ('Wow!') as Sami refines the side section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 17.0,
+    "shot_type": "medium shot",
+    "visual": "Sami fluffs and arranges her bouncy voluminous curls with both hands.",
+    "action": "She smiles happily at the finished salon look.",
+    "product_visible": false
+   },
+   {
+    "start_s": 17.0,
+    "end_s": 23.8,
+    "shot_type": "medium close-up",
+    "visual": "The girl addresses the camera directly, holding the pink WavyTalk Blowout Boost brush in her left hand.",
+    "action": "She delivers a direct recommendation, explaining that this tool gives amazing results and is easy to use at home.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Client sitting in a salon chair holding up hair and the WavyTalk brush, asking hairdresser Sami how to style her bangs.",
+   "visual_0_3s": "Interactive conversation between a client and a male hairdresser in a salon environment.",
+   "spoken_0_3s": "طب سامي هلق كيف بعمل الـ bangs هيك؟",
+   "text_0_3s": "طب سامي هلق كيف بعمل الـ bangs",
+   "hook_type": "expert_or_hairdresser",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "A salon customer asking the professional stylist on camera how to replicate the styling technique using a retail thermal brush."
+  },
+  "structure": {
+   "format": "hairdresser_or_expert",
+   "narrative_beats": [
+    "Client asks hairstylist how to achieve bang styling with the tool",
+    "Stylist demonstrates simple downward glide and roll technique",
+    "Immediate gorgeous result shown with client's genuine reaction",
+    "Client recommendation of the tool for effortless at-home use"
+   ],
+   "main_angle": "expert_endorsement",
+   "secondary_angles": [
+    "easy_for_beginners",
+    "salon_result_at_home",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Professional salon bang styling technique made simple",
+    "Easy enough to do by yourself at home",
+    "WavyTalk Blowout Boost delivers gorgeous volume and bounce"
+   ],
+   "pain_points": [
+    "Difficulty styling bangs/fringe at home",
+    "Struggling to get professional salon blowout finish independently"
+   ],
+   "objections_handled": [
+    "Styling bangs is too difficult or complicated"
+   ],
+   "social_proof": [
+    "Hairdresser demonstration and client praise"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 4.2,
+   "final_result_shown_s": 10.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 2,
+   "talent_type": "hairdresser_expert",
+   "name_if_shown": "Sami",
+   "age_range": "20-29",
+   "hair_before": "Dark brown long hair, styled into soft curls except for bangs being retouched",
+   "hair_after": "Long dark brown hair with voluminous bouncy waves and perfectly shaped curtain bangs",
+   "setting": "salon",
+   "faces_camera": true,
+   "energy_tone": "friendly, instructional, genuine"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "No background music, natural dialogue and salon ambience",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 2,
+   "avg_shot_length_s": 7.9,
+   "pacing": "medium",
+   "effects": [
+    "burned-in subtitles"
+   ],
+   "ending": "Creator smiling at camera holding the WavyTalk Blowout Boost"
+  },
+  "notes": "The video features creator and professional hairstylist Sami in a Lebanon salon setting. It serves as strong social proof and tutorial UGC showing that the tool is professional-approved and easy to self-apply."
+ }
+}

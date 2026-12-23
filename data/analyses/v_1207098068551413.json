@@ -1,0 +1,207 @@
+{
+ "media_key": "v_1207098068551413",
+ "analyzed_at": "2026-12-23T10:31:03+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "d57a88df6af090358977e487bb7735b26038bbdafb1229f7692cef08cb51d135",
+ "source": {
+  "kind": "video",
+  "id": "1207098068551413",
+  "video_id": "1207098068551413",
+  "length_s": 50.409,
+  "permalink": "/reel/1207098068551413/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 49.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator with knee-length hair demonstrates styling bouncy blowout curls using the pink WavyTalk Blowout Boost thermal round brush over an upbeat pop song.",
+  "full_description": "A silent UGC-style demo video featuring a young creator with exceptionally long, dark brown hair in a bedroom setting. She introduces the demonstration with on-screen text claiming that one section proves why the thermal brush went viral. She proceeds to use the pink WavyTalk Blowout Boost thermal round brush on various hair sections, rolling, lifting roots, and gliding slowly down to create defined bouncy waves. Step-by-step instructions are provided via burned-in text. The video concludes with her shaking out full, voluminous, glossy blowout hair and an offer card promoting 16% off.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "text": "One section is all you need to see why this brush went viral.",
+    "role": "hook"
+   },
+   {
+    "start_s": 2.6,
+    "end_s": 44.0,
+    "text": "Lift the roots.\nGlide slowly.\nRoll the ends.",
+    "role": "benefit"
+   },
+   {
+    "start_s": 44.1,
+    "end_s": 49.8,
+    "text": "Get 16% OFF\nWavyTalk Blowout Boost\nShop now!",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.5,
+    "shot_type": "medium shot",
+    "visual": "Young woman with extremely long, thick brown hair smiling and flipping her hair in a bedroom.",
+    "action": "Touches and showcases her long hair before styling.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.6,
+    "end_s": 11.5,
+    "shot_type": "medium shot",
+    "visual": "Creator holds the pink WavyTalk Blowout Boost thermal round brush and prepares a front section of hair.",
+    "action": "Wraps a section around the heated round brush barrel, holds it, and releases a loose spiral curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 11.6,
+    "end_s": 21.8,
+    "shot_type": "medium shot",
+    "visual": "Creator takes another section on the same side and rolls it onto the heated brush.",
+    "action": "Twirls the brush down the length of hair and unravels a smooth curl, looking excitedly at the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.9,
+    "end_s": 32.0,
+    "shot_type": "medium shot",
+    "visual": "Creator moves to the opposite side of her hair.",
+    "action": "Places the brush under the roots, glides slowly down the strand, twists and releases another defined wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 32.1,
+    "end_s": 42.0,
+    "shot_type": "medium shot",
+    "visual": "Creator styles additional strands and sections on both sides.",
+    "action": "Glides the thermal brush slowly through the hair, rolling the ends inwards and displaying the glossy result.",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.1,
+    "end_s": 44.2,
+    "shot_type": "medium shot",
+    "visual": "Creator touches up the top front layer and bangs.",
+    "action": "Rolls the brush outward to add root volume and face-framing flip.",
+    "product_visible": true
+   },
+   {
+    "start_s": 44.3,
+    "end_s": 49.8,
+    "shot_type": "medium shot",
+    "visual": "Final reveal with finished voluminous, bouncy blowout waves.",
+    "action": "Creator fluffs and shakes her hair with both hands, smiling brightly at the camera.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator smiling with very long flowing hair in front of a bed with text overlay reading 'One section is all you need to see why this brush went viral.'",
+   "visual_0_3s": "Creator fluffs her long hair and presents the WavyTalk thermal brush ready for styling.",
+   "spoken_0_3s": "",
+   "text_0_3s": "One section is all you need to see why this brush went viral.",
+   "hook_type": "curiosity_gap",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Promising immediate proof on just 'one section' of remarkably long hair."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Viral curiosity hook",
+    "Step-by-step 3-rule technique overlay (Lift roots, glide slowly, roll ends)",
+    "Section-by-section curl and wave creation",
+    "Full hair fluffing and final bouncy blowout reveal",
+    "Direct discount offer and call to action"
+   ],
+   "main_angle": "easy_for_beginners",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "volume_and_bounce",
+    "social_proof_popularity",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "One section is enough to understand why the brush went viral",
+    "Simple 3-step formula: Lift the roots, glide slowly, roll the ends",
+    "Creates smooth, bouncy curls even on very long, thick hair"
+   ],
+   "pain_points": [
+    "Difficulty curling or blowing out extremely long hair with regular tools",
+    "Complicated styling routines requiring multiple brushes and dryers"
+   ],
+   "objections_handled": [
+    "Works effortlessly on very long and dense hair",
+    "Does not tangle when rolling and unrolling hair strands"
+   ],
+   "social_proof": [
+    "Mentions 'why this brush went viral' in hook"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost Thermal Brush (Pink)"
+   ],
+   "first_seen_s": 2.8,
+   "first_used_on_hair_s": 3.4,
+   "final_result_shown_s": 44.3,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "16% OFF WavyTalk Blowout Boost",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "Shop now!",
+   "cta_at_s": 44.1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Extra-long dark brown hair, mostly straight with slight natural texture",
+   "hair_after": "Glossy, voluminous, bouncy salon-style blowout curls and waves",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "playful, confident, upbeat"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Upbeat pop track featuring Charli XCX - Boom Clap remix.",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 6.2,
+   "pacing": "medium",
+   "effects": [
+    "text overlays",
+    "speed ramps"
+   ],
+   "ending": "Creator shaking out her voluminous hair with a discount callout overlay."
+  },
+  "notes": "Targeted at WavyTalk Lebanon audience. Video contains no spoken dialogue or voiceover, relying purely on visual demo, music, and clear English text overlays."
+ }
+}

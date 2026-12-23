@@ -1,0 +1,245 @@
+{
+ "media_key": "v_2327557784756108",
+ "analyzed_at": "2026-12-23T10:31:18+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "a59988747e0b6b6a33de5dfea69b1906c4e9ed5120db5b79dd6db4ce15583c47",
+ "source": {
+  "kind": "video",
+  "id": "2327557784756108",
+  "video_id": "2327557784756108",
+  "length_s": 47.966,
+  "permalink": "/reel/2327557784756108/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 47.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator styles her hair using the WavyTalk Blowout Boost thermal round brush to music, showing a step-by-step transformation to bouncy salon-like curls.",
+  "full_description": "A woman demonstrates how she styles her medium-long hair using the pink WavyTalk Blowout Boost thermal round brush. Set to an upbeat R&B/pop song, she sections her hair, rolls strands around the heated barrel, and reveals bouncy, smooth curls section by section. On-screen text highlights the experience as 'girl therapy' and emphasizes hair bounce and shine, ending with a product display and a 16% discount promotion.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.0,
+    "text": "POV: My kind of girl therapy",
+    "role": "hook"
+   },
+   {
+    "start_s": 5.0,
+    "end_s": 8.0,
+    "text": "A little lift\\nA little roll\\nA whole new feeling",
+    "role": "benefit"
+   },
+   {
+    "start_s": 25.0,
+    "end_s": 28.0,
+    "text": "That bounce you can't stop touching!",
+    "role": "benefit"
+   },
+   {
+    "start_s": 42.0,
+    "end_s": 44.0,
+    "text": "WavyTalk Blowout Boost",
+    "role": "brand"
+   },
+   {
+    "start_s": 44.0,
+    "end_s": 45.0,
+    "text": "Bring your glow back",
+    "role": "benefit"
+   },
+   {
+    "start_s": 45.0,
+    "end_s": 47.0,
+    "text": "Save 16%",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator sits facing camera holding the pink WavyTalk Blowout Boost brush near her hair.",
+    "action": "Creator holds the brush, touches her hair strand, and smiles at the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.0,
+    "end_s": 7.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling the lower side section of hair with the heated round brush.",
+    "action": "Wraps a section around the barrel, glides down, rolls ends inward, and twists.",
+    "product_visible": true
+   },
+   {
+    "start_s": 7.0,
+    "end_s": 10.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator points out the newly formed bouncy spiral curl.",
+    "action": "Twirls and releases the curl, pointing at it with satisfaction.",
+    "product_visible": true
+   },
+   {
+    "start_s": 10.0,
+    "end_s": 20.0,
+    "shot_type": "medium close-up",
+    "visual": "Styling the mid-layer sections of hair.",
+    "action": "Separates a strand, clamps it around the round brush barrel, glides and holds to set the curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.0,
+    "end_s": 24.0,
+    "shot_type": "medium close-up",
+    "visual": "Smoothing and rolling out another layer.",
+    "action": "Glides brush along hair to reduce frizz and rolls inward.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.0,
+    "end_s": 28.0,
+    "shot_type": "medium close-up",
+    "visual": "Demonstrating texture and bounce.",
+    "action": "Creator turns slightly and runs her fingers through the curled locks.",
+    "product_visible": true
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 39.0,
+    "shot_type": "medium close-up",
+    "visual": "Unclipping top hair and styling front framing pieces.",
+    "action": "Unclips upper section, works through bangs and side pieces with the thermal brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 39.0,
+    "end_s": 42.0,
+    "shot_type": "medium close-up",
+    "visual": "Styling the crown for root lift.",
+    "action": "Brushes back through the crown and flips hair forward.",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.0,
+    "end_s": 45.0,
+    "shot_type": "medium close-up",
+    "visual": "Showcasing final voluminous blowout look.",
+    "action": "Creator shakes out full blowout and poses admiringly.",
+    "product_visible": false
+   },
+   {
+    "start_s": 45.0,
+    "end_s": 47.0,
+    "shot_type": "medium close-up",
+    "visual": "Holding the WavyTalk Blowout Boost in front of camera while laughing happily.",
+    "action": "Creator shows off the thermal barrel close to the lens with a big smile.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding the WavyTalk thermal brush in one hand and hair strand in the other with caption 'POV: My kind of girl therapy'.",
+   "visual_0_3s": "Creator smiling directly into the camera holding up the styling brush ready to demonstrate.",
+   "spoken_0_3s": "",
+   "text_0_3s": "POV: My kind of girl therapy",
+   "hook_type": "pov_or_relatable",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "Relatable 'girl therapy' lifestyle framing paired with direct camera eye contact."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Relatable POV hook showing the styling tool",
+    "Step-by-step rolling and styling process on different hair sections",
+    "Mid-routine check showing curl definition and bounce",
+    "Completing crown and front curtain layers",
+    "Final blowout reveal and discount offer callout"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Provides lift and roll easily",
+    "Gives soft, touchable bounce",
+    "Delivers glowing salon blowout at home"
+   ],
+   "pain_points": [
+    "Flat hair lacking volume and movement",
+    "Difficulties curling or blowing out hair with separate dryer and brush"
+   ],
+   "objections_handled": [
+    "Hair tangling (demonstrates smooth glide and release)"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 3.0,
+   "final_result_shown_s": 42.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Save 16%",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "Save 16%",
+   "cta_at_s": 45.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "Elina",
+   "age_range": "20-28",
+   "hair_before": "Straight/slightly wavy brunette hair with natural texture, parted and pinned up",
+   "hair_after": "Voluminous, bouncy blowout with smooth defined curled ends and flipped layers",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Warm, cheerful, relatable, and aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Catchy mid-tempo modern R&B/pop song with clear female vocals.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 14,
+   "avg_shot_length_s": 3.36,
+   "pacing": "medium",
+   "effects": [
+    "text overlay pop-ups",
+    "clean jump cuts between sections"
+   ],
+   "ending": "Talent laughing and posing holding the heated brush with 'Save 16%' overlay."
+  },
+  "notes": "No voiceover or spoken dialogue; the video relies completely on background music, visual demonstration, and concise on-screen English text cues."
+ }
+}

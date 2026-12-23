@@ -1,0 +1,395 @@
+{
+ "media_key": "v_1169767766036292",
+ "analyzed_at": "2026-12-23T10:31:58+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "24d2e82e29789db8ecd6f2d5d5ed4654da8c4dee5d552fc968666544f14ce0d8",
+ "source": {
+  "kind": "video",
+  "id": "1169767766036292",
+  "video_id": "1169767766036292",
+  "length_s": 37.173,
+  "permalink": "/reel/1169767766036292/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 37.3,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "In a hair salon, a hairdresser demonstrates how to style bangs and a blowout fringe using the WavyTalk Blowout Boost thermal round brush on a client.",
+  "full_description": "A client sits in a salon chair admiring her bouncy blowout done with the WavyTalk Blowout Boost. She asks her male hairstylist how she can recreate styling her bangs at home. The hairdresser demonstrates step-by-step: rolling the bangs forward and upward, creating volume at the root, flipping the curtain fringe to each side with the heated round brush, and shaking out the voluminous layers. The client reacts enthusiastically to the finished salon-quality bounce, then holds the WavyTalk Blowout Boost up to the camera to endorse how easy it is to do at home.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 85,
+    "en": 15,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.7,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Wow! شو حلوين!",
+    "text_english": "Wow! Look how nice they are!"
+   },
+   {
+    "start_s": 1.7,
+    "end_s": 3.4,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فسرلي هلق كيف بعمل الـ bangs?",
+    "text_english": "Now explain to me how do I do the bangs?"
+   },
+   {
+    "start_s": 3.4,
+    "end_s": 5.4,
+    "speaker": "second person",
+    "language": "mixed",
+    "text_original": "الـ bangs? تعا لقلك كيف بتعملي الـ bangs.",
+    "text_english": "The bangs? Come let me tell you how you do the bangs."
+   },
+   {
+    "start_s": 5.4,
+    "end_s": 10.6,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "بتنزلي فيها هيك.",
+    "text_english": "You go down with it like this."
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 13.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Wow! شو حلوين!",
+    "text_english": "Wow! Look how nice they are!"
+   },
+   {
+    "start_s": 13.8,
+    "end_s": 16.5,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "بترجعي بتسحبي فيها هيك شوي زغيرة.",
+    "text_english": "Then you pull through it a little bit like this."
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 18.2,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بدي اعمل فرق النص.",
+    "text_english": "I want to do a middle part."
+   },
+   {
+    "start_s": 18.2,
+    "end_s": 23.8,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "وإذا فرقتيهن عالنص فيكي ترجعي تزبطيهن هيك كمان هه، بس لتاخدي كسرة الطرف لهالميلة.",
+    "text_english": "And if you part them in the middle, you can fix them like this too, see, just to get that outer bend towards this side."
+   },
+   {
+    "start_s": 23.8,
+    "end_s": 25.1,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "نفس الشي هالميلة.",
+    "text_english": "Same thing on this side."
+   },
+   {
+    "start_s": 25.1,
+    "end_s": 26.8,
+    "speaker": "second person",
+    "language": "ar",
+    "text_original": "إيه مزبوط.",
+    "text_english": "Yeah, exactly."
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 30.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "كتير حلوين!",
+    "text_english": "So pretty!"
+   },
+   {
+    "start_s": 30.8,
+    "end_s": 37.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Guys عنجد هيدا الـ tool الـ WavyTalk Blowout Boost بيعقد وبتعملوه لحالكن بكتير سهولة!",
+    "text_english": "Guys seriously, this tool, the WavyTalk Blowout Boost, is amazing and you can do it by yourselves so easily!"
+   }
+  ],
+  "transcript_full_original": "Wow! شو حلوين! فسرلي هلق كيف بعمل الـ bangs? الـ bangs? تعا لقلك كيف بتعملي الـ bangs. بتنزلي فيها هيك. Wow! شو حلوين! بترجعي بتسحبي فيها هيك شوي زغيرة. بدي اعمل فرق النص. وإذا فرقتيهن عالنص فيكي ترجعي تزبطيهن هيك كمان هه، بس لتاخدي كسرة الطرف لهالميلة. نفس الشي هالميلة. إيه مزبوط. كتير حلوين! Guys عنجد هيدا الـ tool الـ WavyTalk Blowout Boost بيعقد وبتعملوه لحالكن بكتير سهولة!",
+  "transcript_full_english": "Wow! Look how nice they are! Now explain to me how do I do the bangs? The bangs? Come let me tell you how you do the bangs. You go down with it like this. Wow! Look how nice they are! Then you pull through it a little bit like this. I want to do a middle part. And if you part them in the middle, you can fix them like this too, see, just to get that outer bend towards this side. Same thing on this side. Yeah, exactly. So pretty! Guys seriously, this tool, the WavyTalk Blowout Boost, is amazing and you can do it by yourselves so easily!",
+  "word_count": 68,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.7,
+    "text": "wow! شو حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 1.8,
+    "end_s": 3.0,
+    "text": "بعمل الـ bangs",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 3.1,
+    "end_s": 4.1,
+    "text": "الـ bangs هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 4.2,
+    "end_s": 5.4,
+    "text": "بتعملي الـ bangs",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 5.5,
+    "end_s": 10.6,
+    "text": "بتنزلي فيها هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 13.8,
+    "text": "wow! شو حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.9,
+    "end_s": 14.8,
+    "text": "بترجعي بتسحبي فيها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.9,
+    "end_s": 16.5,
+    "text": "هيك شوي زغيرة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 16.6,
+    "end_s": 18.2,
+    "text": "بدي اعمل فرق النص",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.3,
+    "end_s": 19.8,
+    "text": "وإذا فرقتيهن عالنص فيكي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 19.9,
+    "end_s": 21.3,
+    "text": "ترجعي تزبطيهن هيك كمان هه",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.4,
+    "end_s": 22.4,
+    "text": "بس تاخدي كسرة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.5,
+    "end_s": 23.8,
+    "text": "الطرف لهالميلة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 23.9,
+    "end_s": 25.1,
+    "text": "نفس الشي هالميلة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 30.5,
+    "text": "كتير حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 31.0,
+    "end_s": 32.2,
+    "text": "هيدا الـ tool",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 32.3,
+    "end_s": 33.8,
+    "text": "الـ WavyTalk Blowout Boost",
+    "role": "brand"
+   },
+   {
+    "start_s": 33.9,
+    "end_s": 34.8,
+    "text": "بيعقد!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 34.9,
+    "end_s": 37.0,
+    "text": "وبتعملوه لحالكن بكتير سهولة",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.4,
+    "shot_type": "medium_shot",
+    "visual": "A young brunette woman sitting in a hair salon chair looking at the camera with voluminous curled hair, while a male hairstylist stands behind her holding the WavyTalk Blowout Boost tool.",
+    "action": "The woman expresses amazement at her hair and hands the brush to the hairdresser, asking him to explain how to do her bangs.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.4,
+    "end_s": 11.2,
+    "shot_type": "close_up",
+    "visual": "Hairstylist taking the front section of the client's hair with the WavyTalk Blowout Boost round brush.",
+    "action": "The hairdresser slowly glides and rolls the thermal brush through her bangs upwards and backwards to create volume and curvature.",
+    "product_visible": true
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 16.5,
+    "shot_type": "medium_shot",
+    "visual": "Client reacts with excitement as the bangs fall perfectly in place, and the hairdresser uses the brush to slightly pull through the layer.",
+    "action": "The hairstylist continues demonstrating subtle styling on the fringe section.",
+    "product_visible": true
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 27.5,
+    "shot_type": "medium_shot",
+    "visual": "The client mentions parting her hair in the middle, and the stylist demonstrates on both left and right sides of her face.",
+    "action": "The stylist turns the brush outward to curl each side away from the face, shaping a face-framing curtain fringe.",
+    "product_visible": true
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 30.8,
+    "shot_type": "medium_shot",
+    "visual": "Stylist gently shakes and fluffs the client's voluminous hair with his hands while she smiles at the camera.",
+    "action": "The bouncy salon blowout finish is shown off in full volume.",
+    "product_visible": false
+   },
+   {
+    "start_s": 30.8,
+    "end_s": 37.3,
+    "shot_type": "medium_shot",
+    "visual": "Client facing the camera, holding the pink WavyTalk Blowout Boost heated round brush next to her face.",
+    "action": "She speaks directly to viewers, praising the tool and explaining that anyone can achieve these salon results easily at home.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Client sitting in salon chair in front of a stylist holding the WavyTalk Blowout Boost, saying 'Wow! شو حلوين!'",
+   "visual_0_3s": "Finished gorgeous blowout curls shown immediately in a salon setting with creator and stylist interacting.",
+   "spoken_0_3s": "Wow! شو حلوين! فسرلي هلق كيف بعمل الـ bangs?",
+   "text_0_3s": "wow! شو حلوين",
+   "hook_type": "result_first",
+   "hook_type_secondary": "expert_or_hairdresser",
+   "pattern_interrupt": "Instant high-energy reaction to salon-styled hair followed immediately by a direct tutorial question to the hairstylist."
+  },
+  "structure": {
+   "format": "hairdresser_or_expert",
+   "narrative_beats": [
+    "Client marvels at salon blowout results",
+    "Client asks hairstylist how to recreate the bangs/fringe at home",
+    "Expert step-by-step tutorial on styling bangs with Blowout Boost",
+    "Troubleshooting middle-part curtain bangs styling technique",
+    "Hairdresser fluffs the final bouncy salon results",
+    "Client UGC testimonial directly to camera recommending the tool for easy at-home styling"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "expert_endorsement",
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Achieve professional salon bangs and blowout results at home",
+    "Very easy to do yourself (بتعملوه لحالكن بكتير سهولة)",
+    "Creates perfect bounce and curtain fringe bend"
+   ],
+   "pain_points": [
+    "Difficulty styling bangs/fringe at home without salon help",
+    "Struggling to make curtain bangs curl outward evenly on both sides"
+   ],
+   "objections_handled": [
+    "Styling curtain bangs is hard (hairstylist shows the exact simple hand movement)",
+    "Only hairdressers can achieve salon blowout volume"
+   ],
+   "social_proof": [
+    "Professional hair salon setting with real male hairstylist actively endorsing and using the tool on camera"
+   ],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1.0
+  },
+  "talent": {
+   "people_count": 2,
+   "talent_type": "hairdresser_expert",
+   "name_if_shown": "",
+   "age_range": "20s",
+   "hair_before": "Brunette long layered hair already pre-styled with blowout curls",
+   "hair_after": "Voluminous, bouncy brunette blowout with styled middle-part curtain bangs",
+   "setting": "salon",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, professional, friendly and encouraging"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "Natural ambient salon audio with clear dialogue; no prominent background music track.",
+   "captions_burned_in": true,
+   "production_style": "phone_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 6.2,
+   "pacing": "medium",
+   "effects": [
+    "burned_in_word_by_word_highlighted_captions"
+   ],
+   "ending": "Creator holds the pink WavyTalk Blowout Boost up to the camera smiling and giving her personal verdict."
+  },
+  "notes": "Filmed in a modern salon in Lebanon. Features a creator acting as the salon customer and a professional hairstylist demonstrating how to replicate the salon fringe using the WavyTalk Blowout Boost heated round brush. Seamless blend of expert authority and relatable UGC."
+ }
+}

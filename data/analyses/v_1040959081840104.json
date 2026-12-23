@@ -1,0 +1,214 @@
+{
+ "media_key": "v_1040959081840104",
+ "analyzed_at": "2026-12-23T10:30:59+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "a4f5cbb126cb3bfce6b9a8006ee7fc3959d4344cbd1b171e69e97a4afe571dc6",
+ "source": {
+  "kind": "video",
+  "id": "1040959081840104",
+  "video_id": "1040959081840104",
+  "length_s": 23.866,
+  "permalink": "/reel/1040959081840104/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 24.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A young woman demonstrates a 3-step blowout tutorial using the WavyTalk thermal round brush to get bouncy, voluminous 'main character' hair.",
+  "full_description": "The video opens with a relatable text hook addressing viewers whose hair doesn't cooperate. The creator then breaks down her styling routine into three easy on-screen steps: sectioning hair, rolling from the root, and utilizing the ionic heat of the WavyTalk thermal brush for zero frizz. At second 13, she reveals the final result: voluminous, layered, bouncy blowout waves, posing and celebrating her 'main character hair' to trending music.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.0,
+    "text": "Watch this if you're tired of your hair not doing what you want",
+    "role": "hook"
+   },
+   {
+    "start_s": 2.0,
+    "end_s": 4.0,
+    "text": "STEP 1\nSection your hair 💇‍♀️",
+    "role": "benefit"
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 6.3,
+    "text": "STEP 2\nRoll from the root 🌀",
+    "role": "benefit"
+   },
+   {
+    "start_s": 6.3,
+    "end_s": 13.2,
+    "text": "STEP 3\nIonic heat, zero frizz ⚡️",
+    "role": "benefit"
+   },
+   {
+    "start_s": 13.2,
+    "end_s": 21.3,
+    "text": "RESULT\nMain character hair 👑",
+    "role": "benefit"
+   },
+   {
+    "start_s": 21.3,
+    "end_s": 24.0,
+    "text": "In love 😍",
+    "role": "benefit"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.5,
+    "shot_type": "medium close-up",
+    "visual": "Young woman in a white t-shirt brushing her hand through her hair with hook text overlay.",
+    "action": "Touches hair while looking down and into the camera.",
+    "product_visible": false
+   },
+   {
+    "start_s": 1.5,
+    "end_s": 4.0,
+    "shot_type": "medium shot",
+    "visual": "Creator separating her bangs and side sections with hair clips on the sides.",
+    "action": "Demonstrates Step 1 by parting and sectioning her hair.",
+    "product_visible": false
+   },
+   {
+    "start_s": 4.0,
+    "end_s": 6.3,
+    "shot_type": "medium shot",
+    "visual": "Creator with hair clipped back, winking and gesturing towards the camera.",
+    "action": "Prepares to style and winks with Step 2 prompt.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.3,
+    "end_s": 13.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator using pink WavyTalk thermal blowout round brush through long brown hair.",
+    "action": "Glides brush from root to tip, rolling inwards to create bouncy waves.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.2,
+    "end_s": 21.3,
+    "shot_type": "medium shot",
+    "visual": "Creator releases styled hair, shaking it out to reveal full voluminous 90s blowout layers.",
+    "action": "Flips hair, turns side to side, and holds up the thermal brush next to her face.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.3,
+    "end_s": 24.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator smiling excitedly and clapping hands.",
+    "action": "Celebrates the finished look with joyful expressions.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator touching her front fringe with text 'Watch this if you're tired of your hair not doing what you want'.",
+   "visual_0_3s": "Creator looks at camera and parts her hair with hands.",
+   "spoken_0_3s": "",
+   "text_0_3s": "Watch this if you're tired of your hair not doing what you want",
+   "hook_type": "problem_callout",
+   "hook_type_secondary": "tutorial_promise",
+   "pattern_interrupt": "Callout addressing uncooperative hair followed immediately by a quick 3-step structured guide."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Problem hook: tired of hair not behaving",
+    "Step 1: Section your hair",
+    "Step 2: Roll from the root",
+    "Step 3: Ionic heat, zero frizz demo with thermal brush",
+    "Grand reveal of voluminous bouncy 'main character' hair"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners",
+    "frizz_or_curly_solution"
+   ],
+   "key_claims": [
+    "Roll from the root",
+    "Ionic heat, zero frizz",
+    "Main character hair result"
+   ],
+   "pain_points": [
+    "Hair not doing what you want",
+    "Flat hair lacking volume",
+    "Frizz and unruly texture"
+   ],
+   "objections_handled": [
+    "Hard to style hair at home (shown step-by-step with clear numbered text)"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 4.2,
+   "first_used_on_hair_s": 6.5,
+   "final_result_shown_s": 13.2,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long straight/slightly frizzy brown hair with lighter highlights",
+   "hair_after": "Voluminous, shiny 90s blowout with smooth bouncy curled ends and face-framing layers",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Playful, confident, sassy, aesthetic"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Upbeat R&B/hip-hop track with smooth beats and male rap vocals.",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 4.0,
+   "pacing": "fast",
+   "effects": [
+    "Step-by-step numbered graphic stickers",
+    "Text overlays with emojis"
+   ],
+   "ending": "Creator clapping and laughing towards camera with text 'In love 😍'."
+  },
+  "notes": "Fast-paced aesthetic UGC ad relying entirely on visual demonstration and step-by-step badge overlays to market the Blowout Boost thermal round brush."
+ }
+}

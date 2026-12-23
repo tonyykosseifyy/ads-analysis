@@ -1,0 +1,201 @@
+{
+ "media_key": "v_1779557763506006",
+ "analyzed_at": "2026-12-23T10:31:29+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "e6a35818a3aaf0a140af553a37a91c6405be9a6bdb27382bd784139f2d455e31",
+ "source": {
+  "kind": "video",
+  "id": "1779557763506006",
+  "video_id": "1779557763506006",
+  "length_s": 52.011,
+  "permalink": "/reel/1779557763506006/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 51.0,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator with extra-long hair demonstrates styling bouncy waves using the WavyTalk Blowout Boost thermal brush set to upbeat music.",
+  "full_description": "A silent demonstration UGC-style video set to a pop soundtrack ('Boom Clap' remix). The ad starts with a young woman showing her extremely long, straight hair before styling. She then sections her hair and demonstrates using the pink WavyTalk Blowout Boost thermal round brush, gliding down strands and wrapping the ends to create bouncy, voluminous curls. Text overlays provide brief styling directions ('Lift the roots. Glide slowly. Roll the ends.'). The video concludes with her shaking out her voluminous curled hair alongside an on-screen discount offer of 16% off.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "none",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.8,
+    "text": "Watch my hair go from flat and shapeless to full of bounce",
+    "role": "hook"
+   },
+   {
+    "start_s": 3.9,
+    "end_s": 46.2,
+    "text": "Lift the roots.\nGlide slowly.\nRoll the ends.",
+    "role": "benefit"
+   },
+   {
+    "start_s": 46.3,
+    "end_s": 51.0,
+    "text": "Get 16% OFF\nWavyTalk Blowout Boost\nShop now!",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.8,
+    "shot_type": "medium shot",
+    "visual": "Young woman facing camera in her bedroom smiling and lifting her very long, straight dark brown hair.",
+    "action": "Talent shakes her flat hair toward the camera to show the before state.",
+    "product_visible": false
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 11.5,
+    "shot_type": "medium shot",
+    "visual": "Talent has her hair sectioned with buns at the top. She brings in the pink WavyTalk Blowout Boost thermal round brush.",
+    "action": "She wraps a bottom section of hair around the heated barrel, holds it, and gently unwinds it.",
+    "product_visible": true
+   },
+   {
+    "start_s": 11.5,
+    "end_s": 21.5,
+    "shot_type": "medium shot",
+    "visual": "Talent inspecting the curled strand, smiling enthusiastically, and moving to the next strand.",
+    "action": "She showcases the smooth curl, then brushes and rolls another strand around the heated brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.5,
+    "end_s": 32.5,
+    "shot_type": "medium shot",
+    "visual": "Talent styles an upper section of hair closer to the crown.",
+    "action": "She places the thermal brush near the roots, glides slowly down the length, wraps the ends, and releases a spiral curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 32.5,
+    "end_s": 42.0,
+    "shot_type": "medium shot",
+    "visual": "Talent curling another side section of her waist-length hair.",
+    "action": "She rolls the brush, releases it, and holds up the resulting glossy, bouncy curl for the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 42.0,
+    "end_s": 46.2,
+    "shot_type": "medium shot",
+    "visual": "Talent wraps the final top layer on the opposite side.",
+    "action": "She glides the tool through her hair, smiling at the mirror/camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 46.2,
+    "end_s": 51.0,
+    "shot_type": "medium shot",
+    "visual": "Finished result of styled hair with bouncy waves and body.",
+    "action": "Talent runs her hands through her full, bouncy curls, smiling broadly at the camera as promotional offer text appears.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator smiling in front of camera holding her extremely long, straight hair with on-screen text promising bounce.",
+   "visual_0_3s": "Creator lifting and showing off her waist-length flat hair before styling.",
+   "spoken_0_3s": "",
+   "text_0_3s": "Watch my hair go from flat and shapeless to full of bounce",
+   "hook_type": "tutorial_promise",
+   "hook_type_secondary": "before_after",
+   "pattern_interrupt": "Extreme hair length and instant before/after transformation promise."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Hook: Flat, shapeless hair callout",
+    "Step-by-step styling technique demo (roots, glide, roll ends)",
+    "Progressive curl reveals and happy reactions",
+    "Final bouncy blowout reveal and discount CTA"
+   ],
+   "main_angle": "volume_and_bounce",
+   "secondary_angles": [
+    "easy_for_beginners",
+    "salon_result_at_home",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Transforms flat, shapeless hair into full bounce",
+    "Simple 3-step process: lift roots, glide slowly, roll ends"
+   ],
+   "pain_points": [
+    "Flat hair",
+    "Shapeless, heavy long hair"
+   ],
+   "objections_handled": [
+    "Works on very long and heavy hair without tangling"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 4.8,
+   "first_used_on_hair_s": 7.0,
+   "final_result_shown_s": 46.3,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "16% OFF",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "Get 16% OFF WavyTalk Blowout Boost Shop now!",
+   "cta_at_s": 46.3
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Extremely long (waist to thigh length), straight/flat dark brunette with lighter brown ombre ends",
+   "hair_after": "Voluminous, glossy bouncy curls and blowout waves",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Cheerful, confident, and playful"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Pop upbeat song (remix of 'Boom Clap' by Charli XCX).",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 8,
+   "avg_shot_length_s": 6.38,
+   "pacing": "medium",
+   "effects": [
+    "text overlays",
+    "jump cuts between hair sections"
+   ],
+   "ending": "Final results display and on-screen discount call to action overlay."
+  },
+  "notes": "No spoken audio; all narrative messaging is delivered via on-screen text instructions and visual demonstration to a licensed pop track."
+ }
+}

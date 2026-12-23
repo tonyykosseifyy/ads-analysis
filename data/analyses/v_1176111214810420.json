@@ -1,0 +1,253 @@
+{
+ "media_key": "v_1176111214810420",
+ "analyzed_at": "2026-12-23T10:32:02+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "67f021f8c8ad29fcabcec5a6f4d9016a6d81a4410ebb2e8591a39692ad1c0d6b",
+ "source": {
+  "kind": "video",
+  "id": "1176111214810420",
+  "video_id": "1176111214810420",
+  "length_s": 47.966,
+  "permalink": "/reel/1176111214810420/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 47.5,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A silent UGC tutorial set to music showing a young woman styling sections of her dark hair with the pink WavyTalk Blowout Boost thermal round brush for an at-home blowout with bounce.",
+  "full_description": "A creator demonstrates how to achieve an at-home blowout using the pink WavyTalk Blowout Boost thermal brush. The video opens with a hook showing her styled bouncy hair, then transitions to step-by-step sectioning and curling of her hair under and out, showcasing the smooth, voluminous curl results. Text overlays highlight the mood, lift, roll, and bounce. The ad concludes with her final styled hair, product close-up, and a 'Save 16%' discount offer.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "none",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.0,
+    "text": "A little at home blowout\nA whole new mood",
+    "role": "hook"
+   },
+   {
+    "start_s": 4.5,
+    "end_s": 8.0,
+    "text": "A little lift\nA little roll\nA whole new feeling",
+    "role": "benefit"
+   },
+   {
+    "start_s": 25.0,
+    "end_s": 28.0,
+    "text": "That bounce you can't stop touching!",
+    "role": "benefit"
+   },
+   {
+    "start_s": 42.5,
+    "end_s": 44.0,
+    "text": "WavyTalk Blowout Boost",
+    "role": "brand"
+   },
+   {
+    "start_s": 44.0,
+    "end_s": 45.5,
+    "text": "Bring your glow back",
+    "role": "benefit"
+   },
+   {
+    "start_s": 45.5,
+    "end_s": 47.5,
+    "text": "Save 16%",
+    "role": "offer_price"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator running her hands through her finished, voluminous, glossy dark blowout hair looking into the camera.",
+    "action": "Showing off the finished hair result while smiling and adjusting locks.",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.8,
+    "end_s": 8.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator holding the pink WavyTalk Blowout Boost thermal round brush, sectioning lower hair and rolling it upwards.",
+    "action": "Twisting and rolling a lower hair strand around the heated thermal brush barrel to create lift.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.8,
+    "end_s": 14.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling the mid-length hair section with the thermal brush.",
+    "action": "Gliding the brush through hair and releasing a smooth, defined curled strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 21.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator styling another section near the side and crown.",
+    "action": "Rolling hair onto the barrel, holding briefly, and brushing out into a soft wave.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.0,
+    "end_s": 24.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator rolling top/bangs section back away from face.",
+    "action": "Brushing top front section up and rolling away for root volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 24.8,
+    "end_s": 27.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator touching and tossing her curled, bouncy hair with one hand while holding the brush in the other.",
+    "action": "Admiring and feeling the bounce of the finished side.",
+    "product_visible": true
+   },
+   {
+    "start_s": 27.8,
+    "end_s": 33.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator sectioning the other side of her hair and smoothing out with the thermal brush.",
+    "action": "Clamping upper hair up and brushing the lower layer.",
+    "product_visible": true
+   },
+   {
+    "start_s": 33.8,
+    "end_s": 38.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator working on the lower lengths on the opposite side.",
+    "action": "Twirling the thermal brush outward to create matching bounce.",
+    "product_visible": true
+   },
+   {
+    "start_s": 38.8,
+    "end_s": 41.5,
+    "shot_type": "medium close-up",
+    "visual": "Creator brushing front curtain bangs upward and backward.",
+    "action": "Curling bangs back and shaking them out to frame her face.",
+    "product_visible": true
+   },
+   {
+    "start_s": 41.5,
+    "end_s": 45.0,
+    "shot_type": "medium close-up",
+    "visual": "Creator posing with complete blowout, touching her hair, smiling at camera.",
+    "action": "Displaying full finished result from both sides.",
+    "product_visible": false
+   },
+   {
+    "start_s": 45.0,
+    "end_s": 47.5,
+    "shot_type": "close-up",
+    "visual": "Creator holding the pink WavyTalk Blowout Boost up to the camera and pointing at the cool tip.",
+    "action": "Presenting the device to camera against white sweatshirt background.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator in a white sweatshirt running her hands through polished, voluminous dark hair with text 'A little at home blowout A whole new mood'.",
+   "visual_0_3s": "Result-first presentation of salon-quality bouncy blowout hair.",
+   "spoken_0_3s": "",
+   "text_0_3s": "A little at home blowout\nA whole new mood",
+   "hook_type": "result_first",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Immediate result reveal with smooth aesthetic motion before diving into the styling routine."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Result reveal teaser showing voluminous blowout",
+    "Step-by-step sectioning and styling using the thermal brush",
+    "Demonstration of curling technique and root lift",
+    "Touch test demonstrating natural bounce",
+    "Styling front fringe/curtain bangs",
+    "Full finished look showcase",
+    "Product hero shot with promotional discount CTA"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners",
+    "offer_discount_urgency"
+   ],
+   "key_claims": [
+    "Achieve an at-home blowout with lift and bounce",
+    "Easy rolling motion gives salon-like finish"
+   ],
+   "pain_points": [
+    "Difficulty getting salon blowout volume and curl at home with traditional round brushes and hair dryers"
+   ],
+   "objections_handled": [
+    "Complicated technique addressed by demonstrating effortless single-tool rolling motion"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional salon blowouts"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 2.8,
+   "first_used_on_hair_s": 3.0,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "Save 16%",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "Save 16%",
+   "cta_at_s": 45.5
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-28",
+   "hair_before": "Sectioned, straight-to-slightly wavy dark brunette medium-long hair",
+   "hair_after": "Voluminous, shiny, bouncy salon blowout with inward/outward curled ends",
+   "setting": "Indoor bedroom/vanity with neutral wall and mirror",
+   "faces_camera": true,
+   "energy_tone": "Calm, confident, aesthetic, relaxed"
+  },
+  "audio_and_edit": {
+   "audio_type": "music_only",
+   "music_description": "Melodic R&B/pop vocal background track ('Had it just like that...').",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 12,
+   "avg_shot_length_s": 3.9,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts between hair sections",
+    "text overlay pop-ins"
+   ],
+   "ending": "Creator presents the tool close-up to the camera with 'Save 16%' overlay fading into a black frame."
+  },
+  "notes": "No spoken audio; all communication is visual demonstration accompanied by concise English headline overlays and licensed/trending background music."
+ }
+}

@@ -1,0 +1,472 @@
+{
+ "media_key": "v_1693436972532690",
+ "analyzed_at": "2026-12-23T10:31:37+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "18959cfc3ddf55e41b1b7c83464faeeaeb572c57492e0319557c4306054523ad",
+ "source": {
+  "kind": "video",
+  "id": "1693436972532690",
+  "video_id": "1693436972532690",
+  "length_s": 30.988,
+  "permalink": "/reel/1693436972532690/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 31.2,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "In a salon setting, a creator tests the WavyTalk Blowout Boost thermal brush while her hairdresser endorses its ceramic barrel, heat control, and salon-quality bouncy curl results.",
+  "full_description": "A creator is seated in a hair salon chair with her hairdresser standing behind her. She explains that she cannot style her hair using a regular round brush and blow dryer together. The hairdresser points out that the WavyTalk Blowout Boost combines both functions in one tool. As she twists a strand around the thermal brush and releases a perfect curl, she reacts with delight. The hairdresser praises the ceramic build for not burning the hair, its safe heat levels, and its lightweight ease of use. After curling both sides, the hairdresser arranges her voluminous blowout waves with his hands, concluding that the results rival a professional blow dry and curling iron, while being much simpler to achieve.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 88,
+    "en": 6,
+    "fr": 6
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en",
+    "fr"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "أنا أصلاً ما بعرف استعمل الـ séchoir والـ brush",
+    "text_english": "I don't even know how to use a blow dryer and a brush"
+   },
+   {
+    "start_s": 2.3,
+    "end_s": 3.4,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "أعمل هيك",
+    "text_english": "to do it like this."
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 6.5,
+    "speaker": "hairdresser",
+    "language": "mixed",
+    "text_original": "لا هيدا item واحد بتعملي فيه التنين",
+    "text_english": "No, this is one single item, you do both with it."
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 7.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ليك زبطت!",
+    "text_english": "Look, it worked!"
+   },
+   {
+    "start_s": 7.9,
+    "end_s": 8.8,
+    "speaker": "hairdresser",
+    "language": "ar",
+    "text_original": "مية بالمية",
+    "text_english": "One hundred percent."
+   },
+   {
+    "start_s": 8.9,
+    "end_s": 10.9,
+    "speaker": "hairdresser",
+    "language": "mixed",
+    "text_original": "جايي ceramic مانو حديد إنو يحرق الشعر",
+    "text_english": "It comes ceramic, not metal so it would burn hair,"
+   },
+   {
+    "start_s": 11.0,
+    "end_s": 13.5,
+    "speaker": "hairdresser",
+    "language": "mixed",
+    "text_original": "وحرارتو كمان منيحة مانو كتير بيحمى متل غير product",
+    "text_english": "and its temperature is also good, it doesn't overheat like other products,"
+   },
+   {
+    "start_s": 13.6,
+    "end_s": 15.3,
+    "speaker": "hairdresser",
+    "language": "ar",
+    "text_original": "وزغير وسهل الاستعمال.",
+    "text_english": "and it's compact and easy to use."
+   },
+   {
+    "start_s": 15.4,
+    "end_s": 17.2,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "حبيت، عم يزبطوا معي!",
+    "text_english": "I loved it, they are turning out right for me!"
+   },
+   {
+    "start_s": 17.3,
+    "end_s": 19.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "صار فيك تترك المصلحة!",
+    "text_english": "Now you can quit the salon profession!"
+   },
+   {
+    "start_s": 19.1,
+    "end_s": 20.3,
+    "speaker": "hairdresser",
+    "language": "ar",
+    "text_original": "شو أعمل أنا بقى؟",
+    "text_english": "What should I do then?"
+   },
+   {
+    "start_s": 20.4,
+    "end_s": 21.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بس!",
+    "text_english": "Done!"
+   },
+   {
+    "start_s": 21.4,
+    "end_s": 23.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "كتير حلوين!",
+    "text_english": "So gorgeous!"
+   },
+   {
+    "start_s": 23.4,
+    "end_s": 26.1,
+    "speaker": "hairdresser",
+    "language": "mixed",
+    "text_original": "ما في فرق بينو وبين الـ séchoir والـ fer",
+    "text_english": "There's no difference between it and a blow dryer and curling iron,"
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 27.9,
+    "speaker": "hairdresser",
+    "language": "ar",
+    "text_original": "حتى طعجتو أجمل بكثير.",
+    "text_english": "even its bounce and wave is much prettier."
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 29.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "وأهين بكثير!",
+    "text_english": "And much easier!"
+   },
+   {
+    "start_s": 29.6,
+    "end_s": 30.6,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بيعقد!",
+    "text_english": "Stunning!"
+   },
+   {
+    "start_s": 30.7,
+    "end_s": 31.2,
+    "speaker": "hairdresser",
+    "language": "ar",
+    "text_original": "عظيم.",
+    "text_english": "Awesome."
+   }
+  ],
+  "transcript_full_original": "أنا أصلاً ما بعرف استعمل الـ séchoir والـ brush أعمل هيك. لا هيدا item واحد بتعملي فيه التنين. ليك زبطت! مية بالمية. جايي ceramic مانو حديد إنو يحرق الشعر، وحرارتو كمان منيحة مانو كتير بيحمى متل غير product، وزغير وسهل الاستعمال. حبيت، عم يزبطوا معي! صار فيك تترك المصلحة! شو أعمل أنا بقى؟ بس! كتير حلوين! ما في فرق بينو وبين الـ séchoir والـ fer، حتى طعجتو أجمل بكثير. وأهين بكثير! بيعقد! عظيم.",
+  "transcript_full_english": "I don't even know how to use a blow dryer and a brush to do it like this. No, this is one single item, you do both with it. Look, it worked! One hundred percent. It comes ceramic, not metal so it would burn hair, and its temperature is also good, it doesn't overheat like other products, and it's compact and easy to use. I loved it, they are turning out right for me! Now you can quit the salon profession! What should I do then? Done! So gorgeous! There's no difference between it and a blow dryer and curling iron, even its bounce and wave is much prettier. And much easier! Stunning! Awesome.",
+  "word_count": 76,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 0.9,
+    "text": "أنا أصلا ما بعرف",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 1.0,
+    "end_s": 2.2,
+    "text": "استعمل sechoir والـ brush",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 2.3,
+    "end_s": 3.4,
+    "text": "اعمل هيك",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 3.5,
+    "end_s": 4.8,
+    "text": "لا، هيدا item واحد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 4.9,
+    "end_s": 6.5,
+    "text": "بتعملي فيه التنين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 6.6,
+    "end_s": 7.8,
+    "text": "ليك زبطت!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 7.9,
+    "end_s": 8.8,
+    "text": "مية بالمية",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 8.9,
+    "end_s": 9.9,
+    "text": "جايي ceramic مانو حديد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 10.0,
+    "end_s": 10.9,
+    "text": "إنو بيحرق الشعر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 11.0,
+    "end_s": 11.9,
+    "text": "وحرارتو كمان منيحة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.0,
+    "end_s": 12.9,
+    "text": "مانو كتير بيحمى",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.0,
+    "end_s": 13.8,
+    "text": "مثل غير product",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 13.9,
+    "end_s": 15.3,
+    "text": "وزغير وسهل الاستعمال",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 15.4,
+    "end_s": 17.2,
+    "text": "حبيت عم يزبطوا معي!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 17.3,
+    "end_s": 19.0,
+    "text": "صار فيك تترك المصلحة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 19.1,
+    "end_s": 20.3,
+    "text": "شو أنا بجي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 20.4,
+    "end_s": 21.3,
+    "text": "بس!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.4,
+    "end_s": 23.3,
+    "text": "كتير حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 23.4,
+    "end_s": 24.3,
+    "text": "بينو وبين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 24.4,
+    "end_s": 26.1,
+    "text": "الـ sechoir والـ fer",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 26.2,
+    "end_s": 27.9,
+    "text": "أحلى بكثير",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 28.0,
+    "end_s": 29.5,
+    "text": "وأهين بكثير",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 29.6,
+    "end_s": 30.6,
+    "text": "بعقد!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 30.7,
+    "end_s": 31.2,
+    "text": "عظيم",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 6.5,
+    "shot_type": "medium shot",
+    "visual": "Young brunette woman sitting in a salon chair holding the WavyTalk Blowout Boost brush wrapped around a hair section, with a male hairdresser behind her guiding her technique.",
+    "action": "The creator explains she can't coordinate a blow dryer and brush; the hairdresser replies that this single tool does both.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.5,
+    "end_s": 8.8,
+    "shot_type": "medium shot",
+    "visual": "The creator unrolls the brush from her hair strand, revealing a smooth, bouncy spiral curl.",
+    "action": "The creator smiles excitedly seeing the immediate curl, and the hairdresser affirms the result.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.8,
+    "end_s": 15.3,
+    "shot_type": "medium close-up",
+    "visual": "The creator rolls the brush into another section of hair near the front while the hairdresser talks directly about its features.",
+    "action": "Hairdresser explains the benefits of ceramic over metal, controlled heat that doesn't burn, and its compact size.",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.3,
+    "end_s": 20.3,
+    "shot_type": "medium shot",
+    "visual": "The creator shows the curled front sections and jokes with the hairdresser about putting him out of business.",
+    "action": "Hairdresser laughs and removes hair clips from the crown of her head.",
+    "product_visible": true
+   },
+   {
+    "start_s": 20.3,
+    "end_s": 31.2,
+    "shot_type": "medium shot",
+    "visual": "The hairdresser shakes out and arranges the finished blowout waves framing the creator's face as both praise the final volume and bounce.",
+    "action": "Hairdresser runs fingers through the voluminous waves, creator beams at the camera holding the tool.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator sitting in a salon chair holding a heated round brush in her hair with her hairdresser behind her, talking about how she cannot use a dryer and round brush.",
+   "visual_0_3s": "Creator looks at the camera while attempting to style her hair with the heated brush as the hairdresser watches.",
+   "spoken_0_3s": "أنا أصلاً ما بعرف استعمل الـ séchoir والـ brush أعمل هيك",
+   "text_0_3s": "أنا أصلا ما بعرف استعمل sechoir والـ brush",
+   "hook_type": "problem_callout",
+   "hook_type_secondary": "expert_or_hairdresser",
+   "pattern_interrupt": "A client openly struggling with blowout technique right in front of her professional hairdresser in a salon."
+  },
+  "structure": {
+   "format": "hairdresser_or_expert",
+   "narrative_beats": [
+    "Problem presentation: creator admits inability to do a round brush blowout",
+    "Solution introduction: hairdresser explains the 2-in-1 all-in-one nature of the thermal brush",
+    "First live proof: creator unrolls a perfect curl and reacts in shock",
+    "Expert breakdown: hairdresser details ceramic surface, safe heat levels, and ease of use",
+    "Playful interaction: creator jokes hairdresser can retire because the tool is so easy",
+    "Final reveal: bouncy salon-quality wave reveal with expert comparison to blow dryer and curling wand"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "easy_for_beginners",
+    "expert_endorsement",
+    "less_heat_damage",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Combines round brush and hair dryer in one tool",
+    "Ceramic coating prevents hair from burning",
+    "Optimal temperature control that does not overheat like other tools",
+    "Compact, lightweight, and easy to handle",
+    "Delivers curl bounce that rivals or beats traditional salon tools"
+   ],
+   "pain_points": [
+    "Difficulty holding a blow dryer in one hand and round brush in the other",
+    "Heat damage and burnt hair from metal tools",
+    "Complicated styling routines requiring multiple tools"
+   ],
+   "objections_handled": [
+    "Too complicated for non-professionals: creator demonstrates she can do it easily",
+    "Damages or burns hair: hairdresser confirms it is ceramic with safe heat levels"
+   ],
+   "social_proof": [
+    "Real salon hairdresser endorsement and hands-on validation"
+   ],
+   "comparison_to": "Traditional hair dryer plus round brush, metal hot tools, and curling iron (fer)"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 21.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 2,
+   "talent_type": "hairdresser_expert",
+   "name_if_shown": "",
+   "age_range": "20s",
+   "hair_before": "Long, dark brown, parted in the middle, slightly frizzy / natural texture clipped in sections",
+   "hair_after": "Voluminous, glossy, salon-style blowout curls with defined bounce",
+   "setting": "salon",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, cheerful, and conversational"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "No background music; clear direct live dialogue inside the salon.",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 4,
+   "avg_shot_length_s": 6.24,
+   "pacing": "medium",
+   "effects": [
+    "Jump cuts between curl steps",
+    "Bold word-by-word synced subtitle animations with yellow highlight"
+   ],
+   "ending": "Creator smiles into camera touching her voluminous waves while hairdresser holds up hair sections behind her."
+  },
+  "notes": "Filmed in a professional hair salon in Lebanon. Features a creator testing the thermal brush alongside her real hairstylist, providing authentic peer-to-expert validation. Excellent proof of easy DIY styling for customers intimidated by traditional blowouts."
+ }
+}

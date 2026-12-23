@@ -1,0 +1,219 @@
+{
+ "media_key": "v_2053403801990841",
+ "analyzed_at": "2026-12-23T10:31:09+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "a45a87161551b97708d89ee0a39e6b93fc12655d7848ef2ab1bcaa11aef8ed71",
+ "source": {
+  "kind": "video",
+  "id": "2053403801990841",
+  "video_id": "2053403801990841",
+  "length_s": 27.002,
+  "permalink": "/reel/2053403801990841/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 26.54,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A blonde creator demonstrates achieving a bouncy 90s blowout using the WavyTalk thermal round brush set to music.",
+  "full_description": "A silent UGC-style hair styling tutorial set to trending pop music. A young blonde woman presents the pink WavyTalk thermal blowout brush to the camera with a persistent text overlay hook. She clips her hair into sections, wraps strands around the heated barrel to create curls and volume, rolls her curtain bangs back, applies hair oil to the ends, sprays styling mist, and displays the voluminous, bouncy blowout from the front and back.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 26.54,
+    "text": "Getting the most perfect blowout look every single time with this brush >>>",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator stands in front of the camera smiling, holding the powered-on WavyTalk thermal brush upright next to her face.",
+    "action": "Displays the product directly to the camera.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 3.8,
+    "shot_type": "medium shot",
+    "visual": "Creator has top sections of hair clipped back; she wraps a lower mid-length section around the heated round brush.",
+    "action": "Twists and curls hair around the brush barrel and pulls it through.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 6.2,
+    "shot_type": "medium shot",
+    "visual": "Creator releases the brush and inspects the curled strand, then unpins another section of hair.",
+    "action": "Checks curl definition and prepares next hair layer.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.2,
+    "end_s": 9.4,
+    "shot_type": "medium shot",
+    "visual": "Creator wraps an upper strand around the barrel near the crown.",
+    "action": "Spins and glides the thermal brush downwards to bevel the ends.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.4,
+    "end_s": 12.3,
+    "shot_type": "medium shot",
+    "visual": "Creator unclips top sections, inspects the bouncy layers on one side, and moves the brush to the other side.",
+    "action": "Unclips hair, touches styled curl, and prepares opposite side.",
+    "product_visible": true
+   },
+   {
+    "start_s": 12.3,
+    "end_s": 14.5,
+    "shot_type": "medium shot",
+    "visual": "Curling another side section with the thermal brush.",
+    "action": "Smooths and bevels a side strand of hair.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.5,
+    "end_s": 16.5,
+    "shot_type": "medium shot",
+    "visual": "Creator styles her front curtain bangs backwards and up away from the face with the round brush.",
+    "action": "Rolls bangs backward over the brush to create root volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 16.5,
+    "end_s": 18.0,
+    "shot_type": "medium shot",
+    "visual": "Creator runs both hands through her curtain bangs and crown layers.",
+    "action": "Fluffs out styled hair to reveal full volume.",
+    "product_visible": false
+   },
+   {
+    "start_s": 18.0,
+    "end_s": 21.4,
+    "shot_type": "medium shot",
+    "visual": "Creator dispenses pump oil/serum onto her palm and works it through the ends.",
+    "action": "Smooths styling oil into hair lengths to add shine.",
+    "product_visible": false
+   },
+   {
+    "start_s": 21.4,
+    "end_s": 23.5,
+    "shot_type": "medium shot",
+    "visual": "Creator sprays hairspray or texturizing spray across her roots and lengths.",
+    "action": "Sprays hair and ruffles crown to lock in volume.",
+    "product_visible": false
+   },
+   {
+    "start_s": 23.5,
+    "end_s": 26.54,
+    "shot_type": "medium shot",
+    "visual": "Creator smiles, lifts and tosses her finished voluminous blowout, turning around to display the rear layers.",
+    "action": "Showcases final blowout bouncy hair from front and back.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator holding the WavyTalk thermal brush towards the camera with text overlay 'Getting the most perfect blowout look every single time with this brush >>>'",
+   "visual_0_3s": "Creator shows the glowing heated thermal brush to the camera, then transitions into styling a strand.",
+   "spoken_0_3s": "",
+   "text_0_3s": "Getting the most perfect blowout look every single time with this brush >>>",
+   "hook_type": "bold_claim",
+   "hook_type_secondary": "product_reveal",
+   "pattern_interrupt": "Immediate product presentation with a strong high-contrast text overlay and fast transition straight into curling."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Product reveal and bold promise hook overlay",
+    "Step-by-step curling and volumizing sections",
+    "Curtain bang styling technique for root lift",
+    "Post-styling finishing products (oil and spray)",
+    "Final aesthetic reveal and hair flip"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "volume_and_bounce",
+    "easy_for_beginners"
+   ],
+   "key_claims": [
+    "Achieve the most perfect blowout look every single time"
+   ],
+   "pain_points": [
+    "Difficulty getting salon-level blowout volume and bounce at home"
+   ],
+   "objections_handled": [
+    "Shows effortless gliding through long hair without tangling"
+   ],
+   "social_proof": [],
+   "comparison_to": ""
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 1.2,
+   "final_result_shown_s": 16.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Long straight-to-wavy blonde hair with layers",
+   "hair_after": "Fluffy, high-volume 90s blowout with curved layered ends and framed curtain bangs",
+   "setting": "Bathroom or chalet room with wood cabin walls",
+   "faces_camera": true,
+   "energy_tone": "Aesthetic, calm, confident"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Pop song ('Team' by Lorde) with female vocals and electronic beat playing throughout.",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 10,
+   "avg_shot_length_s": 2.41,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "static text overlay"
+   ],
+   "ending": "Creator shakes out her bouncy layers and turns her head to show the layered blowout from behind."
+  },
+  "notes": "The ad relies entirely on aesthetic visual UGC proof and musical pacing without any spoken voiceover or explicit brand callouts in the audio."
+ }
+}
