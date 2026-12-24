@@ -1,0 +1,529 @@
+{
+ "media_key": "v_1139204592283772",
+ "analyzed_at": "2026-12-24T10:44:40+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "96662298ad47c017208d96434f67f3c6dc2b86f120a81f71bdf057080621c68d",
+ "source": {
+  "kind": "video",
+  "id": "1139204592283772",
+  "video_id": "1139204592283772",
+  "length_s": 51.5,
+  "permalink": "/reel/1139204592283772/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 51.84,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator addresses negative comments about her hair and tests the Wavytalk Blowout Boost thermal round brush, demonstrating how she curls her hair.",
+  "full_description": "A creator opens with a comment screenshot where 3,000+ people mocked her previous hair style, explaining she struggles to blow-dry with a traditional blow dryer and round brush. She presents the Wavytalk Blowout Boost (thermal brush) unboxing box and tool, then tests it on camera on low heat. She praises that it is quiet and relaxing, demonstrates curling various strands by gliding straight down and twisting, does her front bangs, and reveals a voluminous, bouncy final blowout look while posing in her bedroom.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 85,
+    "en": 15,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "يعني أكثر من",
+    "text_english": "I mean more than"
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 2.2,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "تلت آلاف شخص",
+    "text_english": "3,000 people"
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 3.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "انتقدوا شعري؟!!",
+    "text_english": "criticized my hair?!!"
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 6.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "أنا مشكلتي، ما بعرف أعمل blowout بالسشوار القديم",
+    "text_english": "My problem is I don't know how to do a blowout with the old hair dryer"
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 8.7,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "مع المشاطة، كل وحدة بتجي بإيد",
+    "text_english": "with the brush, holding one in each hand"
+   },
+   {
+    "start_s": 8.7,
+    "end_s": 9.9,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ما بعرف كيف!",
+    "text_english": "I don't know how!"
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 12.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "فشوفوا الحل اللي لقيته لأعمل blowout بالبيت",
+    "text_english": "So look at the solution I found to do a blowout at home"
+   },
+   {
+    "start_s": 12.3,
+    "end_s": 13.9,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ورح جربها معكم.",
+    "text_english": "and I'm going to try it with you."
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 18.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا شو حلوة! guys هاي أول تجربة",
+    "text_english": "Look how pretty! Guys, this is my first try"
+   },
+   {
+    "start_s": 18.1,
+    "end_s": 20.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "صراحة أجمل شيء إنه ما إلها صوت",
+    "text_english": "Honestly the best thing is that it makes no sound"
+   },
+   {
+    "start_s": 20.3,
+    "end_s": 21.8,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This is so relaxing.",
+    "text_english": "This is so relaxing."
+   },
+   {
+    "start_s": 21.8,
+    "end_s": 24.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شو حلوين! Look, I love them!",
+    "text_english": "How pretty! Look, I love them!"
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 27.9,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "حطيته على low heat وعم جرب أكثر من طريقة to curl.",
+    "text_english": "I put it on low heat and I'm trying more than one way to curl."
+   },
+   {
+    "start_s": 27.9,
+    "end_s": 30.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Oh nice! شو حلو!",
+    "text_english": "Oh nice! How pretty!"
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 33.3,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "هيدا الشيء كتير سهل، أنا ما بعرف ليه كنت معقدة حياتي!",
+    "text_english": "This thing is so easy, I don't know why I was making my life so complicated!"
+   },
+   {
+    "start_s": 33.3,
+    "end_s": 36.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "خلص أنا صرت expert! شوفوا كيف، بتنزلوا أول شيء straight",
+    "text_english": "That's it, I've become an expert! Look how: first you glide down straight"
+   },
+   {
+    "start_s": 36.8,
+    "end_s": 38.0,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "بعدين بتلفوها",
+    "text_english": "then you twist it"
+   },
+   {
+    "start_s": 38.0,
+    "end_s": 41.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "كل ما بدكم إياها تكون curly أكثر كل ما بتلفوها أكثر.",
+    "text_english": "the curlier you want it to be, the more you twist it."
+   },
+   {
+    "start_s": 41.2,
+    "end_s": 43.1,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ليكو شو حلوين! ضل فيه الشعر اللي قدام",
+    "text_english": "Look how pretty! Only the front hair is left"
+   },
+   {
+    "start_s": 43.1,
+    "end_s": 44.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "رح أفرقه على جنب وأعملهم.",
+    "text_english": "I'll part it to the side and do them."
+   },
+   {
+    "start_s": 46.5,
+    "end_s": 49.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا الـ final look، عن جد شو حلو!!",
+    "text_english": "Look at the final look, seriously so pretty!!"
+   }
+  ],
+  "transcript_full_original": "يعني أكثر من 3000 شخص انتقدوا شعري؟!! أنا مشكلتي، ما بعرف أعمل blowout بالسشوار القديم مع المشاطة، كل وحدة بتجي بإيد ما بعرف كيف! فشوفوا الحل اللي لقيته لأعمل blowout بالبيت ورح جربها معكم. شوفوا شو حلوة! guys هاي أول تجربة. صراحة أجمل شيء إنه ما إلها صوت. This is so relaxing. شو حلوين! Look, I love them! حطيته على low heat وعم جرب أكثر من طريقة to curl. Oh nice! شو حلو! هيدا الشيء كتير سهل، أنا ما بعرف ليه كنت معقدة حياتي! خلص أنا صرت expert! شوفوا كيف، بتنزلوا أول شيء straight بعدين بتلفوها. كل ما بدكم إياها تكون curly أكثر كل ما بتلفوها أكثر. ليكو شو حلوين! ضل فيه الشعر اللي قدام رح أفرقه على جنب وأعملهم. شوفوا الـ final look، عن جد شو حلو!!",
+  "transcript_full_english": "I mean more than 3,000 people criticized my hair?!! My problem is I don't know how to do a blowout with the old hair dryer with the brush, holding one in each hand, I don't know how! So look at the solution I found to do a blowout at home and I'm going to try it with you. Look how pretty! Guys, this is my first try. Honestly the best thing is that it makes no sound. This is so relaxing. How pretty! Look, I love them! I put it on low heat and I'm trying more than one way to curl. Oh nice! How pretty! This thing is so easy, I don't know why I was making my life so complicated! That's it, I've become an expert! Look how: first you glide down straight then you twist it. The curlier you want it to be, the more you twist it. Look how pretty! Only the front hair is left, I'll part it to the side and do them. Look at the final look, seriously so pretty!!",
+  "word_count": 139,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "يعني أكثر من",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 0.9,
+    "end_s": 2.8,
+    "text": "الشعر 3,970",
+    "role": "other"
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 2.2,
+    "text": "3000 شخص",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 2.2,
+    "end_s": 3.8,
+    "text": "انتقدوا شعري؟!!",
+    "role": "hook"
+   },
+   {
+    "start_s": 3.8,
+    "end_s": 6.8,
+    "text": "أنا مشكلتي Blow out بالسشوار القديم",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 6.8,
+    "end_s": 8.7,
+    "text": "مع المشاطة بتجي بإيد",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 8.7,
+    "end_s": 9.9,
+    "text": "ما بعرف كيف",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 12.3,
+    "text": "فشوفوا الحل لأعمل Blow out",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.3,
+    "end_s": 13.9,
+    "text": "ورح اجربها معكم",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 18.1,
+    "text": "شوفوا شو حلوة هاي أول تجربة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.1,
+    "end_s": 20.3,
+    "text": "صراحة أجمل شيء إنه ما",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 20.3,
+    "end_s": 21.8,
+    "text": "استعمالها مريح نفسياً",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.8,
+    "end_s": 24.3,
+    "text": "شو حلوين حبيبتهم",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 27.9,
+    "text": "حطيته على وعم جرب أكثر من طريقة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 27.9,
+    "end_s": 30.5,
+    "text": "Oh niiice 🫣 شو حلووو!! ها ها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 33.3,
+    "text": "هذا الشيء كتير سهل أنا ما بعرف ليه كنت معقدة حياتي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 33.3,
+    "end_s": 36.8,
+    "text": "خلاص أنا صرت خبيرة شوفوا كيف بتنزلوا أول شيء",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 36.8,
+    "end_s": 38.0,
+    "text": "بعدين بتلفوها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 38.0,
+    "end_s": 41.2,
+    "text": "كل ما بدكم كيرلي أكثر كل ما بتلفوها أكثر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 41.2,
+    "end_s": 43.1,
+    "text": "ليكو شو حلوين ظل في الشعر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 46.5,
+    "end_s": 49.3,
+    "text": "شوفوا عن جد شو حلو!!",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 4.1,
+    "shot_type": "medium_shot",
+    "visual": "Creator standing in bedroom talking directly to camera, with an overlay image of a hate comment and a picture of her previously styled frizzy hair.",
+    "action": "Creator gestures with hands explaining that 3,000+ people criticized her hair in a previous video.",
+    "product_visible": false
+   },
+   {
+    "start_s": 4.1,
+    "end_s": 9.9,
+    "shot_type": "medium_shot",
+    "visual": "Creator holds an old black-and-red traditional hairdryer.",
+    "action": "She explains the struggle of coordinating a traditional blow dryer in one hand and a round brush in the other.",
+    "product_visible": false
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 14.0,
+    "shot_type": "medium_close_up",
+    "visual": "Creator holds up the Wavytalk Blowout Boost box in one hand and the pink thermal brush tool in the other.",
+    "action": "She presents the box and holds up the thermal brush close to the lens to show its bristles and barrel.",
+    "product_visible": true
+   },
+   {
+    "start_s": 14.0,
+    "end_s": 17.8,
+    "shot_type": "close_up",
+    "visual": "Creator styles a lower side strand of hair using the pink Wavytalk thermal brush.",
+    "action": "She releases the hair strand to reveal a bouncy ringlet curl, reacts with excitement, and shows it off.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.8,
+    "end_s": 21.8,
+    "shot_type": "close_up",
+    "visual": "Creator running the thermal brush slowly through another hair section.",
+    "action": "She curls another lock of hair, remarking that it is completely silent and relaxing.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.8,
+    "end_s": 24.3,
+    "shot_type": "medium_shot",
+    "visual": "Creator showing the two finished side curls.",
+    "action": "She smiles happily at camera and admires the curled curls.",
+    "product_visible": false
+   },
+   {
+    "start_s": 24.3,
+    "end_s": 30.5,
+    "shot_type": "close_up",
+    "visual": "Creator styling another section, releasing a spiral bouncy curl.",
+    "action": "She explains she is using low heat, releases a bouncy curl, gasps in pleasant surprise, and covers her mouth laughing.",
+    "product_visible": true
+   },
+   {
+    "start_s": 30.5,
+    "end_s": 33.3,
+    "shot_type": "medium_close_up",
+    "visual": "Creator talking to camera holding the styling brush at her side.",
+    "action": "She talks about how easy the tool makes styling compared to how complicated she used to make it.",
+    "product_visible": true
+   },
+   {
+    "start_s": 33.3,
+    "end_s": 41.2,
+    "shot_type": "medium_close_up",
+    "visual": "Creator curling top and crown sections.",
+    "action": "She demonstrates her technique: gliding straight first, then twirling the barrel for curl intensity.",
+    "product_visible": true
+   },
+   {
+    "start_s": 41.2,
+    "end_s": 44.8,
+    "shot_type": "medium_close_up",
+    "visual": "Creator inspecting her curls in the camera viewfinder and preparing her front fringe.",
+    "action": "She parts the front bangs to side and readies them to be styled.",
+    "product_visible": false
+   },
+   {
+    "start_s": 44.8,
+    "end_s": 46.5,
+    "shot_type": "medium_close_up",
+    "visual": "Creator rolling front fringe with the thermal brush horizontally.",
+    "action": "She wraps her bangs around the brush barrel and rolls upward for volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 46.5,
+    "end_s": 51.8,
+    "shot_type": "medium_shot",
+    "visual": "Creator with a full head of bouncy, salon-style curls posing and smiling in her bedroom.",
+    "action": "She fluffs her blowout hair, shows the final voluminous look, and strikes confident poses.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator facing camera in bedroom with hoop earrings, gesturing while speaking with on-screen caption 'يعني أكثر من'.",
+   "visual_0_3s": "On-screen TikTok hate comment with 3,970 likes pops up alongside an unflattering photo of her past hair.",
+   "spoken_0_3s": "يعني أكثر من 3000 شخص انتقدوا شعري؟!!",
+   "text_0_3s": "يعني أكثر من 3000 شخص انتقدوا شعري؟!!",
+   "hook_type": "reaction",
+   "hook_type_secondary": "problem_callout",
+   "pattern_interrupt": "Calling out negative comments with a screenshot of thousands of critics and an unflattering hair photo."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Hook: addresses 3,000+ negative comments criticising her previous hairstyle",
+    "Pain point: traditional blow dryers and round brushes are awkward and hard to use",
+    "Solution introduction: reveals Wavytalk Blowout Boost tool and box",
+    "Live testing & demo: demonstrates curling locks, notes silent operation and low heat setting",
+    "Tutorial tips: explains how to glide straight first then twirl for curls",
+    "Final reveal: styles bangs and flaunts voluminous, bouncy blowout result"
+   ],
+   "main_angle": "easy_for_beginners",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "quiet_or_gentle",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Replaces the awkward two-handed traditional hair dryer and round brush routine",
+    "Completely silent operation with no loud motor noise",
+    "Easy to create curls and volume even on low heat"
+   ],
+   "pain_points": [
+    "Struggling to hold a bulky blow dryer in one hand and round brush in the other",
+    "Getting roasted online for messy or frizzy hair results"
+   ],
+   "objections_handled": [
+    "Beginner difficulty: proves it is simple to master on the very first try",
+    "Heat damage / noise: operates quietly on low heat"
+   ],
+   "social_proof": [
+    "References viral comment with nearly 4,000 likes criticising her hair, prompting her to find this tool"
+   ],
+   "comparison_to": "Traditional hair dryer combined with a separate round brush"
+  },
+  "product": {
+   "products_shown": [
+    "Blowout Boost"
+   ],
+   "first_seen_s": 9.9,
+   "first_used_on_hair_s": 14.0,
+   "final_result_shown_s": 46.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Dark brown / black medium-long straight-to-slightly-wavy hair",
+   "hair_after": "Voluminous, bouncy blowout curls with styled side bangs",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, lively, upbeat and expressive"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Subtle upbeat lo-fi pop background beat that swells during styling cuts and final reveal",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 11,
+   "avg_shot_length_s": 4.7,
+   "pacing": "medium",
+   "effects": [
+    "sticker pop-ups",
+    "jump cuts",
+    "fade to black"
+   ],
+   "ending": "Creator strikes fashion poses showcasing her voluminous curled hair as the video fades to black"
+  },
+  "notes": "Organic-style UGC ad disguised as a response to TikTok hate comments. Natural integration of the Wavytalk Blowout Boost packaging and live tutorial demo."
+ }
+}

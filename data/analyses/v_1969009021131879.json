@@ -1,0 +1,253 @@
+{
+ "media_key": "v_1969009021131879",
+ "analyzed_at": "2026-12-24T10:44:26+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "75a25ea7d197846937fafc7c0355a54207f7ee0f804e2335b098722d4ea315c9",
+ "source": {
+  "kind": "video",
+  "id": "1969009021131879",
+  "video_id": "1969009021131879",
+  "length_s": 25.866,
+  "permalink": "/reel/1969009021131879/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 25.1,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A creator demonstrates styling her dark hair with a pink thermal round brush, praising its negative ion technology, adjustable heat, and salon blowout results.",
+  "full_description": "A young female creator films a UGC-style tutorial review of a pink thermal blowout brush in a bedroom setting. She curls and glides the heated round brush through sections of her long brunette hair while voiceover/direct audio highlights features including negative ion technology, adjustable heat settings, snag-free gliding, and frizz reduction. She then shows off the final bouncy blowout from the front and back, concluding that it delivers an effortless salon blowout at home fast.",
+  "language": {
+   "spoken_languages": [
+    "en"
+   ],
+   "primary_spoken_language": "en",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 100,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": []
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I love that this brush uses negative ion technology to cut down on damage.",
+    "text_english": "I love that this brush uses negative ion technology to cut down on damage."
+   },
+   {
+    "start_s": 3.3,
+    "end_s": 6.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I love that this one has an adjustable heat setting, so you can set it to whatever your hair needs.",
+    "text_english": "I love that this one has an adjustable heat setting, so you can set it to whatever your hair needs."
+   },
+   {
+    "start_s": 6.4,
+    "end_s": 9.4,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And it just glides through my hair so easily without tugging.",
+    "text_english": "And it just glides through my hair so easily without tugging."
+   },
+   {
+    "start_s": 9.4,
+    "end_s": 13.3,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "I feel like it just cuts down all the frizziness and leaves my hair so sleek.",
+    "text_english": "I feel like it just cuts down all the frizziness and leaves my hair so sleek."
+   },
+   {
+    "start_s": 13.3,
+    "end_s": 15.6,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And we're done. Comes out perfect literally every time.",
+    "text_english": "And we're done. Comes out perfect literally every time."
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 18.2,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "And it looks and feels just like a salon blowout at home.",
+    "text_english": "And it looks and feels just like a salon blowout at home."
+   },
+   {
+    "start_s": 18.2,
+    "end_s": 22.0,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "Here's what it looks like from the back. So bouncy, so much volume.",
+    "text_english": "Here's what it looks like from the back. So bouncy, so much volume."
+   },
+   {
+    "start_s": 22.0,
+    "end_s": 25.1,
+    "speaker": "creator",
+    "language": "en",
+    "text_original": "This will forever be my favorite hair tool, especially when I need great hair fast.",
+    "text_english": "This will forever be my favorite hair tool, especially when I need great hair fast."
+   }
+  ],
+  "transcript_full_original": "I love that this brush uses negative ion technology to cut down on damage. I love that this one has an adjustable heat setting, so you can set it to whatever your hair needs. And it just glides through my hair so easily without tugging. I feel like it just cuts down all the frizziness and leaves my hair so sleek. And we're done. Comes out perfect literally every time. And it looks and feels just like a salon blowout at home. Here's what it looks like from the back. So bouncy, so much volume. This will forever be my favorite hair tool, especially when I need great hair fast.",
+  "transcript_full_english": "I love that this brush uses negative ion technology to cut down on damage. I love that this one has an adjustable heat setting, so you can set it to whatever your hair needs. And it just glides through my hair so easily without tugging. I feel like it just cuts down all the frizziness and leaves my hair so sleek. And we're done. Comes out perfect literally every time. And it looks and feels just like a salon blowout at home. Here's what it looks like from the back. So bouncy, so much volume. This will forever be my favorite hair tool, especially when I need great hair fast.",
+  "word_count": 113,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 3.3,
+    "shot_type": "medium shot",
+    "visual": "Creator in a grey t-shirt holding the pink thermal brush against her dark hair.",
+    "action": "She wraps a section around the barrel and smoothly rolls it downwards.",
+    "product_visible": true
+   },
+   {
+    "start_s": 3.3,
+    "end_s": 6.4,
+    "shot_type": "medium shot",
+    "visual": "Creator curling a mid-section of her hair with the heated brush.",
+    "action": "She curls and twists the tool out, releasing a soft curled strand.",
+    "product_visible": true
+   },
+   {
+    "start_s": 6.4,
+    "end_s": 9.4,
+    "shot_type": "close-up",
+    "visual": "Close-up of the brush barrel gliding through a sleek strand of dark hair.",
+    "action": "The bristles grip and glide through hair without pulling or snagging.",
+    "product_visible": true
+   },
+   {
+    "start_s": 9.4,
+    "end_s": 13.3,
+    "shot_type": "medium shot",
+    "visual": "Creator looking directly at the camera while holding the product.",
+    "action": "She gestures towards her styled, sleek curls and talks enthusiastically.",
+    "product_visible": true
+   },
+   {
+    "start_s": 13.3,
+    "end_s": 18.2,
+    "shot_type": "medium close-up",
+    "visual": "Creator admiring and fluffing her finished voluminous hair.",
+    "action": "She runs her fingers through her hair to show off the bounce and shine.",
+    "product_visible": false
+   },
+   {
+    "start_s": 18.2,
+    "end_s": 22.0,
+    "shot_type": "medium shot (back view)",
+    "visual": "Creator turns away from the camera showing the back of her hair.",
+    "action": "She shakes her shoulders and curls to demonstrate the volume and bounce.",
+    "product_visible": false
+   },
+   {
+    "start_s": 22.0,
+    "end_s": 25.1,
+    "shot_type": "medium shot",
+    "visual": "Creator facing camera holding the pink thermal brush upright beside her face.",
+    "action": "She gestures with her hands as she delivers her final testimonial verdict.",
+    "product_visible": true
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator actively styling her hair with the pink thermal blowout brush.",
+   "visual_0_3s": "Creator rolls the pink thermal brush down a strand of dark hair.",
+   "spoken_0_3s": "I love that this brush uses negative ion technology to cut down on damage.",
+   "text_0_3s": "",
+   "hook_type": "product_reveal",
+   "hook_type_secondary": "bold_claim",
+   "pattern_interrupt": "Instant jump right into active hair styling and product benefit claim without intro."
+  },
+  "structure": {
+   "format": "talking_head_ugc",
+   "narrative_beats": [
+    "Feature highlight: negative ion technology reducing damage",
+    "Feature highlight: adjustable heat setting for personalized styling",
+    "Demo: effortless gliding without tugging",
+    "Benefit: eliminates frizz and leaves hair sleek",
+    "Result reveal: front and back reveal of salon blowout volume and bounce",
+    "Final endorsement: favorite tool when needing great hair fast"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "less_heat_damage",
+    "frizz_or_curly_solution",
+    "volume_and_bounce",
+    "saves_time"
+   ],
+   "key_claims": [
+    "Negative ion technology cuts down on heat damage",
+    "Adjustable heat settings for any hair type",
+    "Glides through hair easily without tugging",
+    "Cuts down all frizziness and leaves hair sleek",
+    "Looks and feels just like a salon blowout at home"
+   ],
+   "pain_points": [
+    "Heat damage from styling tools",
+    "Tugging and pulling while brushing",
+    "Frizziness and lack of smoothness",
+    "Difficulty getting salon-quality blowouts at home"
+   ],
+   "objections_handled": [
+    "Won't damage hair because of negative ion tech and adjustable heat",
+    "Won't pull or snag hair while rolling"
+   ],
+   "social_proof": [],
+   "comparison_to": "salon blowout"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 0.0,
+   "final_result_shown_s": 13.3,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Dark brunette, long, partially styled with soft waves",
+   "hair_after": "Voluminous, sleek, glossy bouncy curls and blowout layers",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "enthusiastic, casual, friendly and relatable"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking",
+   "music_description": "none, direct microphone audio from creator talking",
+   "captions_burned_in": false,
+   "production_style": "phone_ugc",
+   "cut_count": 6,
+   "avg_shot_length_s": 3.6,
+   "pacing": "fast",
+   "effects": [],
+   "ending": "Creator holds up the product while smiling and finishing her testimonial."
+  },
+  "notes": "Native English creator UGC ad run for WavyTalk. Very clean visual demonstration with no burned-in captions or graphic overlays."
+ }
+}

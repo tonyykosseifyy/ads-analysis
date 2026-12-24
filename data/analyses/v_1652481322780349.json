@@ -1,0 +1,196 @@
+{
+ "media_key": "v_1652481322780349",
+ "analyzed_at": "2026-12-24T10:44:22+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "b3e3993e469bf65da00ede52403d29620ba7235326f396d6f598fe55038a4493",
+ "source": {
+  "kind": "video",
+  "id": "1652481322780349",
+  "video_id": "1652481322780349",
+  "length_s": 28.907,
+  "permalink": "/reel/1652481322780349/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 28.8,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A blonde creator demonstrates styling her layered hair with a thermal brush while reflecting on how much time she used to waste.",
+  "full_description": "The video starts with a blonde woman displaying her voluminous blowout while holding up a pink thermal brush. A persistent text overlay reads 'thinking of all the time I wasted struggling to style my hair before I got this thermal brush'. The video then transitions into a fast-paced styling demo where she sections her hair, curls the ends inwards and backwards with the heated round brush, and shapes her curtain bangs. It ends with her fluffing out her voluminous salon-quality blowout and turning around to display the full result.",
+  "language": {
+   "spoken_languages": [],
+   "primary_spoken_language": "none",
+   "arabic_dialect": "",
+   "approx_share_pct": {
+    "ar": 0,
+    "en": 0,
+    "fr": 0
+   },
+   "code_switching": false,
+   "on_screen_text_languages": [
+    "en"
+   ]
+  },
+  "transcript": [],
+  "transcript_full_original": "",
+  "transcript_full_english": "",
+  "word_count": 0,
+  "speech_starts_at_s": -1,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 28.8,
+    "text": "thinking of all the time I wasted struggling to style my hair before I got this thermal brush",
+    "role": "hook"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "shot_type": "medium close-up",
+    "visual": "Blonde woman with finished bouncy hair posing while holding the heated round brush near her face.",
+    "action": "Creator holds the brush to the camera and pouts, showing the completed blowout look.",
+    "product_visible": true
+   },
+   {
+    "start_s": 1.2,
+    "end_s": 5.4,
+    "shot_type": "medium shot",
+    "visual": "Creator with top hair clipped up, working on bottom sections.",
+    "action": "She wraps a straight bottom strand around the thermal brush, glides down, and releases a smooth inward bouncy curl.",
+    "product_visible": true
+   },
+   {
+    "start_s": 5.4,
+    "end_s": 8.1,
+    "shot_type": "medium shot",
+    "visual": "Creator working on mid-layer sections.",
+    "action": "She brushes through a strand and curls it with the heated brush.",
+    "product_visible": true
+   },
+   {
+    "start_s": 8.1,
+    "end_s": 11.2,
+    "shot_type": "medium shot",
+    "visual": "Creator styling the crown/top section.",
+    "action": "She lifts and curls the top layer backwards over the brush for volume.",
+    "product_visible": true
+   },
+   {
+    "start_s": 11.2,
+    "end_s": 17.5,
+    "shot_type": "medium shot",
+    "visual": "Creator releases hair and moves to the opposite side.",
+    "action": "She checks her curl, then rolls another section around the brush barrel.",
+    "product_visible": true
+   },
+   {
+    "start_s": 17.5,
+    "end_s": 21.3,
+    "shot_type": "medium shot",
+    "visual": "Creator styling face-framing front layers.",
+    "action": "She glides the brush through her curtain bangs pulling back to create volume and outward flick.",
+    "product_visible": true
+   },
+   {
+    "start_s": 21.3,
+    "end_s": 25.4,
+    "shot_type": "medium shot",
+    "visual": "Creator perfecting the bangs and crown layers.",
+    "action": "She rolls the front pieces over the heated barrel to finalize the bounce.",
+    "product_visible": true
+   },
+   {
+    "start_s": 25.4,
+    "end_s": 28.8,
+    "shot_type": "medium shot",
+    "visual": "Finished hair showcase.",
+    "action": "Creator shakes and fluffs her hair with both hands, smiles at camera, and turns around to reveal the voluminous layers from behind.",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator posing with a flawless 90s-style layered blowout while showing the thermal brush in her hand.",
+   "visual_0_3s": "Quick cut between the stunning final blowout result and her beginning to curl a straight strand with the brush.",
+   "spoken_0_3s": "",
+   "text_0_3s": "thinking of all the time I wasted struggling to style my hair before I got this thermal brush",
+   "hook_type": "result_first",
+   "hook_type_secondary": "pov_or_relatable",
+   "pattern_interrupt": "Shows the flawless finished hair in frame one, then immediately cuts to the styling process."
+  },
+  "structure": {
+   "format": "silent_demo_with_text",
+   "narrative_beats": [
+    "Result preview hook displaying the bouncy blowout and the tool",
+    "Step-by-step sectioning and styling showing how easily the tool curls hair",
+    "Focus on curtain bangs and face-framing layers",
+    "Final reveal running fingers through full, bouncy hair"
+   ],
+   "main_angle": "salon_result_at_home",
+   "secondary_angles": [
+    "saves_time",
+    "easy_for_beginners",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Saves time compared to traditional styling struggles",
+    "Achieves effortless salon blowout volume and bounce"
+   ],
+   "pain_points": [
+    "Spending too much time trying to style hair with complicated tools",
+    "Struggling to achieve salon-style blowout results at home"
+   ],
+   "objections_handled": [
+    "Is it easy to use? (Demonstrated with simple one-handed gliding and rolling motions)"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional difficult styling methods"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Blowout Boost Thermal Brush"
+   ],
+   "first_seen_s": 0.0,
+   "first_used_on_hair_s": 1.2,
+   "final_result_shown_s": 0.0,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": true
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "20-25",
+   "hair_before": "Long straight blonde hair with layers",
+   "hair_after": "Voluminous, bouncy 90s-style blowout with curved ends and styled curtain bangs",
+   "setting": "bathroom",
+   "faces_camera": true,
+   "energy_tone": "relatable, confident, trendy"
+  },
+  "audio_and_edit": {
+   "audio_type": "trending_sound",
+   "music_description": "Melancholic bedroom pop song with female vocals repeating 'I want to hold you...'",
+   "captions_burned_in": false,
+   "production_style": "edited_ugc",
+   "cut_count": 7,
+   "avg_shot_length_s": 3.6,
+   "pacing": "medium",
+   "effects": [
+    "quick jump cuts between sections"
+   ],
+   "ending": "Creator turns her back to the camera to show the back of her styled hair."
+  },
+  "notes": "Ad uses a classic TikTok POV/relatable hook overlay text over a direct demonstration of the thermal brush without any spoken voiceover."
+ }
+}
