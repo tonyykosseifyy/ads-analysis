@@ -1,0 +1,494 @@
+{
+ "media_key": "v_1914511253330314",
+ "analyzed_at": "2026-12-25T10:52:00+00:00",
+ "model": "gemini-3.8-flash",
+ "sha256": "4f08414c9dba7abe4d53c82bf87d9ceecf3853de65367398804dbcfbc2a5ac2c",
+ "source": {
+  "kind": "video",
+  "id": "1914511253330314",
+  "video_id": "1914511253330314",
+  "length_s": 45.633,
+  "permalink": "/reel/1914511253330314/"
+ },
+ "role": "primary",
+ "flags": [],
+ "analysis": {
+  "asset_type": "video",
+  "duration_s": 46.1,
+  "aspect_ratio": "9:16",
+  "one_line_summary": "A Lebanese creator tests the WavyTalk Ionic Thermal Brush for the first time in her bedroom, showing how easy, silent, and effective it is to achieve a bouncy blowout curl.",
+  "full_description": "A young Lebanese female creator tests out the pink WavyTalk Ionic Thermal Brush for the very first time. She opens with a curl she just made, introduces the tool and its bundled accessories (comb and hair sectioning clips), and praises the fact that it is completely silent and relaxing to use. She demonstrates styling different sections of her dark hair on low heat, tries different curl techniques, gives a mini-tutorial on pulling straight down before twisting, styles her bangs, and finishes by showing off her voluminous, glossy blowout results.",
+  "language": {
+   "spoken_languages": [
+    "ar",
+    "en"
+   ],
+   "primary_spoken_language": "ar",
+   "arabic_dialect": "Lebanese",
+   "approx_share_pct": {
+    "ar": 85,
+    "en": 15,
+    "fr": 0
+   },
+   "code_switching": true,
+   "on_screen_text_languages": [
+    "ar",
+    "en"
+   ]
+  },
+  "transcript": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.2,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا شو حلوة! Guys هاي أول تجربة.",
+    "text_english": "Look how pretty it is! Guys, this is the first try."
+   },
+   {
+    "start_s": 2.3,
+    "end_s": 7.3,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "هيدي الـ WAVYTALK Ionic Thermal brush، وبيجي مع الـ Thermal brush مشاطة وهاو الـ clips.",
+    "text_english": "This is the WAVYTALK Ionic Thermal brush, and with the Thermal brush comes a comb and these clips."
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 9.8,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "رح بلش بالشعر اللي ورا.",
+    "text_english": "I'm going to start with the hair in the back."
+   },
+   {
+    "start_s": 11.5,
+    "end_s": 15.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "صراحة أجمل شي إنه ما إلها صوت. This is so relaxing.",
+    "text_english": "Honestly, the best thing is that it has no noise. This is so relaxing."
+   },
+   {
+    "start_s": 15.7,
+    "end_s": 18.5,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شو حلوين! Look, I love them!",
+    "text_english": "How pretty! Look, I love them!"
+   },
+   {
+    "start_s": 18.6,
+    "end_s": 22.1,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "حطيته على low heat وعم جرب أكثر من طريقة to curl.",
+    "text_english": "I put it on low heat and I'm trying more than one way to curl."
+   },
+   {
+    "start_s": 22.2,
+    "end_s": 24.8,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "Oh nice! شو حلو!",
+    "text_english": "Oh nice! How pretty!"
+   },
+   {
+    "start_s": 24.9,
+    "end_s": 27.2,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "هيدا الشيء كتير سهل، أنا ما بعرف ليه كنت معقدة حياتي.",
+    "text_english": "This thing is so easy, I don't know why I was complicating my life."
+   },
+   {
+    "start_s": 27.3,
+    "end_s": 34.6,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "خلص أنا صرت expert! شوفوا كيف: بتنزلوا أول شي straight، بعدين بتلفوها. كل ما بدكم إياها تكون curly أكثر، كل ما بتلفوها أكثر.",
+    "text_english": "That's it, I became an expert! Look how: first you go down straight, then you twist it. The more you want it curly, the more you wrap it."
+   },
+   {
+    "start_s": 34.7,
+    "end_s": 36.1,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ليكو شو حلوين!",
+    "text_english": "Look how pretty they are!"
+   },
+   {
+    "start_s": 36.2,
+    "end_s": 39.5,
+    "speaker": "creator",
+    "language": "ar",
+    "text_original": "ظل في الشعر اللي قدام، رح افرق على جنب واعملهن.",
+    "text_english": "Only the front hair is left, I will part it on the side and do them."
+   },
+   {
+    "start_s": 40.5,
+    "end_s": 43.0,
+    "speaker": "creator",
+    "language": "mixed",
+    "text_original": "شوفوا الـ final look! عن جد شو حلو!",
+    "text_english": "Look at the final look! Seriously, so pretty!"
+   }
+  ],
+  "transcript_full_original": "شوفوا شو حلوة! Guys هاي أول تجربة. هيدي الـ WAVYTALK Ionic Thermal brush، وبيجي مع الـ Thermal brush مشاطة وهاو الـ clips. رح بلش بالشعر اللي ورا. صراحة أجمل شي إنه ما إلها صوت. This is so relaxing. شو حلوين! Look, I love them! حطيته على low heat وعم جرب أكثر من طريقة to curl. Oh nice! شو حلو! هيدا الشيء كتير سهل، أنا ما بعرف ليه كنت معقدة حياتي. خلص أنا صرت expert! شوفوا كيف: بتنزلوا أول شي straight، بعدين بتلفوها. كل ما بدكم إياها تكون curly أكثر، كل ما بتلفوها أكثر. ليكو شو حلوين! ظل في الشعر اللي قدام، رح افرق على جنب واعملهن. شوفوا الـ final look! عن جد شو حلو!",
+  "transcript_full_english": "Look how pretty it is! Guys, this is the first try. This is the WAVYTALK Ionic Thermal brush, and with the Thermal brush comes a comb and these clips. I'm going to start with the hair in the back. Honestly, the best thing is that it has no noise. This is so relaxing. How pretty! Look, I love them! I put it on low heat and I'm trying more than one way to curl. Oh nice! How pretty! This thing is so easy, I don't know why I was complicating my life. That's it, I became an expert! Look how: first you go down straight, then you twist it. The more you want it curly, the more you wrap it. Look how pretty they are! Only the front hair is left, I will part it on the side and do them. Look at the final look! Seriously, so pretty!",
+  "word_count": 128,
+  "speech_starts_at_s": 0.0,
+  "on_screen_text": [
+   {
+    "start_s": 0.0,
+    "end_s": 1.2,
+    "text": "شوفوا شو حلوة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 1.3,
+    "end_s": 2.2,
+    "text": "هاي أول تجربة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 2.3,
+    "end_s": 3.8,
+    "text": "WAVYTALK Ionic",
+    "role": "brand"
+   },
+   {
+    "start_s": 3.9,
+    "end_s": 5.0,
+    "text": "Thermal brush",
+    "role": "brand"
+   },
+   {
+    "start_s": 5.1,
+    "end_s": 5.9,
+    "text": "وبيجي مع الـ",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 6.0,
+    "end_s": 7.4,
+    "text": "مشاطة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 8.0,
+    "end_s": 10.0,
+    "text": "رح بلش بالشعر اللي ورا",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 12.4,
+    "end_s": 14.2,
+    "text": "صراحة أجمل شيء إنه ما إلها صوت",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 14.3,
+    "end_s": 15.6,
+    "text": "استعمالها مريح نفسياً",
+    "role": "benefit"
+   },
+   {
+    "start_s": 16.0,
+    "end_s": 18.2,
+    "text": "شو حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 18.8,
+    "end_s": 19.8,
+    "text": "حطيته على",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 19.9,
+    "end_s": 21.0,
+    "text": "وعم جرب أكثر من طريقة",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 21.1,
+    "end_s": 22.3,
+    "text": "لأعمل كيرلي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 22.4,
+    "end_s": 24.8,
+    "text": "Oh niiice 🤫 شو حلووو!!",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 25.4,
+    "end_s": 27.2,
+    "text": "أنا ما بعرف ليه كنت معقدة حياتي",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 27.5,
+    "end_s": 29.2,
+    "text": "خلاص أنا صرت خبيرة شوفوا كيف",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 29.3,
+    "end_s": 30.8,
+    "text": "بتنزلوا أول شيء",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 30.9,
+    "end_s": 32.2,
+    "text": "بعدين بتلفوها",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 32.3,
+    "end_s": 33.6,
+    "text": "كل ما بدكم",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 33.7,
+    "end_s": 34.8,
+    "text": "كل ما بتلفوها أكثر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 34.9,
+    "end_s": 35.8,
+    "text": "ليكو شو حلوين",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 35.9,
+    "end_s": 36.8,
+    "text": "ظل في الشعر",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 36.9,
+    "end_s": 37.8,
+    "text": "اللي قدام",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 37.9,
+    "end_s": 39.4,
+    "text": "راح افرق على جنب",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 40.8,
+    "end_s": 42.0,
+    "text": "شوفوا",
+    "role": "caption_of_speech"
+   },
+   {
+    "start_s": 42.1,
+    "end_s": 43.1,
+    "text": "عن جد شو حلو!!",
+    "role": "caption_of_speech"
+   }
+  ],
+  "scenes": [
+   {
+    "start_s": 0.0,
+    "end_s": 2.3,
+    "shot_type": "medium close-up",
+    "visual": "Creator pointing at a freshly curled lock of hair with hair clips pinning up the top section",
+    "action": "Creator twirls a finished curled strand with her finger and smiles into the camera",
+    "product_visible": false
+   },
+   {
+    "start_s": 2.3,
+    "end_s": 7.4,
+    "shot_type": "medium shot",
+    "visual": "Creator holds up the pink WavyTalk Ionic Thermal Brush, then shows the pink detangling comb and metal hair clips",
+    "action": "Creator introduces the thermal brush and displays the accessories that come with it",
+    "product_visible": true
+   },
+   {
+    "start_s": 7.4,
+    "end_s": 9.9,
+    "shot_type": "medium shot",
+    "visual": "Creator brushing through her hair with the included pink comb",
+    "action": "She brushes her hair and prepares to start styling the back section",
+    "product_visible": false
+   },
+   {
+    "start_s": 9.9,
+    "end_s": 15.6,
+    "shot_type": "close-up",
+    "visual": "Creator slowly rolling the thermal brush through a hair strand near her ear",
+    "action": "She holds the cool tip of the brush while curling, smiling at how silent and relaxing it feels",
+    "product_visible": true
+   },
+   {
+    "start_s": 15.6,
+    "end_s": 18.5,
+    "shot_type": "medium shot",
+    "visual": "Creator showing the loose bouncy waves and curls on both sides of her shoulders",
+    "action": "She gestures at her styled hair with excitement",
+    "product_visible": false
+   },
+   {
+    "start_s": 18.5,
+    "end_s": 22.2,
+    "shot_type": "medium shot",
+    "visual": "Creator wrapping a strand around the thermal brush barrel",
+    "action": "She demonstrates curling on low heat and explains experimenting with techniques",
+    "product_visible": true
+   },
+   {
+    "start_s": 22.2,
+    "end_s": 24.8,
+    "shot_type": "medium close-up",
+    "visual": "Creator covers her mouth in surprise and smiles as a tight bounce curl springs out",
+    "action": "She gasps and laughs in genuine delight at the curl result",
+    "product_visible": false
+   },
+   {
+    "start_s": 24.8,
+    "end_s": 27.3,
+    "shot_type": "medium shot",
+    "visual": "Creator brushing and rolling another section with the thermal brush",
+    "action": "She explains how easy it is compared to complicated methods she used before",
+    "product_visible": true
+   },
+   {
+    "start_s": 27.3,
+    "end_s": 34.6,
+    "shot_type": "medium shot",
+    "visual": "Creator demonstrating step-by-step technique on the top section of hair",
+    "action": "She slides the brush down straight then twists it, demonstrating the curl tutorial",
+    "product_visible": true
+   },
+   {
+    "start_s": 34.6,
+    "end_s": 36.1,
+    "shot_type": "medium close-up",
+    "visual": "Creator touching and admiring her curls",
+    "action": "She turns her head slightly to showcase the curl definition",
+    "product_visible": false
+   },
+   {
+    "start_s": 36.1,
+    "end_s": 39.9,
+    "shot_type": "medium shot",
+    "visual": "Creator unpinning and parting her front bangs/fringe section, then placing the brush horizontally under the front hair",
+    "action": "She parts the front bangs and positions the thermal brush to curl them backward",
+    "product_visible": true
+   },
+   {
+    "start_s": 39.9,
+    "end_s": 43.1,
+    "shot_type": "medium close-up",
+    "visual": "Creator shaking and tossing her finished hair",
+    "action": "She runs her hands through her hair and shows the final blowout look to camera",
+    "product_visible": false
+   },
+   {
+    "start_s": 43.1,
+    "end_s": 46.1,
+    "shot_type": "medium shot",
+    "visual": "Creator posing with her completed voluminous blowout in denim jeans and blue tank top",
+    "action": "She sways, winks, and poses as the video fades out",
+    "product_visible": false
+   }
+  ],
+  "hook": {
+   "first_frame": "Creator twirling a curled hair section around her finger, facing camera with hoop earrings and hair pinned up",
+   "visual_0_3s": "Creator shows off an initial curl, then presents the pink WavyTalk thermal brush directly to the camera",
+   "spoken_0_3s": "شوفوا شو حلوة! Guys هاي أول تجربة. هيدي الـ WAVYTALK...",
+   "text_0_3s": "شوفوا شو حلوة / هاي أول تجربة / WAVYTALK Ionic",
+   "hook_type": "result_first",
+   "hook_type_secondary": "curiosity_gap",
+   "pattern_interrupt": "Shows an instant beautiful curl from a 'first try' before revealing the tool."
+  },
+  "structure": {
+   "format": "tutorial_demo",
+   "narrative_beats": [
+    "Hook with immediate first-try curl result",
+    "Product and accessory unboxing/reveal",
+    "First impressions: completely silent and relaxing",
+    "Technique experimentation and shocked positive reaction",
+    "Clear step-by-step tutorial (pull straight, then twist)",
+    "Bangs and front framing demo",
+    "Final voluminous blowout reveal and model pose"
+   ],
+   "main_angle": "easy_for_beginners",
+   "secondary_angles": [
+    "salon_result_at_home",
+    "quiet_or_gentle",
+    "volume_and_bounce"
+   ],
+   "key_claims": [
+    "Comes with comb and clips",
+    "Completely silent operation (no loud motor/airflow)",
+    "Relaxing to use",
+    "Easy to master on the very first try",
+    "Delivers defined, bouncy salon curls"
+   ],
+   "pain_points": [
+    "Overcomplicating hair styling with difficult tools",
+    "Loud noisy hair styling tools"
+   ],
+   "objections_handled": [
+    "Difficult to learn: She claims 'I don't know why I was complicating my life, I became an expert in minutes'"
+   ],
+   "social_proof": [],
+   "comparison_to": "Traditional complicated styling methods"
+  },
+  "product": {
+   "products_shown": [
+    "WavyTalk Ionic Thermal Brush (Blowout Boost)"
+   ],
+   "first_seen_s": 2.3,
+   "first_used_on_hair_s": 9.9,
+   "final_result_shown_s": 40.5,
+   "demo_clarity": "clear_step_by_step",
+   "before_after_shown": false
+  },
+  "offer_and_cta": {
+   "offer": "",
+   "price_mentioned": "",
+   "discount_code": "",
+   "urgency": "",
+   "cta_spoken": "",
+   "cta_on_screen": "",
+   "cta_at_s": -1.0
+  },
+  "talent": {
+   "people_count": 1,
+   "talent_type": "creator_influencer",
+   "name_if_shown": "",
+   "age_range": "18-24",
+   "hair_before": "Dark brown/black long straight hair pinned up",
+   "hair_after": "Voluminous, shiny, bouncy blowout curls with curtain bangs",
+   "setting": "bedroom",
+   "faces_camera": true,
+   "energy_tone": "Excited, playful, approachable, natural UGC"
+  },
+  "audio_and_edit": {
+   "audio_type": "talking_plus_music",
+   "music_description": "Soft cheerful acoustic/pop background music bed playing under creator's voice, switching to upbeat pop beat during the final pose",
+   "captions_burned_in": true,
+   "production_style": "edited_ugc",
+   "cut_count": 12,
+   "avg_shot_length_s": 3.8,
+   "pacing": "medium",
+   "effects": [
+    "jump cuts",
+    "white outlined text subtitles"
+   ],
+   "ending": "Fades to black as creator poses and models her finished blowout"
+  },
+  "notes": "Ad demonstrates the WavyTalk Thermal Brush (sold as Blowout Boost in the Levant market). Focuses heavily on the zero-noise benefit, ease of use, and beginner-friendly blowout results."
+ }
+}
